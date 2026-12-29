@@ -1,0 +1,16 @@
+{
+  "name": "job-boards",
+  "owner": {
+    "name": "hoaj"
+  },
+  "metadata": {
+    "description": "Read public company job boards on Greenhouse, Lever, Ashby, Workable, Personio and Recruitee: open jobs with locations, pay and descriptions."
+  },
+  "plugins": [
+    {
+      "name": "job-boards",
+      "source": "./",
+      "description": "Read public company job boards on Greenhouse, Lever, Ashby, Workable, Personio and Recruitee: open jobs with locations, pay and descriptions."
+    }
+  ]
+}

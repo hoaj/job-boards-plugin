@@ -1,0 +1,22 @@
+{
+  "task": "job-list-en",
+  "startPath": "/xml",
+  "write": false,
+  "operations": [
+    {
+      "operation": "GET /xml",
+      "kind": "rest",
+      "effect": "read",
+      "navigation": true,
+      "method": "GET",
+      "host": ":id.jobs.personio.de",
+      "path": "/xml",
+      "file": "id.jobs.personio.de-GET-xml.shape.json",
+      "pages": [
+        ":id.jobs.personio.de/xml"
+      ],
+      "seen": 1,
+      "aborted": 0
+    }
+  ]
+}

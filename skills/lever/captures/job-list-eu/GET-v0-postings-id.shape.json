@@ -1,0 +1,314 @@
+{
+  "operation": "GET /v0/postings/:id",
+  "kind": "rest",
+  "effect": "read",
+  "navigation": true,
+  "resourceType": "document",
+  "host": "api.eu.lever.co",
+  "method": "GET",
+  "path": "/v0/postings/:id",
+  "request": {
+    "headers": {
+      "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+      "sec-ch-ua": null,
+      "sec-ch-ua-mobile": null,
+      "sec-ch-ua-platform": null,
+      "upgrade-insecure-requests": null,
+      "user-agent": null
+    },
+    "query": {
+      "type": "object",
+      "fields": {
+        "mode": {
+          "type": "string"
+        }
+      }
+    }
+  },
+  "responses": [
+    {
+      "status": 200,
+      "contentType": "application/json",
+      "headers": {
+        "connection": null,
+        "content-encoding": null,
+        "content-type": "application/json",
+        "date": null,
+        "etag": null,
+        "strict-transport-security": null,
+        "transfer-encoding": null,
+        "vary": null,
+        "x-content-type-options": null,
+        "x-stream-path": null,
+        "x-xss-protection": null
+      },
+      "body": {
+        "kind": "json",
+        "shape": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "fields": {
+              "additionalPlain": {
+                "type": "string"
+              },
+              "additional": {
+                "type": "string"
+              },
+              "categories": {
+                "type": "object",
+                "fields": {
+                  "commitment": {
+                    "type": "string"
+                  },
+                  "department": {
+                    "type": "string"
+                  },
+                  "location": {
+                    "type": "string"
+                  },
+                  "team": {
+                    "type": "string"
+                  },
+                  "allLocations": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "level": {
+                    "type": "string"
+                  }
+                },
+                "optional": [
+                  "commitment",
+                  "department",
+                  "level",
+                  "location",
+                  "team"
+                ]
+              },
+              "createdAt": {
+                "type": "number"
+              },
+              "descriptionPlain": {
+                "type": "string"
+              },
+              "description": {
+                "type": "string"
+              },
+              "id": {
+                "type": "string"
+              },
+              "lists": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "fields": {
+                    "text": {
+                      "type": "string"
+                    },
+                    "content": {
+                      "type": "string"
+                    }
+                  }
+                }
+              },
+              "text": {
+                "type": "string"
+              },
+              "country": {
+                "type": "union",
+                "anyOf": [
+                  {
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "workplaceType": {
+                "type": "string"
+              },
+              "opening": {
+                "type": "string"
+              },
+              "openingPlain": {
+                "type": "string"
+              },
+              "descriptionBody": {
+                "type": "string"
+              },
+              "descriptionBodyPlain": {
+                "type": "string"
+              },
+              "hostedUrl": {
+                "type": "string"
+              },
+              "applyUrl": {
+                "type": "string"
+              }
+            }
+          }
+        }
+      },
+      "htmlInJson": [
+        {
+          "path": "[].additional",
+          "outline": [
+            {
+              "tag": "div",
+              "text": true,
+              "many": true,
+              "children": [
+                {
+                  "tag": "br"
+                },
+                {
+                  "tag": "a",
+                  "classes": [
+                    "postings-link"
+                  ],
+                  "attrs": [
+                    "href",
+                    "rel"
+                  ],
+                  "text": true
+                },
+                {
+                  "tag": "span",
+                  "text": true
+                },
+                {
+                  "tag": "a",
+                  "attrs": [
+                    "href"
+                  ],
+                  "text": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "path": "[].description",
+          "outline": [
+            {
+              "tag": "div",
+              "text": true,
+              "many": true,
+              "children": [
+                {
+                  "tag": "br"
+                },
+                {
+                  "tag": "span",
+                  "text": true
+                },
+                {
+                  "tag": "a",
+                  "attrs": [
+                    "href"
+                  ],
+                  "text": true
+                },
+                {
+                  "tag": "u",
+                  "text": true
+                },
+                {
+                  "tag": "a",
+                  "classes": [
+                    "postings-link"
+                  ],
+                  "attrs": [
+                    "href"
+                  ],
+                  "text": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "path": "[].lists[].content",
+          "outline": [
+            {
+              "tag": "li",
+              "text": true,
+              "many": true,
+              "children": [
+                {
+                  "tag": "br"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "path": "[].opening",
+          "outline": [
+            {
+              "tag": "div",
+              "text": true,
+              "many": true,
+              "children": [
+                {
+                  "tag": "a",
+                  "classes": [
+                    "postings-link"
+                  ],
+                  "attrs": [
+                    "href",
+                    "target"
+                  ],
+                  "text": true
+                },
+                {
+                  "tag": "b",
+                  "text": true
+                },
+                {
+                  "tag": "br"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "path": "[].descriptionBody",
+          "outline": [
+            {
+              "tag": "div",
+              "text": true,
+              "many": true,
+              "children": [
+                {
+                  "tag": "span",
+                  "text": true
+                },
+                {
+                  "tag": "br"
+                },
+                {
+                  "tag": "a",
+                  "attrs": [
+                    "href"
+                  ],
+                  "text": true
+                },
+                {
+                  "tag": "u",
+                  "text": true
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "seen": 1,
+  "aborted": 0
+}

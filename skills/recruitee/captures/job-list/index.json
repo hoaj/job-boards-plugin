@@ -1,0 +1,22 @@
+{
+  "task": "job-list",
+  "startPath": "/api/offers/",
+  "write": false,
+  "operations": [
+    {
+      "operation": "GET /api/offers/",
+      "kind": "rest",
+      "effect": "read",
+      "navigation": true,
+      "method": "GET",
+      "host": ":id.recruitee.com",
+      "path": "/api/offers/",
+      "file": "id.recruitee.com-GET-api-offers.shape.json",
+      "pages": [
+        ":id.recruitee.com/api/offers/"
+      ],
+      "seen": 1,
+      "aborted": 0
+    }
+  ]
+}

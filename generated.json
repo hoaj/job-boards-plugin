@@ -1,0 +1,14 @@
+{
+  "generatedWith": "0.37.0",
+  "maintainer": "hoaj",
+  "pluginDir": ".",
+  "tagPrefix": "v",
+  "skills": {
+    "greenhouse": "0.37.0",
+    "lever": "0.37.0",
+    "ashby": "0.37.0",
+    "workable": "0.37.0",
+    "personio": "0.37.0",
+    "recruitee": "0.37.0"
+  }
+}

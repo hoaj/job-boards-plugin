@@ -1,0 +1,22 @@
+{
+  "name": "job-boards",
+  "description": "Read public company job boards on Greenhouse, Lever, Ashby, Workable, Personio and Recruitee: open jobs with locations, pay and descriptions.",
+  "version": "0.1.0",
+  "author": {
+    "name": "hoaj"
+  },
+  "repository": "https://github.com/hoaj/job-boards-plugin",
+  "keywords": [
+    "job-boards"
+  ],
+  "skills": [
+    "./skills/ashby",
+    "./skills/greenhouse",
+    "./skills/job-boards-deploy",
+    "./skills/job-boards-feedback",
+    "./skills/lever",
+    "./skills/personio",
+    "./skills/recruitee",
+    "./skills/workable"
+  ]
+}

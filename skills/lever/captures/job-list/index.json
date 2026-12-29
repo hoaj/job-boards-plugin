@@ -1,0 +1,23 @@
+{
+  "task": "job-list",
+  "startPath": "/v0/postings/:id",
+  "write": false,
+  "operations": [
+    {
+      "operation": "GET /v0/postings/:id",
+      "kind": "rest",
+      "effect": "read",
+      "navigation": true,
+      "html": true,
+      "method": "GET",
+      "host": "api.lever.co",
+      "path": "/v0/postings/:id",
+      "file": "GET-v0-postings-id.shape.json",
+      "pages": [
+        "/v0/postings/:id"
+      ],
+      "seen": 1,
+      "aborted": 0
+    }
+  ]
+}

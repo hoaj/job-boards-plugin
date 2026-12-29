@@ -1,0 +1,952 @@
+{
+  "operation": "GET /api/offers/",
+  "kind": "rest",
+  "effect": "read",
+  "navigation": true,
+  "resourceType": "document",
+  "host": ":id.recruitee.com",
+  "method": "GET",
+  "path": "/api/offers/",
+  "request": {
+    "headers": {
+      "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+      "sec-ch-ua": null,
+      "sec-ch-ua-mobile": null,
+      "sec-ch-ua-platform": null,
+      "upgrade-insecure-requests": null,
+      "user-agent": null
+    }
+  },
+  "responses": [
+    {
+      "status": 200,
+      "contentType": "application/json",
+      "headers": {
+        "alt-svc": null,
+        "cache-control": null,
+        "content-encoding": null,
+        "content-length": null,
+        "content-type": "application/json",
+        "date": null,
+        "server": null,
+        "strict-transport-security": null,
+        "vary": null,
+        "via": null,
+        "x-content-type-options": null,
+        "x-request-id": null
+      },
+      "body": {
+        "kind": "json",
+        "shape": {
+          "type": "object",
+          "fields": {
+            "offers": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "fields": {
+                  "title": {
+                    "type": "string"
+                  },
+                  "position": {
+                    "type": "number"
+                  },
+                  "sharing_description": {
+                    "type": "string"
+                  },
+                  "hybrid": {
+                    "type": "boolean"
+                  },
+                  "guid": {
+                    "type": "string"
+                  },
+                  "company_name": {
+                    "type": "string"
+                  },
+                  "locations": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "fields": {
+                        "id": {
+                          "type": "number"
+                        },
+                        "name": {
+                          "type": "string"
+                        },
+                        "state": {
+                          "type": "string"
+                        },
+                        "country": {
+                          "type": "string"
+                        },
+                        "city": {
+                          "type": "string"
+                        },
+                        "translations": {
+                          "type": "object",
+                          "fields": {
+                            "en": {
+                              "type": "object",
+                              "fields": {
+                                "name": {
+                                  "type": "string"
+                                },
+                                "city": {
+                                  "type": "string"
+                                },
+                                "postal_code": {
+                                  "type": "null"
+                                },
+                                "street": {
+                                  "type": "null"
+                                },
+                                "note": {
+                                  "type": "null"
+                                }
+                              }
+                            }
+                          }
+                        },
+                        "country_code": {
+                          "type": "string"
+                        },
+                        "state_code": {
+                          "type": "string"
+                        },
+                        "postal_code": {
+                          "type": "null"
+                        },
+                        "street": {
+                          "type": "null"
+                        },
+                        "note": {
+                          "type": "null"
+                        }
+                      }
+                    }
+                  },
+                  "open_questions": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "fields": {
+                        "id": {
+                          "type": "number"
+                        },
+                        "position": {
+                          "type": "number"
+                        },
+                        "options": {
+                          "type": "object",
+                          "fields": {}
+                        },
+                        "required": {
+                          "type": "boolean"
+                        },
+                        "body": {
+                          "type": "string"
+                        },
+                        "kind": {
+                          "type": "string"
+                        },
+                        "translations": {
+                          "type": "object",
+                          "fields": {
+                            "en": {
+                              "type": "object",
+                              "fields": {
+                                "body": {
+                                  "type": "string"
+                                }
+                              }
+                            }
+                          }
+                        },
+                        "open_question_options": {
+                          "type": "array",
+                          "items": {
+                            "type": "object",
+                            "fields": {
+                              "id": {
+                                "type": "number"
+                              },
+                              "position": {
+                                "type": "number"
+                              },
+                              "body": {
+                                "type": "string"
+                              },
+                              "translations": {
+                                "type": "object",
+                                "fields": {
+                                  "en": {
+                                    "type": "object",
+                                    "fields": {
+                                      "body": {
+                                        "type": "string"
+                                      }
+                                    }
+                                  }
+                                }
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "locations_question_type": {
+                    "type": "string"
+                  },
+                  "options_salutation": {
+                    "type": "string"
+                  },
+                  "requirements": {
+                    "type": "string"
+                  },
+                  "experience_code": {
+                    "type": "string"
+                  },
+                  "state_name": {
+                    "type": "string"
+                  },
+                  "min_hours": {
+                    "type": "number"
+                  },
+                  "min_hours_per_week": {
+                    "type": "string",
+                    "format": "numeric"
+                  },
+                  "location": {
+                    "type": "string"
+                  },
+                  "salary": {
+                    "type": "object",
+                    "fields": {
+                      "max": {
+                        "type": "null"
+                      },
+                      "min": {
+                        "type": "null"
+                      },
+                      "period": {
+                        "type": "null"
+                      },
+                      "currency": {
+                        "type": "null"
+                      }
+                    }
+                  },
+                  "updated_at": {
+                    "type": "string",
+                    "format": "datetime"
+                  },
+                  "max_hours": {
+                    "type": "number"
+                  },
+                  "options_title": {
+                    "type": "string"
+                  },
+                  "country_code": {
+                    "type": "string"
+                  },
+                  "country": {
+                    "type": "string"
+                  },
+                  "mailbox_email": {
+                    "type": "string"
+                  },
+                  "employment_type_code": {
+                    "type": "string"
+                  },
+                  "translations": {
+                    "type": "object",
+                    "fields": {
+                      "en": {
+                        "type": "object",
+                        "fields": {
+                          "description": {
+                            "type": "string"
+                          },
+                          "title": {
+                            "type": "string"
+                          },
+                          "highlight": {
+                            "type": "null"
+                          },
+                          "requirements": {
+                            "type": "string"
+                          },
+                          "sharing_image": {
+                            "type": "null"
+                          },
+                          "sharing_title": {
+                            "type": "string"
+                          },
+                          "sharing_description": {
+                            "type": "string"
+                          },
+                          "locations_question": {
+                            "type": "string"
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "slug": {
+                    "type": "string"
+                  },
+                  "careers_url": {
+                    "type": "string"
+                  },
+                  "published_at": {
+                    "type": "string",
+                    "format": "datetime"
+                  },
+                  "sharing_image": {
+                    "type": "null"
+                  },
+                  "careers_apply_url": {
+                    "type": "string"
+                  },
+                  "education_code": {
+                    "type": "string"
+                  },
+                  "state_code": {
+                    "type": "string"
+                  },
+                  "city": {
+                    "type": "string"
+                  },
+                  "department": {
+                    "type": "union",
+                    "anyOf": [
+                      {
+                        "type": "string"
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "locations_question": {
+                    "type": "string"
+                  },
+                  "dynamic_fields": {
+                    "type": "array"
+                  },
+                  "description": {
+                    "type": "string"
+                  },
+                  "max_hours_per_week": {
+                    "type": "string",
+                    "format": "numeric"
+                  },
+                  "cover_image": {
+                    "type": "null"
+                  },
+                  "postal_code": {
+                    "type": "null"
+                  },
+                  "created_at": {
+                    "type": "string",
+                    "format": "datetime"
+                  },
+                  "locations_question_required": {
+                    "type": "boolean"
+                  },
+                  "remote": {
+                    "type": "boolean"
+                  },
+                  "tags": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "options_cv": {
+                    "type": "string"
+                  },
+                  "options_cover_letter": {
+                    "type": "string"
+                  },
+                  "on_site": {
+                    "type": "boolean"
+                  },
+                  "location_question_visible": {
+                    "type": "boolean"
+                  },
+                  "id": {
+                    "type": "number"
+                  },
+                  "sharing_title": {
+                    "type": "string"
+                  },
+                  "highlight": {
+                    "type": "null"
+                  },
+                  "close_at": {
+                    "type": "null"
+                  },
+                  "options_photo": {
+                    "type": "string"
+                  },
+                  "category_code": {
+                    "type": "string"
+                  },
+                  "options_phone": {
+                    "type": "string"
+                  },
+                  "status": {
+                    "type": "string"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "htmlInJson": [
+        {
+          "path": "offers[].open_questions[].body",
+          "outline": [
+            {
+              "tag": "p",
+              "text": true,
+              "many": true,
+              "children": [
+                {
+                  "tag": "br",
+                  "many": true
+                },
+                {
+                  "tag": "strong",
+                  "text": true,
+                  "many": true,
+                  "children": [
+                    {
+                      "tag": "strong",
+                      "text": true,
+                      "many": true,
+                      "children": [
+                        {
+                          "tag": "a",
+                          "attrs": [
+                            "href",
+                            "rel",
+                            "target"
+                          ],
+                          "text": true
+                        },
+                        {
+                          "tag": "strong",
+                          "text": true,
+                          "children": [
+                            {
+                              "tag": "strong",
+                              "text": true,
+                              "children": [
+                                {
+                                  "tag": "br"
+                                },
+                                {
+                                  "tag": "strong",
+                                  "text": true
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "br"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "br",
+                      "many": true
+                    }
+                  ]
+                },
+                {
+                  "tag": "em",
+                  "text": true,
+                  "many": true
+                }
+              ]
+            },
+            {
+              "tag": "strong",
+              "children": [
+                {
+                  "tag": "p",
+                  "text": true,
+                  "many": true,
+                  "children": [
+                    {
+                      "tag": "br",
+                      "many": true
+                    },
+                    {
+                      "tag": "strong",
+                      "text": true
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "path": "offers[].open_questions[].translations.en.body",
+          "outline": [
+            {
+              "tag": "p",
+              "text": true,
+              "many": true,
+              "children": [
+                {
+                  "tag": "br",
+                  "many": true
+                },
+                {
+                  "tag": "strong",
+                  "text": true,
+                  "many": true,
+                  "children": [
+                    {
+                      "tag": "strong",
+                      "text": true,
+                      "many": true,
+                      "children": [
+                        {
+                          "tag": "a",
+                          "attrs": [
+                            "href",
+                            "rel",
+                            "target"
+                          ],
+                          "text": true
+                        },
+                        {
+                          "tag": "strong",
+                          "text": true,
+                          "children": [
+                            {
+                              "tag": "strong",
+                              "text": true,
+                              "children": [
+                                {
+                                  "tag": "br"
+                                },
+                                {
+                                  "tag": "strong",
+                                  "text": true
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "br"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "br",
+                      "many": true
+                    }
+                  ]
+                },
+                {
+                  "tag": "em",
+                  "text": true,
+                  "many": true
+                }
+              ]
+            },
+            {
+              "tag": "strong",
+              "children": [
+                {
+                  "tag": "p",
+                  "text": true,
+                  "many": true,
+                  "children": [
+                    {
+                      "tag": "br",
+                      "many": true
+                    },
+                    {
+                      "tag": "strong",
+                      "text": true
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "path": "offers[].requirements",
+          "outline": [
+            {
+              "tag": "ul",
+              "many": true,
+              "children": [
+                {
+                  "tag": "li",
+                  "many": true,
+                  "children": [
+                    {
+                      "tag": "p",
+                      "text": true,
+                      "many": true,
+                      "children": [
+                        {
+                          "tag": "strong",
+                          "text": true
+                        },
+                        {
+                          "tag": "span",
+                          "text": true
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "p",
+              "text": true,
+              "many": true,
+              "children": [
+                {
+                  "tag": "strong",
+                  "text": true
+                },
+                {
+                  "tag": "br",
+                  "many": true
+                },
+                {
+                  "tag": "em",
+                  "text": true,
+                  "children": [
+                    {
+                      "tag": "a",
+                      "attrs": [
+                        "href",
+                        "rel",
+                        "target"
+                      ],
+                      "text": true
+                    },
+                    {
+                      "tag": "u",
+                      "children": [
+                        {
+                          "tag": "a",
+                          "attrs": [
+                            "href",
+                            "rel",
+                            "target"
+                          ],
+                          "text": true
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "span",
+                  "text": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "path": "offers[].translations.en.description",
+          "outline": [
+            {
+              "tag": "p",
+              "text": true,
+              "many": true,
+              "children": [
+                {
+                  "tag": "strong",
+                  "text": true,
+                  "children": [
+                    {
+                      "tag": "span",
+                      "text": true
+                    }
+                  ]
+                },
+                {
+                  "tag": "br",
+                  "many": true
+                },
+                {
+                  "tag": "span",
+                  "text": true,
+                  "children": [
+                    {
+                      "tag": "br"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "ul",
+              "many": true,
+              "children": [
+                {
+                  "tag": "li",
+                  "many": true,
+                  "children": [
+                    {
+                      "tag": "p",
+                      "text": true,
+                      "children": [
+                        {
+                          "tag": "strong",
+                          "text": true
+                        },
+                        {
+                          "tag": "span",
+                          "text": true
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "h4",
+              "children": [
+                {
+                  "tag": "strong",
+                  "text": true
+                }
+              ]
+            },
+            {
+              "tag": "ol",
+              "children": [
+                {
+                  "tag": "li",
+                  "children": [
+                    {
+                      "tag": "p",
+                      "text": true
+                    }
+                  ],
+                  "many": true
+                }
+              ]
+            },
+            {
+              "tag": "p",
+              "classes": [
+                "p1"
+              ],
+              "text": true
+            },
+            {
+              "tag": "p",
+              "classes": [
+                "p2"
+              ]
+            }
+          ]
+        },
+        {
+          "path": "offers[].translations.en.requirements",
+          "outline": [
+            {
+              "tag": "ul",
+              "many": true,
+              "children": [
+                {
+                  "tag": "li",
+                  "many": true,
+                  "children": [
+                    {
+                      "tag": "p",
+                      "text": true,
+                      "many": true,
+                      "children": [
+                        {
+                          "tag": "strong",
+                          "text": true
+                        },
+                        {
+                          "tag": "span",
+                          "text": true
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "p",
+              "text": true,
+              "many": true,
+              "children": [
+                {
+                  "tag": "strong",
+                  "text": true
+                },
+                {
+                  "tag": "br",
+                  "many": true
+                },
+                {
+                  "tag": "em",
+                  "text": true,
+                  "children": [
+                    {
+                      "tag": "a",
+                      "attrs": [
+                        "href",
+                        "rel",
+                        "target"
+                      ],
+                      "text": true
+                    },
+                    {
+                      "tag": "u",
+                      "children": [
+                        {
+                          "tag": "a",
+                          "attrs": [
+                            "href",
+                            "rel",
+                            "target"
+                          ],
+                          "text": true
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "span",
+                  "text": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "path": "offers[].description",
+          "outline": [
+            {
+              "tag": "p",
+              "text": true,
+              "many": true,
+              "children": [
+                {
+                  "tag": "strong",
+                  "text": true,
+                  "children": [
+                    {
+                      "tag": "span",
+                      "text": true
+                    }
+                  ]
+                },
+                {
+                  "tag": "br",
+                  "many": true
+                },
+                {
+                  "tag": "span",
+                  "text": true,
+                  "children": [
+                    {
+                      "tag": "br"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "ul",
+              "many": true,
+              "children": [
+                {
+                  "tag": "li",
+                  "many": true,
+                  "children": [
+                    {
+                      "tag": "p",
+                      "text": true,
+                      "children": [
+                        {
+                          "tag": "strong",
+                          "text": true
+                        },
+                        {
+                          "tag": "span",
+                          "text": true
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "h4",
+              "children": [
+                {
+                  "tag": "strong",
+                  "text": true
+                }
+              ]
+            },
+            {
+              "tag": "ol",
+              "children": [
+                {
+                  "tag": "li",
+                  "children": [
+                    {
+                      "tag": "p",
+                      "text": true
+                    }
+                  ],
+                  "many": true
+                }
+              ]
+            },
+            {
+              "tag": "p",
+              "classes": [
+                "p1"
+              ],
+              "text": true
+            },
+            {
+              "tag": "p",
+              "classes": [
+                "p2"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "seen": 1,
+  "aborted": 0
+}

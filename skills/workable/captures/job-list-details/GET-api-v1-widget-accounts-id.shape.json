@@ -1,0 +1,238 @@
+{
+  "operation": "GET /api/v1/widget/accounts/:id",
+  "kind": "rest",
+  "effect": "read",
+  "navigation": true,
+  "resourceType": "document",
+  "host": "apply.workable.com",
+  "method": "GET",
+  "path": "/api/v1/widget/accounts/:id",
+  "request": {
+    "headers": {
+      "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+      "cookie": null,
+      "sec-ch-ua": null,
+      "sec-ch-ua-mobile": null,
+      "sec-ch-ua-platform": null,
+      "upgrade-insecure-requests": null,
+      "user-agent": null
+    },
+    "query": {
+      "type": "object",
+      "fields": {
+        "details": {
+          "type": "string"
+        }
+      }
+    }
+  },
+  "responses": [
+    {
+      "status": 200,
+      "contentType": "application/json",
+      "headers": {
+        "access-control-allow-origin": null,
+        "cf-cache-status": null,
+        "cf-ray": null,
+        "content-encoding": null,
+        "content-length": null,
+        "content-security-policy-report-only": null,
+        "content-type": "application/json",
+        "date": null,
+        "server": null,
+        "strict-transport-security": null,
+        "vary": null,
+        "x-cached-response": null,
+        "x-content-type-options": null,
+        "x-kb": null,
+        "x-sv": null,
+        "x-ts": null,
+        "x-xss-protection": null
+      },
+      "body": {
+        "kind": "json",
+        "shape": {
+          "type": "object",
+          "fields": {
+            "name": {
+              "type": "string"
+            },
+            "description": {
+              "type": "string"
+            },
+            "jobs": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "fields": {
+                  "title": {
+                    "type": "string"
+                  },
+                  "shortcode": {
+                    "type": "string"
+                  },
+                  "code": {
+                    "type": "string"
+                  },
+                  "employment_type": {
+                    "type": "string"
+                  },
+                  "telecommuting": {
+                    "type": "boolean"
+                  },
+                  "department": {
+                    "type": "string"
+                  },
+                  "url": {
+                    "type": "string"
+                  },
+                  "shortlink": {
+                    "type": "string"
+                  },
+                  "application_url": {
+                    "type": "string"
+                  },
+                  "published_on": {
+                    "type": "string",
+                    "format": "date"
+                  },
+                  "created_at": {
+                    "type": "string",
+                    "format": "date"
+                  },
+                  "country": {
+                    "type": "string"
+                  },
+                  "city": {
+                    "type": "string"
+                  },
+                  "state": {
+                    "type": "string"
+                  },
+                  "education": {
+                    "type": "string"
+                  },
+                  "experience": {
+                    "type": "string"
+                  },
+                  "function": {
+                    "type": "string"
+                  },
+                  "industry": {
+                    "type": "string"
+                  },
+                  "locations": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "fields": {
+                        "country": {
+                          "type": "string"
+                        },
+                        "countryCode": {
+                          "type": "string"
+                        },
+                        "city": {
+                          "type": "string"
+                        },
+                        "region": {
+                          "type": "union",
+                          "anyOf": [
+                            {
+                              "type": "string"
+                            },
+                            {
+                              "type": "null"
+                            }
+                          ]
+                        },
+                        "hidden": {
+                          "type": "boolean"
+                        }
+                      }
+                    }
+                  },
+                  "description": {
+                    "type": "string"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "htmlInJson": [
+        {
+          "path": "jobs[].description",
+          "outline": [
+            {
+              "tag": "p",
+              "text": true,
+              "many": true,
+              "children": [
+                {
+                  "tag": "strong",
+                  "text": true,
+                  "many": true
+                },
+                {
+                  "tag": "a",
+                  "classes": [
+                    "external"
+                  ],
+                  "attrs": [
+                    "href",
+                    "rel"
+                  ],
+                  "text": true,
+                  "many": true
+                },
+                {
+                  "tag": "br",
+                  "many": true
+                }
+              ]
+            },
+            {
+              "tag": "h3",
+              "text": true,
+              "many": true
+            },
+            {
+              "tag": "ul",
+              "many": true,
+              "children": [
+                {
+                  "tag": "li",
+                  "text": true,
+                  "many": true,
+                  "children": [
+                    {
+                      "tag": "a",
+                      "classes": [
+                        "external"
+                      ],
+                      "attrs": [
+                        "href",
+                        "rel"
+                      ],
+                      "text": true,
+                      "many": true
+                    },
+                    {
+                      "tag": "strong",
+                      "text": true
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "seen": 1,
+  "aborted": 0,
+  "html": true
+}

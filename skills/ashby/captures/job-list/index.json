@@ -1,0 +1,22 @@
+{
+  "task": "job-list",
+  "startPath": "/posting-api/job-board/:id",
+  "write": false,
+  "operations": [
+    {
+      "operation": "GET /posting-api/job-board/:id",
+      "kind": "rest",
+      "effect": "read",
+      "navigation": true,
+      "method": "GET",
+      "host": "api.ashbyhq.com",
+      "path": "/posting-api/job-board/:id",
+      "file": "GET-posting-api-job-board-id.shape.json",
+      "pages": [
+        "/posting-api/job-board/:id"
+      ],
+      "seen": 1,
+      "aborted": 0
+    }
+  ]
+}

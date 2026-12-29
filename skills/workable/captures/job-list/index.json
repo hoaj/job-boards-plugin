@@ -1,0 +1,22 @@
+{
+  "task": "job-list",
+  "startPath": "/api/v1/widget/accounts/:id",
+  "write": false,
+  "operations": [
+    {
+      "operation": "GET /api/v1/widget/accounts/:id",
+      "kind": "rest",
+      "effect": "read",
+      "navigation": true,
+      "method": "GET",
+      "host": "apply.workable.com",
+      "path": "/api/v1/widget/accounts/:id",
+      "file": "GET-api-v1-widget-accounts-id.shape.json",
+      "pages": [
+        "/api/v1/widget/accounts/:id"
+      ],
+      "seen": 1,
+      "aborted": 0
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "task": "job-list-details",
+  "startPath": "/v1/boards/:id/jobs",
+  "write": false,
+  "operations": [
+    {
+      "operation": "GET /v1/boards/:id/jobs",
+      "kind": "rest",
+      "effect": "read",
+      "navigation": true,
+      "method": "GET",
+      "host": "boards-api.greenhouse.io",
+      "path": "/v1/boards/:id/jobs",
+      "file": "GET-v1-boards-id-jobs.shape.json",
+      "pages": [
+        "/v1/boards/:id/jobs"
+      ],
+      "seen": 1,
+      "aborted": 0
+    }
+  ]
+}
