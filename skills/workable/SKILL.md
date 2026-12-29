@@ -2,7 +2,7 @@
 name: workable
 description: "Use when the user asks for a company's open jobs on Workable (apply.workable.com): titles, locations, country, remote, department, employment type, dates and descriptions. Read only."
 ---
-<!-- version: 0.1.0 -->
+<!-- version: 0.1.1 -->
 
 # workable
 

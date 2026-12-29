@@ -8,7 +8,7 @@ export default defineSite({
   plugin: "job-boards",
   skill: "greenhouse",
   repo: "hoaj/job-boards-plugin",
-  version: "0.1.0",
+  version: "0.1.1",
   generatedWith: "0.37.0",
   origin: "https://boards-api.greenhouse.io",
   graphqlPath: "/graphql",

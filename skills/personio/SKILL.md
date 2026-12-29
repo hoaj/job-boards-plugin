@@ -2,7 +2,7 @@
 name: personio
 description: "Use when the user asks for a company's open jobs on Personio (<company>.jobs.personio.de or .com): titles, offices, department, category, employment type and schedule, dates and descriptions. Read only."
 ---
-<!-- version: 0.1.0 -->
+<!-- version: 0.1.1 -->
 
 # personio
 
