@@ -2,7 +2,7 @@
 name: eightfold
 description: "Use when the user asks for a company's open jobs on an Eightfold careers site (<company>.eightfold.ai/careers): titles, places, country, workplace, department and dates, and one job's description. Read only."
 ---
-<!-- version: 0.1.1 -->
+<!-- version: 0.2.0 -->
 
 # eightfold
 

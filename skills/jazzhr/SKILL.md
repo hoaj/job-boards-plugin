@@ -2,7 +2,7 @@
 name: jazzhr
 description: "Use when the user asks for a company's open jobs on JazzHR (<company>.applytojob.com): titles, city and state, country, department, employment type and descriptions. Read only."
 ---
-<!-- version: 0.1.1 -->
+<!-- version: 0.2.0 -->
 
 # jazzhr
 

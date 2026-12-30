@@ -14,6 +14,11 @@
     "pinpoint": "0.39.0",
     "eightfold": "0.39.0",
     "rippling": "0.39.0",
-    "join": "0.39.0"
+    "join": "0.39.0",
+    "breezy": "0.39.0",
+    "teamtailor": "0.39.0",
+    "zoho": "0.39.0",
+    "dvinci": "0.39.0",
+    "paylocity": "0.39.0"
   }
 }

@@ -1,7 +1,7 @@
 {
   "name": "job-boards",
-  "description": "Read public company job boards on Greenhouse, Lever, Ashby, Workable, Personio, Recruitee, JazzHR, Pinpoint, Eightfold, Rippling and JOIN: open jobs with locations, pay and descriptions.",
-  "version": "0.1.1",
+  "description": "Read public company job boards on Greenhouse, Lever, Ashby, Workable, Personio, Recruitee, JazzHR, Pinpoint, Eightfold, Rippling, JOIN, Paylocity, Teamtailor, Breezy HR, Zoho Recruit and d.vinci: open jobs with locations, pay and descriptions.",
+  "version": "0.2.0",
   "author": {
     "name": "hoaj"
   },
@@ -11,6 +11,8 @@
   ],
   "skills": [
     "./skills/ashby",
+    "./skills/breezy",
+    "./skills/dvinci",
     "./skills/eightfold",
     "./skills/greenhouse",
     "./skills/jazzhr",
@@ -18,10 +20,13 @@
     "./skills/job-boards-feedback",
     "./skills/join",
     "./skills/lever",
+    "./skills/paylocity",
     "./skills/personio",
     "./skills/pinpoint",
     "./skills/recruitee",
     "./skills/rippling",
-    "./skills/workable"
+    "./skills/teamtailor",
+    "./skills/workable",
+    "./skills/zoho"
   ]
 }

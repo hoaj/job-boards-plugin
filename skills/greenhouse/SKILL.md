@@ -2,7 +2,7 @@
 name: greenhouse
 description: "Use when the user asks for a company's open jobs on Greenhouse (boards.greenhouse.io, job-boards.greenhouse.io, a careers page with gh_jid links): titles, locations, departments, published pay, dates and descriptions. Read only."
 ---
-<!-- version: 0.1.1 -->
+<!-- version: 0.2.0 -->
 
 # greenhouse
 

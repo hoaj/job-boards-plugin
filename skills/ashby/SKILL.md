@@ -2,7 +2,7 @@
 name: ashby
 description: "Use when the user asks for a company's open jobs on Ashby (jobs.ashbyhq.com): titles, locations, country, workplace, department, team, employment type, published pay, dates and descriptions. Read only."
 ---
-<!-- version: 0.1.1 -->
+<!-- version: 0.2.0 -->
 
 # ashby
 
