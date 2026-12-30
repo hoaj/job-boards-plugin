@@ -1,0 +1,22 @@
+{
+  "task": "job-list",
+  "startPath": "/:id",
+  "write": false,
+  "operations": [
+    {
+      "operation": "GET /:id",
+      "kind": "rest",
+      "effect": "read",
+      "navigation": true,
+      "method": "GET",
+      "host": "career.teamtailor.com",
+      "path": "/:id",
+      "file": "GET-id.shape.json",
+      "pages": [
+        "/:id"
+      ],
+      "seen": 1,
+      "aborted": 0
+    }
+  ]
+}
