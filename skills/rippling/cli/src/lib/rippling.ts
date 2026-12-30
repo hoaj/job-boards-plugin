@@ -28,7 +28,7 @@ export type Detail = z.infer<typeof job>;
 
 /** A company slug from a board link (ats.rippling.com/<slug>/jobs, with or without a language segment), or the slug as given. */
 export function slugOf(company: string): string {
-  const m = /^(?:https?:\/\/)?ats\.rippling\.com\/(?:[a-z]{2}(?:-[A-Z]{2})?\/)?([^/?#]+)/i.exec(company.trim());
+  const m = /^(?:https?:\/\/)?ats\.rippling\.com\/(?:[a-z]{2}(?:-[a-z0-9]{2,3})?\/(?!jobs(?:[/?#]|$)))?([^/?#]+)/i.exec(company.trim());
   return (m ? m[1]! : company.trim()).toLowerCase();
 }
 

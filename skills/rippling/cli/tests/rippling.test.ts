@@ -34,6 +34,8 @@ test("slugOf", () => {
   expect(slugOf("Acme")).toBe("acme");
   expect(slugOf("https://ats.rippling.com/acme/jobs")).toBe("acme");
   expect(slugOf("https://ats.rippling.com/en-GB/acme/jobs/" + ID)).toBe("acme");
+  expect(slugOf("https://ats.rippling.com/es-419/acme/jobs")).toBe("acme");
+  expect(slugOf("https://ats.rippling.com/ab/jobs")).toBe("ab");
 });
 
 describe("job list", () => {
