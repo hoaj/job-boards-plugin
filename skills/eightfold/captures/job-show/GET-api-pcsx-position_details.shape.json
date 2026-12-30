@@ -1,0 +1,473 @@
+{
+  "operation": "GET /api/pcsx/position_details",
+  "kind": "rest",
+  "effect": "read",
+  "resourceType": "xhr",
+  "host": ":id.eightfold.ai",
+  "method": "GET",
+  "path": "/api/pcsx/position_details",
+  "request": {
+    "headers": {
+      "accept": "application/json, text/plain, */*",
+      "cookie": null,
+      "referer": null,
+      "sec-ch-ua": null,
+      "sec-ch-ua-mobile": null,
+      "sec-ch-ua-platform": null,
+      "user-agent": null,
+      "x-browser-request-time": null,
+      "x-csrf-token": null
+    },
+    "query": {
+      "type": "object",
+      "fields": {
+        "position_id": {
+          "type": "string"
+        },
+        "domain": {
+          "type": "string"
+        },
+        "hl": {
+          "type": "string"
+        }
+      }
+    }
+  },
+  "responses": [
+    {
+      "status": 200,
+      "contentType": "application/json",
+      "headers": {
+        "alt-svc": null,
+        "cache-control": null,
+        "content-encoding": null,
+        "content-security-policy": null,
+        "content-type": "application/json",
+        "date": null,
+        "expires": null,
+        "pragma": null,
+        "referrer-policy": null,
+        "server": null,
+        "strict-transport-security": null,
+        "vary": null,
+        "via": null,
+        "x-amz-cf-id": null,
+        "x-amz-cf-pop": null,
+        "x-cache": null,
+        "x-content-type-options": null,
+        "x-csrf-token": null,
+        "x-ef-cid": null,
+        "x-ef-iid": null,
+        "x-ef-ns": null,
+        "x-ef-req-endpoint": null,
+        "x-ef-trace-id": null,
+        "x-frame-options": null
+      },
+      "body": {
+        "kind": "json",
+        "shape": {
+          "type": "object",
+          "fields": {
+            "status": {
+              "type": "number"
+            },
+            "error": {
+              "type": "object",
+              "fields": {
+                "message": {
+                  "type": "string"
+                },
+                "body": {
+                  "type": "string"
+                }
+              }
+            },
+            "data": {
+              "type": "object",
+              "fields": {
+                "id": {
+                  "type": "number"
+                },
+                "displayJobId": {
+                  "type": "string"
+                },
+                "name": {
+                  "type": "string"
+                },
+                "locations": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "standardizedLocations": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "postedTs": {
+                  "type": "number"
+                },
+                "stars": {
+                  "type": "number"
+                },
+                "department": {
+                  "type": "null"
+                },
+                "creationTs": {
+                  "type": "number"
+                },
+                "jobDescription": {
+                  "type": "string"
+                },
+                "location": {
+                  "type": "string"
+                },
+                "isHot": {
+                  "type": "number"
+                },
+                "workLocationOption": {
+                  "type": "string"
+                },
+                "locationFlexibility": {
+                  "type": "string"
+                },
+                "atsJobId": {
+                  "type": "string"
+                },
+                "positionUrl": {
+                  "type": "string"
+                },
+                "publicUrl": {
+                  "type": "string"
+                },
+                "jdHighlight": {
+                  "type": "array"
+                },
+                "positionExtraDetails": {
+                  "type": "object",
+                  "fields": {
+                    "videos": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "fields": {
+                          "url": {
+                            "type": "string"
+                          },
+                          "title": {
+                            "type": "string"
+                          },
+                          "description": {
+                            "type": "string"
+                          }
+                        }
+                      }
+                    },
+                    "blogs": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "fields": {
+                          "title": {
+                            "type": "string"
+                          },
+                          "description": {
+                            "type": "string"
+                          },
+                          "image": {
+                            "type": "string"
+                          },
+                          "url": {
+                            "type": "string"
+                          }
+                        }
+                      }
+                    },
+                    "perks": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "fields": {
+                          "title": {
+                            "type": "string"
+                          },
+                          "description": {
+                            "type": "string"
+                          },
+                          "image": {
+                            "type": "null"
+                          },
+                          "imageAlt": {
+                            "type": "null"
+                          },
+                          "icon": {
+                            "type": "string"
+                          },
+                          "isFavicon": {
+                            "type": "boolean"
+                          }
+                        }
+                      }
+                    },
+                    "pymww": {
+                      "type": "object",
+                      "fields": {
+                        "people": {
+                          "type": "array"
+                        },
+                        "count": {
+                          "type": "number"
+                        }
+                      }
+                    },
+                    "customContent": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "fields": {
+                          "body": {
+                            "type": "string"
+                          },
+                          "title": {
+                            "type": "string"
+                          }
+                        }
+                      }
+                    }
+                  }
+                },
+                "positionUserActions": {
+                  "type": "object",
+                  "fields": {
+                    "isSaved": {
+                      "type": "boolean"
+                    },
+                    "applyAction": {
+                      "type": "object",
+                      "fields": {
+                        "status": {
+                          "type": "string"
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            "metadata": {
+              "type": "null"
+            }
+          }
+        }
+      },
+      "htmlInJson": [
+        {
+          "path": "data.jobDescription",
+          "outline": [
+            {
+              "tag": "p",
+              "text": true,
+              "children": [
+                {
+                  "tag": "b",
+                  "text": true,
+                  "children": [
+                    {
+                      "tag": "i",
+                      "text": true
+                    }
+                  ]
+                },
+                {
+                  "tag": "span",
+                  "text": true,
+                  "many": true,
+                  "children": [
+                    {
+                      "tag": "span",
+                      "text": true
+                    }
+                  ]
+                },
+                {
+                  "tag": "br",
+                  "many": true
+                },
+                {
+                  "tag": "u",
+                  "children": [
+                    {
+                      "tag": "a",
+                      "attrs": [
+                        "href",
+                        "target"
+                      ],
+                      "text": true,
+                      "children": [
+                        {
+                          "tag": "span",
+                          "children": [
+                            {
+                              "tag": "span",
+                              "children": [
+                                {
+                                  "tag": "span",
+                                  "children": [
+                                    {
+                                      "tag": "span",
+                                      "classes": [
+                                        "WOR0"
+                                      ],
+                                      "text": true
+                                    },
+                                    {
+                                      "tag": "span",
+                                      "children": [
+                                        {
+                                          "tag": "span",
+                                          "children": [
+                                            {
+                                              "tag": "span",
+                                              "children": [
+                                                {
+                                                  "tag": "span",
+                                                  "text": true
+                                                }
+                                              ]
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "b",
+                      "children": [
+                        {
+                          "tag": "a",
+                          "attrs": [
+                            "href",
+                            "target"
+                          ],
+                          "children": [
+                            {
+                              "tag": "b",
+                              "text": true
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "many": true
+            },
+            {
+              "tag": "div",
+              "children": [
+                {
+                  "tag": "div",
+                  "many": true,
+                  "children": [
+                    {
+                      "tag": "p",
+                      "children": [
+                        {
+                          "tag": "span",
+                          "many": true,
+                          "children": [
+                            {
+                              "tag": "span",
+                              "text": true,
+                              "many": true,
+                              "children": [
+                                {
+                                  "tag": "span"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "b",
+                          "children": [
+                            {
+                              "tag": "span",
+                              "text": true
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "br"
+                        },
+                        {
+                          "tag": "i",
+                          "children": [
+                            {
+                              "tag": "span",
+                              "text": true
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "ul",
+                      "children": [
+                        {
+                          "tag": "li",
+                          "children": [
+                            {
+                              "tag": "p",
+                              "children": [
+                                {
+                                  "tag": "span",
+                                  "many": true,
+                                  "children": [
+                                    {
+                                      "tag": "span",
+                                      "text": true,
+                                      "many": true,
+                                      "children": [
+                                        {
+                                          "tag": "span",
+                                          "many": true
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "many": true
+                }
+              ],
+              "many": true
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "seen": 1,
+  "aborted": 0,
+  "html": true
+}

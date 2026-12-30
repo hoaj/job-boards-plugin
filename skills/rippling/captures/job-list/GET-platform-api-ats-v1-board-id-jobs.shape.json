@@ -1,0 +1,103 @@
+{
+  "operation": "GET /platform/api/ats/v1/board/:id/jobs",
+  "kind": "rest",
+  "effect": "read",
+  "navigation": true,
+  "resourceType": "document",
+  "host": "api.rippling.com",
+  "method": "GET",
+  "path": "/platform/api/ats/v1/board/:id/jobs",
+  "request": {
+    "headers": {
+      "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+      "sec-ch-ua": null,
+      "sec-ch-ua-mobile": null,
+      "sec-ch-ua-platform": null,
+      "upgrade-insecure-requests": null,
+      "user-agent": null
+    }
+  },
+  "responses": [
+    {
+      "status": 200,
+      "contentType": "application/json",
+      "headers": {
+        "access-control-allow-credentials": null,
+        "access-control-allow-headers": null,
+        "allow": null,
+        "alt-svc": null,
+        "cache-control": null,
+        "cf-cache-status": null,
+        "cf-ray": null,
+        "content-encoding": null,
+        "content-security-policy-report-only": null,
+        "content-type": "application/json",
+        "cross-origin-opener-policy": null,
+        "date": null,
+        "nel": null,
+        "referrer-policy": null,
+        "report-to": null,
+        "rippling-debug-meta": null,
+        "server": null,
+        "server-timing": null,
+        "strict-transport-security": null,
+        "timing-allow-origin": null,
+        "vary": null,
+        "x-content-type-options": null,
+        "x-envoy-upstream-service-time": null,
+        "x-frame-options": null,
+        "x-req-queue-duration-ms": null,
+        "x-req-real-processing-time-ms": null,
+        "x-rippling-request-id": null,
+        "x-xss-protection": null
+      },
+      "setCookies": [
+        "__cf_bm"
+      ],
+      "body": {
+        "kind": "json",
+        "shape": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "fields": {
+              "uuid": {
+                "type": "string"
+              },
+              "name": {
+                "type": "string"
+              },
+              "department": {
+                "type": "object",
+                "fields": {
+                  "id": {
+                    "type": "string"
+                  },
+                  "label": {
+                    "type": "string"
+                  }
+                }
+              },
+              "url": {
+                "type": "string"
+              },
+              "workLocation": {
+                "type": "object",
+                "fields": {
+                  "label": {
+                    "type": "string"
+                  },
+                  "id": {
+                    "type": "string"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  ],
+  "seen": 1,
+  "aborted": 0
+}

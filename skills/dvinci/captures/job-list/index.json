@@ -1,0 +1,23 @@
+{
+  "task": "job-list",
+  "startPath": "/jobPublication/list.json",
+  "write": false,
+  "operations": [
+    {
+      "operation": "GET /jobPublication/list.json",
+      "kind": "rest",
+      "effect": "read",
+      "navigation": true,
+      "html": true,
+      "method": "GET",
+      "host": "budenheim.dvinci-hr.com",
+      "path": "/jobPublication/list.json",
+      "file": "GET-jobPublication-list.json.shape.json",
+      "pages": [
+        "/jobPublication/list.json"
+      ],
+      "seen": 1,
+      "aborted": 0
+    }
+  ]
+}

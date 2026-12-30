@@ -1,0 +1,23 @@
+{
+  "task": "job-show",
+  "startPath": "/Recruiting/Jobs/Details/:id",
+  "write": false,
+  "operations": [
+    {
+      "operation": "GET /Recruiting/Jobs/Details/:id",
+      "kind": "rest",
+      "effect": "read",
+      "navigation": true,
+      "html": true,
+      "method": "GET",
+      "host": "recruiting.paylocity.com",
+      "path": "/Recruiting/Jobs/Details/:id",
+      "file": "GET-Recruiting-Jobs-Details-id.shape.json",
+      "pages": [
+        "/Recruiting/Jobs/Details/:id"
+      ],
+      "seen": 1,
+      "aborted": 0
+    }
+  ]
+}

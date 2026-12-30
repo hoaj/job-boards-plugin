@@ -1,0 +1,313 @@
+{
+  "operation": "GET /jobs/Careers",
+  "kind": "rest",
+  "effect": "read",
+  "navigation": true,
+  "resourceType": "document",
+  "host": "agileengine.zohorecruit.com",
+  "method": "GET",
+  "path": "/jobs/Careers",
+  "request": {
+    "headers": {
+      "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+      "sec-ch-ua": null,
+      "sec-ch-ua-mobile": null,
+      "sec-ch-ua-platform": null,
+      "upgrade-insecure-requests": null,
+      "user-agent": null
+    }
+  },
+  "responses": [
+    {
+      "status": 200,
+      "contentType": "text/html",
+      "headers": {
+        "cache-control": null,
+        "clientversion": null,
+        "connection": null,
+        "content-encoding": null,
+        "content-language": null,
+        "content-security-policy-report-only": null,
+        "content-type": "text/html",
+        "date": null,
+        "expires": null,
+        "pragma": null,
+        "server": null,
+        "strict-transport-security": null,
+        "transfer-encoding": null,
+        "vary": null,
+        "x-content-type-options": null,
+        "x-frame-options": null
+      },
+      "setCookies": [
+        "crmcsr",
+        "zalb_528e65db17"
+      ],
+      "body": {
+        "kind": "html",
+        "outline": [
+          {
+            "tag": "script",
+            "jsVars": {
+              "fingerPrintJSONForCDNPath": {
+                "type": "record",
+                "values": {
+                  "type": "string"
+                }
+              },
+              "crmConstants": {
+                "type": "object",
+                "fields": {
+                  "fontList": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "fields": {
+                        "name": {
+                          "type": "string"
+                        },
+                        "id": {
+                          "type": "string"
+                        },
+                        "family": {
+                          "type": "string"
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          {
+            "tag": "body",
+            "classes": [
+              "cw-spmenu-push",
+              "font-montserrat"
+            ],
+            "attrs": [
+              "data-custom-font-family"
+            ],
+            "children": [
+              {
+                "tag": "script",
+                "attrs": [
+                  "type"
+                ],
+                "type": "text/javascript",
+                "jsVars": {
+                  "zia": {
+                    "type": "object",
+                    "fields": {}
+                  },
+                  "ziaChatBotData": {
+                    "type": "object",
+                    "fields": {}
+                  },
+                  "ziaSBotData": {
+                    "type": "object",
+                    "fields": {}
+                  },
+                  "resumeSupportedContentTypes": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "customOnboardingSentences": {
+                    "type": "array"
+                  },
+                  "sentence1": {
+                    "type": "object",
+                    "fields": {}
+                  },
+                  "sentence2": {
+                    "type": "object",
+                    "fields": {}
+                  },
+                  "sentence3": {
+                    "type": "object",
+                    "fields": {}
+                  },
+                  "customSessionData": {
+                    "type": "object",
+                    "fields": {}
+                  },
+                  "paramJSON": {
+                    "type": "object",
+                    "fields": {}
+                  },
+                  "formFieldValues": {
+                    "type": "object",
+                    "fields": {}
+                  }
+                },
+                "jsVarsRepeated": [
+                  "customSessionData"
+                ]
+              },
+              {
+                "tag": "script",
+                "jsVars": {
+                  "moduleApiMapping": {
+                    "type": "object",
+                    "fields": {}
+                  },
+                  "idModuleMapping": {
+                    "type": "object",
+                    "fields": {}
+                  },
+                  "CVRCust": {
+                    "type": "object",
+                    "fields": {}
+                  },
+                  "groupInfo": {
+                    "type": "object",
+                    "fields": {}
+                  }
+                }
+              },
+              {
+                "tag": "div",
+                "id": "ajax_load_tab",
+                "classes": [
+                  "slider_loading"
+                ],
+                "attrs": [
+                  "data-dispcount"
+                ],
+                "children": [
+                  {
+                    "tag": "div",
+                    "classes": [
+                      "loading_line"
+                    ],
+                    "attrs": [
+                      "data-zcqa"
+                    ]
+                  },
+                  {
+                    "tag": "div",
+                    "classes": [
+                      "dot1",
+                      "loading_break"
+                    ]
+                  },
+                  {
+                    "tag": "div",
+                    "classes": [
+                      "dot2",
+                      "loading_break"
+                    ]
+                  },
+                  {
+                    "tag": "div",
+                    "classes": [
+                      "dot3",
+                      "loading_break"
+                    ]
+                  },
+                  {
+                    "tag": "div",
+                    "classes": [
+                      "dot4",
+                      "loading_break"
+                    ]
+                  }
+                ]
+              },
+              {
+                "tag": "career-cookie-consent",
+                "attrs": [
+                  "gtm-enabled",
+                  "lt-prop-brand-color",
+                  "prevent-banner"
+                ]
+              },
+              {
+                "tag": "input",
+                "id": "pageJson",
+                "attrs": [
+                  "type",
+                  "value"
+                ],
+                "type": "hidden"
+              },
+              {
+                "tag": "input",
+                "id": "moduleMeta",
+                "attrs": [
+                  "type",
+                  "value"
+                ],
+                "type": "hidden"
+              },
+              {
+                "tag": "input",
+                "id": "jobs",
+                "attrs": [
+                  "type",
+                  "value"
+                ],
+                "type": "hidden"
+              },
+              {
+                "tag": "input",
+                "id": "meta",
+                "attrs": [
+                  "type",
+                  "value"
+                ],
+                "type": "hidden"
+              },
+              {
+                "tag": "div",
+                "classes": [
+                  "cw-crawlable-job"
+                ],
+                "children": [
+                  {
+                    "tag": "h1",
+                    "text": true
+                  },
+                  {
+                    "tag": "ul",
+                    "children": [
+                      {
+                        "tag": "li",
+                        "text": true,
+                        "children": [
+                          {
+                            "tag": "a",
+                            "attrs": [
+                              "href"
+                            ],
+                            "text": true
+                          }
+                        ],
+                        "many": true
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "tag": "div",
+                "id": "career-website-main",
+                "classes": [
+                  "cw-live"
+                ],
+                "attrs": [
+                  "data-candidateloginsession"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "seen": 1,
+  "aborted": 0,
+  "html": true
+}

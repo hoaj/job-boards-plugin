@@ -1,0 +1,23 @@
+{
+  "task": "job-list",
+  "startPath": "/companies/:id",
+  "write": false,
+  "operations": [
+    {
+      "operation": "GET /companies/:id",
+      "kind": "rest",
+      "effect": "read",
+      "navigation": true,
+      "html": true,
+      "method": "GET",
+      "host": "join.com",
+      "path": "/companies/:id",
+      "file": "GET-companies-id.shape.json",
+      "pages": [
+        "/companies/:id"
+      ],
+      "seen": 1,
+      "aborted": 0
+    }
+  ]
+}

@@ -1,0 +1,431 @@
+{
+  "operation": "GET /recruiting/jobs/All/:id",
+  "kind": "rest",
+  "effect": "read",
+  "navigation": true,
+  "resourceType": "document",
+  "host": "recruiting.paylocity.com",
+  "method": "GET",
+  "path": "/recruiting/jobs/All/:id",
+  "request": {
+    "headers": {
+      "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+      "sec-ch-ua": null,
+      "sec-ch-ua-mobile": null,
+      "sec-ch-ua-platform": null,
+      "upgrade-insecure-requests": null,
+      "user-agent": null
+    }
+  },
+  "responses": [
+    {
+      "status": 200,
+      "contentType": "text/html",
+      "headers": {
+        "cache-control": null,
+        "connection": null,
+        "content-encoding": null,
+        "content-length": null,
+        "content-type": "text/html",
+        "date": null,
+        "referrer-policy": null,
+        "strict-transport-security": null,
+        "vary": null,
+        "x-content-type-options": null,
+        "x-xss-protection": null
+      },
+      "setCookies": [
+        "ASP.NET_SessionId",
+        "BIGipServerDC1ProdATPub_Pool",
+        "TS0134988b"
+      ],
+      "body": {
+        "kind": "html",
+        "outline": [
+          {
+            "tag": "script",
+            "jsVars": {
+              "dataLayer": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "fields": {
+                    "recruiting_module_number": {
+                      "type": "string",
+                      "format": "numeric"
+                    },
+                    "global_environment": {
+                      "type": "string"
+                    },
+                    "product_type": {
+                      "type": "string"
+                    },
+                    "product_type_detail": {
+                      "type": "string"
+                    },
+                    "platform": {
+                      "type": "string"
+                    },
+                    "version": {
+                      "type": "string"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          {
+            "tag": "body",
+            "classes": [
+              "citrus"
+            ],
+            "children": [
+              {
+                "tag": "citrus-banners",
+                "many": true
+              },
+              {
+                "tag": "div",
+                "id": "applicant-tracking",
+                "classes": [
+                  "body-content",
+                  "container"
+                ],
+                "children": [
+                  {
+                    "tag": "div",
+                    "id": "app",
+                    "children": [
+                      {
+                        "tag": "div",
+                        "id": ":id",
+                        "classes": [
+                          "container"
+                        ],
+                        "children": [
+                          {
+                            "tag": "div",
+                            "children": [
+                              {
+                                "tag": "div",
+                                "classes": [
+                                  "upgrade-browser"
+                                ],
+                                "children": [
+                                  {
+                                    "tag": "div",
+                                    "classes": [
+                                      "row"
+                                    ],
+                                    "children": [
+                                      {
+                                        "tag": "div",
+                                        "classes": [
+                                          "bottom-space",
+                                          "col-xs-:id"
+                                        ],
+                                        "children": [
+                                          {
+                                            "tag": "h2",
+                                            "text": true,
+                                            "children": [
+                                              {
+                                                "tag": "i",
+                                                "classes": [
+                                                  "icon-important",
+                                                  "size-large"
+                                                ]
+                                              }
+                                            ]
+                                          }
+                                        ]
+                                      },
+                                      {
+                                        "tag": "div",
+                                        "classes": [
+                                          "col-xs-6"
+                                        ],
+                                        "children": [
+                                          {
+                                            "tag": "p",
+                                            "text": true
+                                          },
+                                          {
+                                            "tag": "div",
+                                            "classes": [
+                                              "demo-laptop"
+                                            ],
+                                            "children": [
+                                              {
+                                                "tag": "img",
+                                                "classes": [
+                                                  "image-space"
+                                                ],
+                                                "attrs": [
+                                                  "alt",
+                                                  "src"
+                                                ]
+                                              }
+                                            ]
+                                          }
+                                        ],
+                                        "many": true
+                                      },
+                                      {
+                                        "tag": "div",
+                                        "classes": [
+                                          "col-xs-:id"
+                                        ],
+                                        "children": [
+                                          {
+                                            "tag": "h3",
+                                            "text": true
+                                          }
+                                        ]
+                                      },
+                                      {
+                                        "tag": "div",
+                                        "classes": [
+                                          "col-md-4",
+                                          "col-xs-:id"
+                                        ],
+                                        "children": [
+                                          {
+                                            "tag": "a",
+                                            "attrs": [
+                                              "href",
+                                              "rel",
+                                              "target"
+                                            ],
+                                            "children": [
+                                              {
+                                                "tag": "div",
+                                                "classes": [
+                                                  "browser-box"
+                                                ],
+                                                "children": [
+                                                  {
+                                                    "tag": "img",
+                                                    "classes": [
+                                                      "browser-logo"
+                                                    ],
+                                                    "attrs": [
+                                                      "alt",
+                                                      "src"
+                                                    ]
+                                                  },
+                                                  {
+                                                    "tag": "br"
+                                                  },
+                                                  {
+                                                    "tag": "h3",
+                                                    "classes": [
+                                                      "center"
+                                                    ],
+                                                    "text": true
+                                                  }
+                                                ]
+                                              }
+                                            ]
+                                          }
+                                        ],
+                                        "many": true
+                                      }
+                                    ],
+                                    "many": true
+                                  },
+                                  {
+                                    "tag": "div",
+                                    "classes": [
+                                      "col-xs-:id"
+                                    ],
+                                    "children": [
+                                      {
+                                        "tag": "h3",
+                                        "classes": [
+                                          "bottom-space"
+                                        ],
+                                        "text": true
+                                      },
+                                      {
+                                        "tag": "p",
+                                        "text": true,
+                                        "children": [
+                                          {
+                                            "tag": "strong",
+                                            "text": true
+                                          }
+                                        ],
+                                        "many": true
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "tag": "script",
+                "jsVars": {
+                  "pageData": {
+                    "type": "object",
+                    "fields": {
+                      "CookieBannerScriptSource": {
+                        "type": "string"
+                      },
+                      "Departments": {
+                        "type": "array",
+                        "items": {
+                          "type": "string"
+                        }
+                      },
+                      "IsLeadJoinEnabled": {
+                        "type": "boolean"
+                      },
+                      "Jobs": {
+                        "type": "array",
+                        "items": {
+                          "type": "object",
+                          "fields": {
+                            "JobId": {
+                              "type": "number"
+                            },
+                            "JobTitle": {
+                              "type": "string"
+                            },
+                            "LocationName": {
+                              "type": "string"
+                            },
+                            "ShouldDisplayLocation": {
+                              "type": "boolean"
+                            },
+                            "PublishedDate": {
+                              "type": "string",
+                              "format": "datetime"
+                            },
+                            "Description": {
+                              "type": "string"
+                            },
+                            "IsInternal": {
+                              "type": "boolean"
+                            },
+                            "HiringDepartment": {
+                              "type": "null"
+                            },
+                            "JobLocation": {
+                              "type": "object",
+                              "fields": {
+                                "LocationId": {
+                                  "type": "number"
+                                },
+                                "ModuleId": {
+                                  "type": "number"
+                                },
+                                "Name": {
+                                  "type": "string"
+                                },
+                                "Address": {
+                                  "type": "string"
+                                },
+                                "Address2": {
+                                  "type": "null"
+                                },
+                                "Metro": {
+                                  "type": "null"
+                                },
+                                "City": {
+                                  "type": "string"
+                                },
+                                "State": {
+                                  "type": "string"
+                                },
+                                "Zip": {
+                                  "type": "string",
+                                  "format": "numeric"
+                                },
+                                "Country": {
+                                  "type": "string"
+                                },
+                                "County": {
+                                  "type": "null"
+                                },
+                                "SmartyAddressId": {
+                                  "type": "string"
+                                }
+                              }
+                            },
+                            "IsRemote": {
+                              "type": "boolean"
+                            },
+                            "IndeedRemoteType": {
+                              "type": "number"
+                            }
+                          }
+                        }
+                      },
+                      "LeadJoinUrl": {
+                        "type": "string"
+                      },
+                      "Locations": {
+                        "type": "array",
+                        "items": {
+                          "type": "string"
+                        }
+                      },
+                      "LogoHref": {
+                        "type": "null"
+                      },
+                      "LogoUrl": {
+                        "type": "string"
+                      },
+                      "ModuleId": {
+                        "type": "string",
+                        "format": "numeric"
+                      },
+                      "ModuleTitle": {
+                        "type": "string"
+                      },
+                      "ShouldShowVideo": {
+                        "type": "boolean"
+                      },
+                      "ShowInternal": {
+                        "type": "boolean"
+                      },
+                      "TrackingPixels": {
+                        "type": "array"
+                      },
+                      "UsesBranding": {
+                        "type": "boolean"
+                      },
+                      "VideoMeta": {
+                        "type": "null"
+                      },
+                      "VideoPlayerCdn": {
+                        "type": "string"
+                      },
+                      "PrivacyPolicyUrl": {
+                        "type": "null"
+                      },
+                      "DisableDefaultPrivacyPolicyToggle": {
+                        "type": "boolean"
+                      }
+                    }
+                  }
+                }
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "seen": 1,
+  "aborted": 0,
+  "html": true
+}

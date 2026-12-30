@@ -1,0 +1,23 @@
+{
+  "task": "job-list",
+  "startPath": "/jobs/Careers",
+  "write": false,
+  "operations": [
+    {
+      "operation": "GET /jobs/Careers",
+      "kind": "rest",
+      "effect": "read",
+      "navigation": true,
+      "html": true,
+      "method": "GET",
+      "host": "agileengine.zohorecruit.com",
+      "path": "/jobs/Careers",
+      "file": "GET-jobs-Careers.shape.json",
+      "pages": [
+        "/jobs/Careers"
+      ],
+      "seen": 1,
+      "aborted": 0
+    }
+  ]
+}

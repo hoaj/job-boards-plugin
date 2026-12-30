@@ -1,0 +1,23 @@
+{
+  "task": "job-show",
+  "startPath": "/platform/api/ats/v1/board/:id/jobs/:id2",
+  "write": false,
+  "operations": [
+    {
+      "operation": "GET /platform/api/ats/v1/board/:id/jobs/:id2",
+      "kind": "rest",
+      "effect": "read",
+      "navigation": true,
+      "html": true,
+      "method": "GET",
+      "host": "api.rippling.com",
+      "path": "/platform/api/ats/v1/board/:id/jobs/:id2",
+      "file": "GET-platform-api-ats-v1-board-id-jobs-id2.shape.json",
+      "pages": [
+        "/platform/api/ats/v1/board/:id/jobs/:id2"
+      ],
+      "seen": 1,
+      "aborted": 0
+    }
+  ]
+}

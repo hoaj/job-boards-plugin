@@ -7,7 +7,7 @@ export default defineSite({
   plugin: "job-boards",
   skill: "ashby",
   repo: "hoaj/job-boards-plugin",
-  version: "0.1.1",
+  version: "0.2.0",
   generatedWith: "0.37.0",
   origin: "https://api.ashbyhq.com",
   graphqlPath: "/graphql",

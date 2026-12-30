@@ -1,0 +1,23 @@
+{
+  "task": "job-list",
+  "startPath": "/postings.json",
+  "write": false,
+  "operations": [
+    {
+      "operation": "GET /postings.json",
+      "kind": "rest",
+      "effect": "read",
+      "navigation": true,
+      "html": true,
+      "method": "GET",
+      "host": ":id.pinpointhq.com",
+      "path": "/postings.json",
+      "file": "id.pinpointhq.com-GET-postings.json.shape.json",
+      "pages": [
+        ":id.pinpointhq.com/postings.json"
+      ],
+      "seen": 1,
+      "aborted": 0
+    }
+  ]
+}

@@ -1,0 +1,329 @@
+{
+  "operation": "GET /json",
+  "kind": "rest",
+  "effect": "read",
+  "navigation": true,
+  "resourceType": "document",
+  "host": "handsome-brook-farms.breezy.hr",
+  "method": "GET",
+  "path": "/json",
+  "request": {
+    "headers": {
+      "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+      "sec-ch-ua": null,
+      "sec-ch-ua-mobile": null,
+      "sec-ch-ua-platform": null,
+      "upgrade-insecure-requests": null,
+      "user-agent": null
+    }
+  },
+  "responses": [
+    {
+      "status": 200,
+      "contentType": "application/json",
+      "headers": {
+        "access-control-allow-headers": null,
+        "access-control-allow-methods": null,
+        "access-control-allow-origin": null,
+        "alt-svc": null,
+        "content-encoding": null,
+        "content-security-policy": null,
+        "content-type": "application/json",
+        "date": null,
+        "etag": null,
+        "permissions-policy": null,
+        "referrer-policy": null,
+        "server": null,
+        "strict-transport-security": null,
+        "vary": null,
+        "via": null,
+        "x-amz-cf-id": null,
+        "x-amz-cf-pop": null,
+        "x-cache": null,
+        "x-content-type-options": null,
+        "x-envoy-upstream-service-time": null,
+        "x-powered-by": null,
+        "x-trace-id": null
+      },
+      "body": {
+        "kind": "json",
+        "shape": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "fields": {
+              "id": {
+                "type": "string"
+              },
+              "friendly_id": {
+                "type": "string"
+              },
+              "name": {
+                "type": "string"
+              },
+              "url": {
+                "type": "string"
+              },
+              "published_date": {
+                "type": "string",
+                "format": "datetime"
+              },
+              "type": {
+                "type": "object",
+                "fields": {
+                  "id": {
+                    "type": "string"
+                  },
+                  "name": {
+                    "type": "string"
+                  }
+                }
+              },
+              "location": {
+                "type": "object",
+                "fields": {
+                  "country": {
+                    "type": "object",
+                    "fields": {
+                      "name": {
+                        "type": "string"
+                      },
+                      "id": {
+                        "type": "string"
+                      }
+                    }
+                  },
+                  "state": {
+                    "type": "object",
+                    "fields": {
+                      "id": {
+                        "type": "string"
+                      },
+                      "name": {
+                        "type": "string"
+                      }
+                    }
+                  },
+                  "primary": {
+                    "type": "boolean"
+                  },
+                  "is_remote": {
+                    "type": "boolean"
+                  },
+                  "remote_details": {
+                    "type": "object",
+                    "fields": {
+                      "value": {
+                        "type": "string"
+                      },
+                      "label": {
+                        "type": "string"
+                      }
+                    }
+                  },
+                  "name": {
+                    "type": "string"
+                  },
+                  "city": {
+                    "type": "string"
+                  },
+                  "id": {
+                    "type": "string"
+                  },
+                  "streetAddress": {
+                    "type": "object",
+                    "fields": {
+                      "location": {
+                        "type": "string"
+                      },
+                      "isOther": {
+                        "type": "boolean"
+                      },
+                      "custom": {
+                        "type": "string"
+                      },
+                      "streetAddress": {
+                        "type": "string"
+                      },
+                      "components": {
+                        "type": "array",
+                        "items": {
+                          "type": "object",
+                          "fields": {
+                            "long_name": {
+                              "type": "string"
+                            },
+                            "short_name": {
+                              "type": "string"
+                            },
+                            "types": {
+                              "type": "array",
+                              "items": {
+                                "type": "string"
+                              }
+                            }
+                          }
+                        }
+                      }
+                    },
+                    "optional": [
+                      "components",
+                      "custom",
+                      "isOther",
+                      "streetAddress"
+                    ]
+                  }
+                },
+                "optional": [
+                  "city",
+                  "id",
+                  "remote_details",
+                  "state",
+                  "streetAddress"
+                ]
+              },
+              "department": {
+                "type": "union",
+                "anyOf": [
+                  {
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "salary": {
+                "type": "string"
+              },
+              "company": {
+                "type": "object",
+                "fields": {
+                  "name": {
+                    "type": "string"
+                  },
+                  "logo_url": {
+                    "type": "null"
+                  },
+                  "friendly_id": {
+                    "type": "string"
+                  },
+                  "isMultipleLocationsEnabled": {
+                    "type": "boolean"
+                  }
+                }
+              },
+              "locations": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "fields": {
+                    "country": {
+                      "type": "object",
+                      "fields": {
+                        "name": {
+                          "type": "string"
+                        },
+                        "id": {
+                          "type": "string"
+                        }
+                      }
+                    },
+                    "state": {
+                      "type": "object",
+                      "fields": {
+                        "id": {
+                          "type": "string"
+                        },
+                        "name": {
+                          "type": "string"
+                        }
+                      }
+                    },
+                    "primary": {
+                      "type": "boolean"
+                    },
+                    "is_remote": {
+                      "type": "boolean"
+                    },
+                    "remote_details": {
+                      "type": "object",
+                      "fields": {
+                        "value": {
+                          "type": "string"
+                        },
+                        "label": {
+                          "type": "string"
+                        }
+                      }
+                    },
+                    "name": {
+                      "type": "string"
+                    },
+                    "id": {
+                      "type": "string"
+                    },
+                    "city": {
+                      "type": "string"
+                    },
+                    "streetAddress": {
+                      "type": "object",
+                      "fields": {
+                        "location": {
+                          "type": "string"
+                        },
+                        "isOther": {
+                          "type": "boolean"
+                        },
+                        "custom": {
+                          "type": "string"
+                        },
+                        "streetAddress": {
+                          "type": "string"
+                        },
+                        "components": {
+                          "type": "array",
+                          "items": {
+                            "type": "object",
+                            "fields": {
+                              "long_name": {
+                                "type": "string"
+                              },
+                              "short_name": {
+                                "type": "string"
+                              },
+                              "types": {
+                                "type": "array",
+                                "items": {
+                                  "type": "string"
+                                }
+                              }
+                            }
+                          }
+                        }
+                      },
+                      "optional": [
+                        "components",
+                        "custom",
+                        "isOther",
+                        "streetAddress"
+                      ]
+                    }
+                  },
+                  "optional": [
+                    "city",
+                    "remote_details",
+                    "state",
+                    "streetAddress"
+                  ]
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  ],
+  "seen": 1,
+  "aborted": 0
+}
