@@ -1,0 +1,252 @@
+{
+  "operation": "GET /api/apply/v2/jobs/:id",
+  "kind": "rest",
+  "effect": "read",
+  "resourceType": "fetch",
+  "host": ":id.eightfold.ai",
+  "method": "GET",
+  "path": "/api/apply/v2/jobs/:id",
+  "request": {
+    "headers": {
+      "accept": "*/*",
+      "content-type": "application/json",
+      "cookie": null,
+      "referer": null,
+      "sec-ch-ua": null,
+      "sec-ch-ua-mobile": null,
+      "sec-ch-ua-platform": null,
+      "user-agent": null,
+      "x-browser-request-time": null
+    },
+    "query": {
+      "type": "object",
+      "fields": {
+        "domain": {
+          "type": "string"
+        }
+      }
+    }
+  },
+  "responses": [
+    {
+      "status": 200,
+      "contentType": "application/json",
+      "headers": {
+        "alt-svc": null,
+        "cache-control": null,
+        "content-encoding": null,
+        "content-security-policy": null,
+        "content-type": "application/json",
+        "date": null,
+        "expires": null,
+        "pragma": null,
+        "referrer-policy": null,
+        "server": null,
+        "strict-transport-security": null,
+        "vary": null,
+        "via": null,
+        "x-amz-cf-id": null,
+        "x-amz-cf-pop": null,
+        "x-cache": null,
+        "x-content-type-options": null,
+        "x-csrf-token": null,
+        "x-ef-cid": null,
+        "x-ef-iid": null,
+        "x-ef-ns": null,
+        "x-ef-req-endpoint": null,
+        "x-ef-trace-id": null,
+        "x-frame-options": null
+      },
+      "body": {
+        "kind": "json",
+        "shape": {
+          "type": "object",
+          "fields": {
+            "id": {
+              "type": "number"
+            },
+            "name": {
+              "type": "string"
+            },
+            "posting_name": {
+              "type": "string"
+            },
+            "location": {
+              "type": "string"
+            },
+            "locations": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "hot": {
+              "type": "number"
+            },
+            "department": {
+              "type": "string"
+            },
+            "business_unit": {
+              "type": "string"
+            },
+            "t_update": {
+              "type": "number"
+            },
+            "t_create": {
+              "type": "number"
+            },
+            "ats_job_id": {
+              "type": "string"
+            },
+            "display_job_id": {
+              "type": "string"
+            },
+            "type": {
+              "type": "string"
+            },
+            "job_description": {
+              "type": "string"
+            },
+            "id_locale": {
+              "type": "string"
+            },
+            "locale": {
+              "type": "string"
+            },
+            "stars": {
+              "type": "number"
+            },
+            "medallionProgram": {
+              "type": "null"
+            },
+            "location_flexibility": {
+              "type": "null"
+            },
+            "work_location_option": {
+              "type": "null"
+            },
+            "canonicalPositionUrl": {
+              "type": "string"
+            },
+            "isPrivate": {
+              "type": "boolean"
+            },
+            "urls": {
+              "type": "object",
+              "fields": {
+                "links": {
+                  "type": "object",
+                  "fields": {
+                    "blogs": {
+                      "type": "array"
+                    },
+                    "videos": {
+                      "type": "array"
+                    }
+                  }
+                }
+              }
+            },
+            "preApplyInfoBanner": {
+              "type": "object",
+              "fields": {}
+            },
+            "custom_JD": {
+              "type": "object",
+              "fields": {
+                "enable": {
+                  "type": "boolean"
+                }
+              }
+            },
+            "upload_resume_before_apply": {
+              "type": "boolean"
+            },
+            "hideUploadResumeOption": {
+              "type": "boolean"
+            }
+          }
+        }
+      },
+      "htmlInJson": [
+        {
+          "path": "job_description",
+          "outline": [
+            {
+              "tag": "p",
+              "text": true,
+              "children": [
+                {
+                  "tag": "a",
+                  "attrs": [
+                    "href",
+                    "target"
+                  ],
+                  "text": true
+                },
+                {
+                  "tag": "b",
+                  "text": true,
+                  "many": true,
+                  "children": [
+                    {
+                      "tag": "span",
+                      "text": true
+                    }
+                  ]
+                }
+              ],
+              "many": true
+            },
+            {
+              "tag": "br",
+              "many": true
+            },
+            {
+              "tag": "h1",
+              "text": true,
+              "children": [
+                {
+                  "tag": "br"
+                }
+              ],
+              "many": true
+            },
+            {
+              "tag": "ul",
+              "children": [
+                {
+                  "tag": "li",
+                  "text": true,
+                  "many": true,
+                  "children": [
+                    {
+                      "tag": "b",
+                      "text": true
+                    },
+                    {
+                      "tag": "p",
+                      "children": [
+                        {
+                          "tag": "span",
+                          "text": true
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "many": true
+            },
+            {
+              "tag": "h3"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "seen": 1,
+  "aborted": 0,
+  "html": true
+}

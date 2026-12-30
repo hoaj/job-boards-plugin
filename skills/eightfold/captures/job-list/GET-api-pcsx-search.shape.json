@@ -1,0 +1,291 @@
+{
+  "operation": "GET /api/pcsx/search",
+  "kind": "rest",
+  "effect": "read",
+  "resourceType": "xhr",
+  "host": ":id.eightfold.ai",
+  "method": "GET",
+  "path": "/api/pcsx/search",
+  "request": {
+    "headers": {
+      "accept": "application/json, text/plain, */*",
+      "cookie": null,
+      "referer": null,
+      "sec-ch-ua": null,
+      "sec-ch-ua-mobile": null,
+      "sec-ch-ua-platform": null,
+      "user-agent": null,
+      "x-browser-request-time": null,
+      "x-csrf-token": null
+    },
+    "query": {
+      "type": "object",
+      "fields": {
+        "domain": {
+          "type": "string"
+        },
+        "query": {
+          "type": "string"
+        },
+        "location": {
+          "type": "string"
+        },
+        "start": {
+          "type": "string"
+        }
+      }
+    }
+  },
+  "responses": [
+    {
+      "status": 200,
+      "contentType": "application/json",
+      "headers": {
+        "alt-svc": null,
+        "cache-control": null,
+        "content-encoding": null,
+        "content-security-policy": null,
+        "content-type": "application/json",
+        "date": null,
+        "expires": null,
+        "pragma": null,
+        "referrer-policy": null,
+        "server": null,
+        "strict-transport-security": null,
+        "vary": null,
+        "via": null,
+        "x-amz-cf-id": null,
+        "x-amz-cf-pop": null,
+        "x-cache": null,
+        "x-content-type-options": null,
+        "x-csrf-token": null,
+        "x-ef-cid": null,
+        "x-ef-iid": null,
+        "x-ef-ns": null,
+        "x-ef-req-endpoint": null,
+        "x-ef-trace-id": null,
+        "x-frame-options": null
+      },
+      "body": {
+        "kind": "json",
+        "shape": {
+          "type": "object",
+          "fields": {
+            "status": {
+              "type": "number"
+            },
+            "error": {
+              "type": "object",
+              "fields": {
+                "message": {
+                  "type": "string"
+                },
+                "body": {
+                  "type": "string"
+                }
+              }
+            },
+            "data": {
+              "type": "object",
+              "fields": {
+                "positions": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "fields": {
+                      "id": {
+                        "type": "number"
+                      },
+                      "displayJobId": {
+                        "type": "string"
+                      },
+                      "name": {
+                        "type": "string"
+                      },
+                      "locations": {
+                        "type": "array",
+                        "items": {
+                          "type": "string"
+                        }
+                      },
+                      "standardizedLocations": {
+                        "type": "array",
+                        "items": {
+                          "type": "string"
+                        }
+                      },
+                      "postedTs": {
+                        "type": "number"
+                      },
+                      "solrScore": {
+                        "type": "null"
+                      },
+                      "stars": {
+                        "type": "number"
+                      },
+                      "department": {
+                        "type": "union",
+                        "anyOf": [
+                          {
+                            "type": "null"
+                          },
+                          {
+                            "type": "string"
+                          }
+                        ]
+                      },
+                      "creationTs": {
+                        "type": "number"
+                      },
+                      "isHot": {
+                        "type": "number"
+                      },
+                      "workLocationOption": {
+                        "type": "string"
+                      },
+                      "locationFlexibility": {
+                        "type": "union",
+                        "anyOf": [
+                          {
+                            "type": "string"
+                          },
+                          {
+                            "type": "null"
+                          }
+                        ]
+                      },
+                      "atsJobId": {
+                        "type": "string"
+                      },
+                      "positionUrl": {
+                        "type": "string"
+                      }
+                    }
+                  }
+                },
+                "filterDef": {
+                  "type": "object",
+                  "fields": {
+                    "facets": {
+                      "type": "object",
+                      "fields": {
+                        "locations": {
+                          "type": "array",
+                          "items": {
+                            "type": "array",
+                            "items": {
+                              "type": "union",
+                              "anyOf": [
+                                {
+                                  "type": "string"
+                                },
+                                {
+                                  "type": "number"
+                                }
+                              ]
+                            }
+                          }
+                        }
+                      }
+                    },
+                    "smartFilters": {
+                      "type": "array"
+                    },
+                    "allFilters": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "fields": {
+                          "type": {
+                            "type": "string"
+                          },
+                          "filterName": {
+                            "type": "string"
+                          },
+                          "title": {
+                            "type": "string"
+                          },
+                          "options": {
+                            "type": "array",
+                            "items": {
+                              "type": "object",
+                              "fields": {
+                                "label": {
+                                  "type": "string"
+                                },
+                                "value": {
+                                  "type": "string"
+                                }
+                              }
+                            }
+                          },
+                          "tooltip": {
+                            "type": "null"
+                          },
+                          "extraData": {
+                            "type": "object",
+                            "fields": {}
+                          },
+                          "displayCount": {
+                            "type": "number"
+                          },
+                          "translateOptions": {
+                            "type": "boolean"
+                          },
+                          "allowFreeText": {
+                            "type": "boolean"
+                          }
+                        }
+                      }
+                    }
+                  }
+                },
+                "count": {
+                  "type": "number"
+                },
+                "sortBy": {
+                  "type": "string"
+                },
+                "appliedFilters": {
+                  "type": "object",
+                  "fields": {}
+                },
+                "debug": {
+                  "type": "object",
+                  "fields": {}
+                },
+                "savedSearchMetadata": {
+                  "type": "object",
+                  "fields": {
+                    "savedSearchParamsHash": {
+                      "type": "null"
+                    },
+                    "isSavedSearchActive": {
+                      "type": "boolean"
+                    }
+                  }
+                },
+                "resultsMetaData": {
+                  "type": "object",
+                  "fields": {
+                    "usedFuzzSearch": {
+                      "type": "boolean"
+                    },
+                    "mocTitle": {
+                      "type": "null"
+                    }
+                  }
+                }
+              }
+            },
+            "metadata": {
+              "type": "null"
+            }
+          }
+        }
+      }
+    }
+  ],
+  "seen": 1,
+  "aborted": 0
+}

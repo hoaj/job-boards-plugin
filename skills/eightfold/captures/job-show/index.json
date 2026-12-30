@@ -1,0 +1,38 @@
+{
+  "task": "job-show",
+  "startPath": "/careers",
+  "write": false,
+  "operations": [
+    {
+      "operation": "GET /careers",
+      "kind": "rest",
+      "effect": "read",
+      "navigation": true,
+      "html": true,
+      "method": "GET",
+      "host": ":id.eightfold.ai",
+      "path": "/careers",
+      "file": "GET-careers.shape.json",
+      "pages": [
+        "/careers"
+      ],
+      "seen": 1,
+      "aborted": 0
+    },
+    {
+      "operation": "GET /api/pcsx/position_details",
+      "kind": "rest",
+      "effect": "read",
+      "html": true,
+      "method": "GET",
+      "host": ":id.eightfold.ai",
+      "path": "/api/pcsx/position_details",
+      "file": "GET-api-pcsx-position_details.shape.json",
+      "pages": [
+        "/careers"
+      ],
+      "seen": 1,
+      "aborted": 0
+    }
+  ]
+}
