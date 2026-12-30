@@ -1,11 +1,12 @@
 // d.vinci's public pages, from minimal made-up answers through the real Client with a fake fetch (no request leaves the test).
-import { afterEach, describe, expect, test } from "bun:test";
+import { afterEach, describe, expect, test, beforeEach } from "bun:test";
 import site from "../src/site";
 import jobList from "../src/commands/job-list";
 import { slugOf } from "../src/lib/dvinci";
 import { withBrowserHeaders } from "../src/runtime/browser-headers";
 import { Client } from "../src/runtime/call";
 import type { CommandCtx } from "../src/runtime/command";
+import { clearRobots } from "../src/lib/robots";
 import type { Board } from "../src/lib/job";
 import { failure, fakeFetch, makeDeps, tempHome } from "./helpers";
 
@@ -13,6 +14,7 @@ const CHROME = "Mozilla/5.0 (Macintosh) Chrome/999.0.0.0 Safari/537.36";
 const respond = (body: string, type: string, status = 200) => new Response(body, { status, headers: { "content-type": type } });
 
 let home = tempHome();
+beforeEach(clearRobots);
 afterEach(() => {
   home.cleanup();
   home = tempHome();
@@ -55,7 +57,7 @@ describe("job list", () => {
   test("reads the company's publications and leaves the contact person out", async () => {
     const { ctx, calls } = client(() => respond(FEED, "application/json"));
     const out = (await jobList.run({ company: "acme", details: true }, ctx)) as Board;
-    expect(calls.map((r) => r.url)).toEqual(["https://acme.dvinci-hr.com/jobPublication/list.json"]);
+    expect(calls.map((r) => r.url)).toEqual(["https://acme.dvinci-hr.com/robots.txt", "https://acme.dvinci-hr.com/jobPublication/list.json"]);
     expect(out.jobs[0]).toMatchObject({ id: "7", country: "DE", location: "Berlin, Germany", employmentType: "full-time", requisitionId: "R-1", descriptionText: "Hello\n\nRun it" });
     expect(JSON.stringify(out)).not.toContain("ada@example.test");
   });

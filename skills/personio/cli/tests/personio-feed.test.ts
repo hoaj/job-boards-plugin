@@ -1,6 +1,6 @@
 // The plugin-local runtime changes Personio needs, through the real Client with a fake fetch (no request reaches Personio):
 // rest.host sends to the company's own host with the plugin's user-agent, xml parses the feed, a 404 is the user's input.
-import { afterEach, describe, expect, test } from "bun:test";
+import { afterEach, beforeEach, describe, expect, test } from "bun:test";
 import site from "../src/site";
 import jobList from "../src/commands/job-list";
 import getFeed from "../src/operations/getFeed";
@@ -9,6 +9,7 @@ import { buildRequest, Client } from "../src/runtime/call";
 import type { CommandCtx } from "../src/runtime/command";
 import type { Board } from "../src/lib/job";
 import { parseXml } from "../src/runtime/xml";
+import { clearRobots } from "../src/lib/robots";
 import { failure, fakeFetch, makeDeps, tempHome } from "./helpers";
 
 const CHROME = "Mozilla/5.0 (Macintosh) Chrome/999.0.0.0 Safari/537.36";
@@ -30,6 +31,7 @@ const FEED = `<?xml version="1.0" encoding="UTF-8"?>
 </workzag-jobs>`;
 
 let home = tempHome();
+beforeEach(clearRobots);
 afterEach(() => {
   home.cleanup();
   home = tempHome();
@@ -48,9 +50,9 @@ describe("rest.host", () => {
   test("the feed is read from <company>.jobs.personio.de with the plugin's user-agent, not a Chrome one", async () => {
     const { ctx, calls } = personio(() => xml(FEED));
     const out = (await jobList.run({ company: "https://acme.jobs.personio.com/job/1", details: true }, ctx)) as Board;
-    expect(calls.map((r) => r.url)).toEqual(["https://acme.jobs.personio.de/xml"]);
+    expect(calls.map((r) => r.url)).toEqual(["https://acme.jobs.personio.de/robots.txt", "https://acme.jobs.personio.de/xml"]);
     expect(calls[0]!.headers["user-agent"]).toBe(site.headers!["user-agent"]!);
-    expect(calls[0]!.headers["accept"]).toBe("application/xml,text/xml");
+    expect(calls[1]!.headers["accept"]).toBe("application/xml,text/xml");
     expect(out.jobs[0]).toMatchObject({ id: "0042", title: "Engineer & Co", descriptionHtml: "<h3>Role</h3><p>Build <b>things</b> & more</p>" });
   });
   test("a host off jobs.personio.de, or a slug with a dot or slash, never reaches fetch", () => {

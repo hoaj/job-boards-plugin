@@ -2,13 +2,15 @@
 name: eightfold
 description: "Use when the user asks for a company's open jobs on an Eightfold careers site (<company>.eightfold.ai/careers): titles, places, country, workplace, department and dates, and one job's description. Read only."
 ---
-<!-- version: 0.2.0 -->
+<!-- version: 0.3.0 -->
 
 # eightfold
 
 - `bin/eightfold` (`bin/eightfold.exe` on Windows) in this skill's folder is a CLI for https://app.eightfold.ai; below, `eightfold` means that path. Every command prints exactly one JSON document on stdout; progress goes to stderr.
 - Write commands (marked in the table) print a dry run without `--confirm`. Show the user the dry run and get an explicit yes before rerunning with `--confirm`.
 - A Task that spans several logins or sites is never one command: chain commands from each CLI skill.
+- robots.txt: before the first request to a company's host the CLI reads that host's `/robots.txt`, once a run; a path it disallows is not requested and ends as input (exit 2), `robots.txt of <host> disallows <path>`. Tell the user the company's site does not allow it; do not read it another way.
+- A long list can be read in parts: `job list --max 1000` stops after that many jobs (whole pages of 10, so up to 9 more) and prints `next`; `--start <next>` goes on from there. `next` is null when the list is read to its end; `total` counts the jobs printed by that call.
 - Session, network and input failures are handled here. Only Drift, bugs (a bot block that keeps happening is one), and missing Tasks go to the `job-boards-feedback` skill.
 
 ## Commands
@@ -16,7 +18,7 @@ description: "Use when the user asks for a company's open jobs on an Eightfold c
 <!-- commands:start -->
 | Command | Flags | Does |
 |---|---|---|
-| `eightfold job list` | `--company <company>` the company's Eightfold tenant (micron) or its careers site link (https://micron.eightfold.ai/careers) | A company's open jobs on Eightfold: title, places, country, workplace, department, date (10 a call, 2 s apart); a job's description with job show |
+| `eightfold job list` | `--company <company>` the company's Eightfold tenant (micron) or its careers site link (https://micron.eightfold.ai/careers)<br>`[--start <n>]` the position in the list to read from, a multiple of 10: the next an earlier call printed<br>`[--max <n>]` stop once this many jobs are read, in whole pages of 10 (default: the whole list); next says where to go on | A company's open jobs on Eightfold: title, places, country, workplace, department, date (10 a call, 2 s apart); a job's description with job show |
 | `eightfold job show` | `--company <company>` the company's Eightfold tenant (micron) or its careers site link (https://micron.eightfold.ai/careers)<br>`--id <id>` the job's id, as job list prints it | One job on an Eightfold careers site, with its description (the job list lacks it) |
 <!-- commands:end -->
 

@@ -1,11 +1,12 @@
 // Breezy HR's public pages, from minimal made-up answers through the real Client with a fake fetch (no request leaves the test).
-import { afterEach, describe, expect, test } from "bun:test";
+import { afterEach, describe, expect, test, beforeEach } from "bun:test";
 import site from "../src/site";
 import jobList from "../src/commands/job-list";
 import { slugOf } from "../src/lib/breezy";
 import { withBrowserHeaders } from "../src/runtime/browser-headers";
 import { Client } from "../src/runtime/call";
 import type { CommandCtx } from "../src/runtime/command";
+import { clearRobots } from "../src/lib/robots";
 import type { Board } from "../src/lib/job";
 import { failure, fakeFetch, makeDeps, tempHome } from "./helpers";
 
@@ -13,6 +14,7 @@ const CHROME = "Mozilla/5.0 (Macintosh) Chrome/999.0.0.0 Safari/537.36";
 const respond = (body: string, type: string, status = 200) => new Response(body, { status, headers: { "content-type": type } });
 
 let home = tempHome();
+beforeEach(clearRobots);
 afterEach(() => {
   home.cleanup();
   home = tempHome();
@@ -50,7 +52,7 @@ describe("job list", () => {
   test("reads the company's list on its own host and maps it", async () => {
     const { ctx, calls } = client(() => respond(FEED, "application/json"));
     const out = (await jobList.run({ company: "acme" }, ctx)) as Board;
-    expect(calls.map((r) => r.url)).toEqual(["https://acme.breezy.hr/json"]);
+    expect(calls.map((r) => r.url)).toEqual(["https://acme.breezy.hr/robots.txt", "https://acme.breezy.hr/json"]);
     expect(calls[0]!.headers["user-agent"]).toBe(site.headers!["user-agent"]!);
     expect(out.jobs[0]).toMatchObject({ id: "a1", title: "Store Manager", location: "Austin, TX", locations: ["Austin, TX", "Dallas, TX"], country: "US", remote: false, department: "Retail", employmentType: "full-time", salary: { text: "$50k - $60k" } });
   });

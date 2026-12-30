@@ -8,7 +8,7 @@ export default defineSite({
   plugin: "job-boards",
   skill: "zoho",
   repo: "hoaj/job-boards-plugin",
-  version: "0.2.0",
+  version: "0.3.0",
   generatedWith: "0.39.0",
   origin: "https://zohorecruit.com",
   graphqlPath: "/graphql",

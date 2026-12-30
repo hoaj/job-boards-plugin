@@ -9,7 +9,7 @@ export default defineSite({
   plugin: "job-boards",
   skill: "teamtailor",
   repo: "hoaj/job-boards-plugin",
-  version: "0.2.0",
+  version: "0.3.0",
   generatedWith: "0.39.0",
   origin: "https://teamtailor.com",
   graphqlPath: "/graphql",

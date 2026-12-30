@@ -2,13 +2,14 @@
 name: personio
 description: "Use when the user asks for a company's open jobs on Personio (<company>.jobs.personio.de or .com): titles, offices, department, category, employment type and schedule, dates and descriptions. Read only."
 ---
-<!-- version: 0.2.0 -->
+<!-- version: 0.3.0 -->
 
 # personio
 
 - `bin/personio` (`bin/personio.exe` on Windows) in this skill's folder is a CLI for https://jobs.personio.de; below, `personio` means that path. Every command prints exactly one JSON document on stdout; progress goes to stderr.
 - Write commands (marked in the table) print a dry run without `--confirm`. Show the user the dry run and get an explicit yes before rerunning with `--confirm`.
 - A Task that spans several logins or sites is never one command: chain commands from each CLI skill.
+- robots.txt: before the first request to a company's host the CLI reads that host's `/robots.txt`, once a run; a path it disallows is not requested and ends as input (exit 2), `robots.txt of <host> disallows <path>`. Tell the user the company's site does not allow it; do not read it another way.
 - Session, network and input failures are handled here. Only Drift, bugs (a bot block that keeps happening is one), and missing Tasks go to the `job-boards-feedback` skill.
 
 ## Commands
