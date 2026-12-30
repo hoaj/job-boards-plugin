@@ -68,3 +68,8 @@ describe("job list", () => {
     expect((await failure(jobList.run({ company: "nope", details: false }, gone.ctx))).kind).toBe("input");
   });
 });
+
+test("a careers site that redirects to another host is input, not Drift", async () => {
+  const moved = client(() => new Response(null, { status: 301, headers: { location: "https://jobs.example.test/" } }));
+  expect((await failure(jobList.run({ company: "moved", details: false }, moved.ctx))).kind).toBe("input");
+});

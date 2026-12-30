@@ -1,8 +1,16 @@
 import { z } from "zod";
-import { defineCommand } from "../runtime/command";
+import { Failure } from "../runtime/envelope";
+import { defineCommand, inputFailure } from "../runtime/command";
 import getFeed from "../operations/getFeed";
 import { boardOf, PAGE, slugOf, timing } from "../lib/teamtailor";
 import { boardOut, clean, notFound } from "../lib/job";
+
+/** A careers site that moved to the company's own domain redirects there; this CLI does not follow it. */
+const notRedirected = <T>(p: Promise<T>, slug: string): Promise<T> =>
+  p.catch((e) => {
+    if (e instanceof Failure && e.kind === "drift" && /:http::30\d$/.test(e.fingerprint ?? "")) inputFailure(`Teamtailor redirects "${slug}" to another address, which this CLI does not follow.`);
+    throw e;
+  });
 
 export default defineCommand({
   name: "job list",
@@ -16,7 +24,7 @@ export default defineCommand({
   run: async ({ company, details }, { call }) => {
     const slug = slugOf(company);
     const read = (offset: number) => call(getFeed, { company: slug, perPage: String(PAGE), offset: offset ? String(offset) : undefined });
-    const first = await notFound(read(0), `Teamtailor has no public careers site "${slug}".`);
+    const first = await notRedirected(notFound(read(0), `Teamtailor has no public careers site "${slug}".`), slug);
     const items = [...(first.rss.channel.item ?? [])];
     // A full page means there may be more; a feed that repeats itself ends the loop.
     for (let got = items.length; got === PAGE; ) {

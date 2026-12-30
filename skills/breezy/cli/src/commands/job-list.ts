@@ -1,8 +1,16 @@
 import { z } from "zod";
-import { defineCommand } from "../runtime/command";
+import { Failure } from "../runtime/envelope";
+import { defineCommand, inputFailure } from "../runtime/command";
 import listPositions from "../operations/listPositions";
 import { boardOf, slugOf } from "../lib/breezy";
 import { boardOut, notFound } from "../lib/job";
+
+/** A careers site that moved to the company's own domain redirects there; this CLI does not follow it. */
+const notRedirected = <T>(p: Promise<T>, slug: string): Promise<T> =>
+  p.catch((e) => {
+    if (e instanceof Failure && e.kind === "drift" && /:http::30\d$/.test(e.fingerprint ?? "")) inputFailure(`Breezy HR redirects "${slug}" to another address, which this CLI does not follow.`);
+    throw e;
+  });
 
 export default defineCommand({
   name: "job list",
@@ -14,7 +22,7 @@ export default defineCommand({
   output: boardOut,
   run: async ({ company }, { call }) => {
     const slug = slugOf(company);
-    const f = await notFound(call(listPositions, { company: slug }), `Breezy HR has no public careers site "${slug}".`);
+    const f = await notRedirected(notFound(call(listPositions, { company: slug }), `Breezy HR has no public careers site "${slug}".`), slug);
     return boardOf(slug, null, f);
   },
 });
