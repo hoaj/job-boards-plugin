@@ -1,0 +1,22 @@
+{
+  "task": "job-list",
+  "startPath": "/json",
+  "write": false,
+  "operations": [
+    {
+      "operation": "GET /json",
+      "kind": "rest",
+      "effect": "read",
+      "navigation": true,
+      "method": "GET",
+      "host": "handsome-brook-farms.breezy.hr",
+      "path": "/json",
+      "file": "GET-json.shape.json",
+      "pages": [
+        "/json"
+      ],
+      "seen": 1,
+      "aborted": 0
+    }
+  ]
+}
