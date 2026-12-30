@@ -1,0 +1,276 @@
+{
+  "operation": "GET /postings.json",
+  "kind": "rest",
+  "effect": "read",
+  "navigation": true,
+  "resourceType": "document",
+  "host": ":id.pinpointhq.com",
+  "method": "GET",
+  "path": "/postings.json",
+  "request": {
+    "headers": {
+      "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+      "sec-ch-ua": null,
+      "sec-ch-ua-mobile": null,
+      "sec-ch-ua-platform": null,
+      "upgrade-insecure-requests": null,
+      "user-agent": null
+    }
+  },
+  "responses": [
+    {
+      "status": 200,
+      "contentType": "application/json",
+      "headers": {
+        "cache-control": null,
+        "content-length": null,
+        "content-security-policy": null,
+        "content-type": "application/json",
+        "date": null,
+        "etag": null,
+        "referrer-policy": null,
+        "strict-transport-security": null,
+        "vary": null,
+        "x-content-type-options": null,
+        "x-download-options": null,
+        "x-frame-options": null,
+        "x-permitted-cross-domain-policies": null,
+        "x-pinpoint-version": null,
+        "x-powered-by": null,
+        "x-request-id": null,
+        "x-runtime": null,
+        "x-xss-protection": null
+      },
+      "setCookies": [
+        "_pinpoint_session"
+      ],
+      "body": {
+        "kind": "json",
+        "shape": {
+          "type": "object",
+          "fields": {
+            "data": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "fields": {
+                  "id": {
+                    "type": "string",
+                    "format": "numeric"
+                  },
+                  "benefits": {
+                    "type": "string"
+                  },
+                  "benefits_header": {
+                    "type": "string"
+                  },
+                  "compensation": {
+                    "type": "string"
+                  },
+                  "compensation_minimum": {
+                    "type": "number"
+                  },
+                  "compensation_maximum": {
+                    "type": "number"
+                  },
+                  "compensation_currency": {
+                    "type": "string"
+                  },
+                  "compensation_frequency": {
+                    "type": "string"
+                  },
+                  "compensation_visible": {
+                    "type": "boolean"
+                  },
+                  "deadline_at": {
+                    "type": "null"
+                  },
+                  "description": {
+                    "type": "string"
+                  },
+                  "employment_type": {
+                    "type": "string"
+                  },
+                  "employment_type_text": {
+                    "type": "string"
+                  },
+                  "key_responsibilities": {
+                    "type": "string"
+                  },
+                  "key_responsibilities_header": {
+                    "type": "string"
+                  },
+                  "reporting_to": {
+                    "type": "string"
+                  },
+                  "skills_knowledge_expertise": {
+                    "type": "string"
+                  },
+                  "skills_knowledge_expertise_header": {
+                    "type": "string"
+                  },
+                  "title": {
+                    "type": "string"
+                  },
+                  "url": {
+                    "type": "string"
+                  },
+                  "path": {
+                    "type": "string"
+                  },
+                  "workplace_type": {
+                    "type": "string"
+                  },
+                  "workplace_type_text": {
+                    "type": "string"
+                  },
+                  "job": {
+                    "type": "object",
+                    "fields": {
+                      "id": {
+                        "type": "string",
+                        "format": "numeric"
+                      },
+                      "requisition_id": {
+                        "type": "string"
+                      },
+                      "department": {
+                        "type": "object",
+                        "fields": {
+                          "id": {
+                            "type": "string",
+                            "format": "numeric"
+                          },
+                          "name": {
+                            "type": "string"
+                          }
+                        }
+                      },
+                      "division": {
+                        "type": "null"
+                      },
+                      "structure_custom_group_one": {
+                        "type": "null"
+                      }
+                    }
+                  },
+                  "location": {
+                    "type": "object",
+                    "fields": {
+                      "id": {
+                        "type": "string",
+                        "format": "numeric"
+                      },
+                      "city": {
+                        "type": "string"
+                      },
+                      "name": {
+                        "type": "string"
+                      },
+                      "postal_code": {
+                        "type": "string"
+                      },
+                      "province": {
+                        "type": "string"
+                      },
+                      "street_address": {
+                        "type": "string"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "htmlInJson": [
+        {
+          "path": "data[].benefits",
+          "outline": [
+            {
+              "tag": "div",
+              "text": true,
+              "many": true,
+              "children": [
+                {
+                  "tag": "br"
+                },
+                {
+                  "tag": "strong",
+                  "text": true,
+                  "children": [
+                    {
+                      "tag": "br"
+                    }
+                  ]
+                },
+                {
+                  "tag": "em",
+                  "text": true
+                }
+              ]
+            },
+            {
+              "tag": "ul",
+              "children": [
+                {
+                  "tag": "li",
+                  "text": true,
+                  "many": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "path": "data[].description",
+          "outline": [
+            {
+              "tag": "div",
+              "text": true,
+              "many": true,
+              "children": [
+                {
+                  "tag": "strong",
+                  "text": true,
+                  "many": true,
+                  "children": [
+                    {
+                      "tag": "br",
+                      "many": true
+                    }
+                  ]
+                },
+                {
+                  "tag": "br"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "path": "data[].key_responsibilities",
+          "outline": [
+            {
+              "tag": "div",
+              "text": true
+            }
+          ]
+        },
+        {
+          "path": "data[].skills_knowledge_expertise",
+          "outline": [
+            {
+              "tag": "div",
+              "text": true
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "seen": 1,
+  "aborted": 0,
+  "html": true
+}
