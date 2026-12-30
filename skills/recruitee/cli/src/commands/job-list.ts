@@ -1,7 +1,8 @@
 import { z } from "zod";
 import { defineCommand } from "../runtime/command";
 import listOffers from "../operations/listOffers";
-import { boardOf, orApiDisabled, slugOf } from "../lib/recruitee";
+import { asInput, boardOf, RESERVED, slugOf } from "../lib/recruitee";
+import { inputFailure } from "../runtime/command";
 import { boardOut, notFound } from "../lib/job";
 
 export default defineCommand({
@@ -15,7 +16,8 @@ export default defineCommand({
   output: boardOut,
   run: async ({ company, details }, { call }) => {
     const slug = slugOf(company);
-    const r = await notFound(orApiDisabled(call(listOffers, { company: slug })), `Recruitee has no public job board "${slug}".`);
+    if (RESERVED.includes(slug)) inputFailure(`"${slug}" is Recruitee's own site, not a company's careers site.`);
+    const r = await notFound(asInput(call(listOffers, { company: slug }), slug), `Recruitee has no public job board "${slug}".`);
     return boardOf(slug, r, details);
   },
 });

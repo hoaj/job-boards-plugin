@@ -77,12 +77,23 @@ export function boardOf(slug: string, r: z.infer<typeof offers>, details: boolea
   return { company: { slug, name: clean(r.offers[0]?.company_name), url: `https://${hostOf(slug)}` }, total: jobs.length, jobs };
 }
 
-/** Runs a call whose 403 ("Public API disabled") means the company turned its public job list off (exit 2), not Drift. */
-export async function orApiDisabled<T>(p: Promise<T>): Promise<T> {
+/** Recruitee's own hosts that answer like no careers site at all (app: its sign-in page; auth: 406). */
+export const RESERVED = ["app", "auth"];
+
+/**
+ * Runs a call whose refusals mean the user named no company's careers site, not that Recruitee changed (exit 2): the 403
+ * "Public API disabled", and a redirect off recruitee.com's company hosts (www, blog and marketplace go to Recruitee's
+ * own site; a company that left Recruitee goes to its own domain). A real change still shows in the daily check on bunq.
+ */
+export async function asInput<T>(p: Promise<T>, slug: string): Promise<T> {
   try {
     return await p;
   } catch (e) {
-    if (e instanceof Failure && e.kind === "drift" && /:auth::40[13]$/.test(e.fingerprint ?? "")) inputFailure("this company turned off Recruitee's public job list.");
+    if (e instanceof Failure && e.kind === "drift") {
+      const fp = e.fingerprint ?? "";
+      if (/:auth::40[13]$/.test(fp)) inputFailure("this company turned off Recruitee's public job list.");
+      if (/:http::30\d$/.test(fp)) inputFailure(`${slug}.recruitee.com is no company's careers site on Recruitee: it sends visitors elsewhere.`);
+    }
     throw e;
   }
 }

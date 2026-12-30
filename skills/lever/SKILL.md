@@ -2,7 +2,7 @@
 name: lever
 description: "Use when the user asks for a company's open jobs on Lever (jobs.lever.co, jobs.eu.lever.co): titles, locations, workplace, team, commitment, published pay, dates and descriptions. Read only."
 ---
-<!-- version: 0.1.0 -->
+<!-- version: 0.1.1 -->
 
 # lever
 
