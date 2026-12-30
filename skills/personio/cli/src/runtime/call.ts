@@ -1092,7 +1092,7 @@ export class Client {
     const signInPage = (u: string) => signedOutUrl(this.site, u, this.origin);
     for (let hop = 0; hop < 6; hop++) {
       // job-boards: a company host's robots.txt (lib/robots.ts) covers every hop on it too.
-      if (companyHost && this.tenantDomain !== undefined && onSiteDomain(this.tenantDomain, new URL(url).hostname)) await assertRobots(this.deps.fetch, url);
+      if (companyHost && this.tenantDomain !== undefined && onSiteDomain(this.tenantDomain, new URL(url).hostname)) await assertRobots(this.deps.fetch, url, this.deps.note);
       // deps.fetch is site.never's guard: every hop is checked, a redirect may lead to a forbidden path.
       const r = await this.deps.fetch(url, { method, headers, body, redirect: "manual" });
       const location = r.headers.get("location");

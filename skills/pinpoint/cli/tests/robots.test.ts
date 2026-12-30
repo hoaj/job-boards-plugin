@@ -5,7 +5,7 @@ import site from "../src/site";
 import jobList from "../src/commands/job-list";
 import { Client } from "../src/runtime/call";
 import type { CommandCtx } from "../src/runtime/command";
-import { allowed, clearRobots, parseRobots } from "../src/lib/robots";
+import { allowed, assertRobots, clearRobots, parseRobots } from "../src/lib/robots";
 import { failure, fakeFetch, makeDeps, tempHome } from "./helpers";
 
 const ok = (text: string, path: string) => allowed(parseRobots(text), path);
@@ -85,5 +85,32 @@ describe("the Client", () => {
     });
     await run("other");
     expect(calls).toHaveLength(2);
+  });
+  test("a 5xx or no answer is noted, a 404 is not", async () => {
+    const notes: string[] = [];
+    const read = (answer: () => Response) => assertRobots((async () => answer()) as never, `https://h${notes.length}.pinpointhq.com/postings.json`, (m) => notes.push(m));
+    await read(() => new Response("", { status: 503 }));
+    await read(() => {
+      throw new Error("ECONNRESET");
+    });
+    await read(() => new Response("", { status: 404 }));
+    expect(notes).toEqual([
+      "robots.txt of h0.pinpointhq.com could not be read (HTTP 503); going on as if it allows",
+      "robots.txt of h1.pinpointhq.com could not be read (no answer); going on as if it allows",
+    ]);
+  });
+  test("a redirect off the site keeps the plugin's user-agent", async () => {
+    const fake = fakeFetch((r) =>
+      r.url === "https://acme.pinpointhq.com/robots.txt"
+        ? new Response(null, { status: 301, headers: { location: "https://careers.example/robots.txt" } })
+        : r.url.endsWith("/robots.txt")
+          ? new Response("User-agent: *\nDisallow: /postings.json")
+          : new Response('{"data":[]}', { headers: { "content-type": "application/json" } }),
+    );
+    const c = new Client(site, makeDeps(fake.fetch as never, home.dir).deps);
+    const ctx: CommandCtx = { call: c.call, session: { ids: {} }, note: () => {} };
+    expect((await failure(jobList.run({ company: "acme", details: false }, ctx))).kind).toBe("input");
+    expect(fake.calls[1]!.url).toBe("https://careers.example/robots.txt");
+    expect(fake.calls[1]!.headers["user-agent"]).toBe(site.headers!["user-agent"]!);
   });
 });

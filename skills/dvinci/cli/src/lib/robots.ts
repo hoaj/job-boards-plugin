@@ -5,6 +5,9 @@ import type { Fetch } from "../runtime/site";
 
 /** The product token of the plugin's user-agent: a robots.txt group naming it wins over `*`. */
 export const AGENT = "job-boards-plugin";
+// Sent with the request itself, so a redirect to a host off the site's domain keeps it instead of getting the runtime's
+// browser one.
+const USER_AGENT = `${AGENT} (+https://github.com/hoaj/job-boards-plugin)`;
 
 type Rule = { allow: boolean; pattern: string };
 
@@ -65,20 +68,29 @@ const cache = new Map<string, Promise<Rule[]>>();
 /** Forgets every robots.txt read (tests). */
 export const clearRobots = () => cache.clear();
 
-/** An answer other than 200, or none, holds no rules. */
-async function read(fetch: Fetch, url: string): Promise<Rule[]> {
+/**
+ * An answer other than 200, or none, holds no rules. RFC 9309 would have a 5xx or no answer disallow everything; this
+ * plugin allows them instead, and says so.
+ */
+async function read(fetch: Fetch, host: string, url: string, note: (message: string) => void): Promise<Rule[]> {
+  let failed: string;
   try {
-    const r = await fetch(url);
+    const r = await fetch(url, { headers: { "user-agent": USER_AGENT } });
     if (r.status === 200) return parseRobots(await r.text());
     await r.body?.cancel();
-  } catch {}
+    if (r.status < 500) return [];
+    failed = `HTTP ${r.status}`;
+  } catch {
+    failed = "no answer";
+  }
+  note(`robots.txt of ${host} could not be read (${failed}); going on as if it allows`);
   return [];
 }
 
-/** Ends as input when the host's robots.txt disallows the url; `fetch` sends the skill's own user-agent. */
-export async function assertRobots(fetch: Fetch, url: string): Promise<void> {
+/** Ends as input when the host's robots.txt disallows the url. */
+export async function assertRobots(fetch: Fetch, url: string, note: (message: string) => void): Promise<void> {
   const { protocol, host, pathname, search } = new URL(url);
   let rules = cache.get(host);
-  if (!rules) cache.set(host, (rules = read(fetch, `${protocol}//${host}/robots.txt`)));
+  if (!rules) cache.set(host, (rules = read(fetch, host, `${protocol}//${host}/robots.txt`, note)));
   if (!allowed(await rules, pathname + search)) throw new Failure("input", `robots.txt of ${host} disallows ${pathname + search}`);
 }
