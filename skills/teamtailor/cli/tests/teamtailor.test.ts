@@ -1,5 +1,5 @@
 // Teamtailor's public pages, from minimal made-up answers through the real Client with a fake fetch (no request leaves the test).
-import { afterEach, describe, expect, test } from "bun:test";
+import { afterEach, describe, expect, test, beforeEach } from "bun:test";
 import site from "../src/site";
 import jobList from "../src/commands/job-list";
 import getFeed from "../src/operations/getFeed";
@@ -7,6 +7,7 @@ import { slugOf, timing } from "../src/lib/teamtailor";
 import { withBrowserHeaders } from "../src/runtime/browser-headers";
 import { Client } from "../src/runtime/call";
 import type { CommandCtx } from "../src/runtime/command";
+import { clearRobots } from "../src/lib/robots";
 import type { Board } from "../src/lib/job";
 import { failure, fakeFetch, makeDeps, tempHome } from "./helpers";
 
@@ -14,6 +15,7 @@ const CHROME = "Mozilla/5.0 (Macintosh) Chrome/999.0.0.0 Safari/537.36";
 const respond = (body: string, type: string, status = 200) => new Response(body, { status, headers: { "content-type": type } });
 
 let home = tempHome();
+beforeEach(clearRobots);
 afterEach(() => {
   home.cleanup();
   home = tempHome();
@@ -45,7 +47,7 @@ describe("job list", () => {
     timing.pauseMs = 0;
     const { ctx, calls } = client(() => respond(rss(item("g1")), "application/rss+xml"));
     const out = (await jobList.run({ company: "acme", details: true }, ctx)) as Board;
-    expect(calls.map((r) => r.url)).toEqual(["https://acme.teamtailor.com/jobs.rss?per_page=500"]);
+    expect(calls.map((r) => r.url)).toEqual(["https://acme.teamtailor.com/robots.txt", "https://acme.teamtailor.com/jobs.rss?per_page=500"]);
     expect(out.company).toEqual({ slug: "acme", name: "Acme", url: "https://acme.teamtailor.com" });
     expect(out.jobs[0]).toMatchObject({ id: "g1", location: "Helsinki, Finland", country: "Finland", workplaceType: "hybrid", remote: false, department: "Retail", team: null, descriptionText: "Run the store", postedAt: "2026-12-18T08:13:51.000Z" });
     expect(((await jobList.run({ company: "acme", details: false }, ctx)) as Board).jobs[0]!.descriptionHtml).toBe(null);

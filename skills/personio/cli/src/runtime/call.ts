@@ -3,6 +3,7 @@
 // | condition                                              | kind                                 |
 // | variables fail Zod                                     | input, nothing sent                  |
 // | site.never forbids the request (any hop, any hook)     | bug (NeverSent), nothing sent        |
+// | a company host's robots.txt disallows the path         | input, the path not requested        |
 // | transport error, 5xx, 429 (after retries)              | network                              |
 // | GraphQL data null + server error code (after retries)  | network (INTERNAL*, SERVICE_UNAVAILABLE) |
 // | a write: any of the two above but 429 and a connection that never opened | network, writeNotResent, not sent again |
@@ -25,6 +26,7 @@
 // transport "browser" changes only how a request is sent (deps.fetch from runtime/transport.ts);
 // the table holds as it is.
 import { existsSync } from "node:fs";
+import { assertRobots } from "../lib/robots";
 import type { Call } from "./command";
 import { ContractError, DryRun, Failure, NeverConflict, ProfileUnavailable, notResentNext, signInStep, signInWallFailure, type Account, type DiffEntry, type Surface } from "./envelope";
 import { blockHost, blockSignal } from "./bot-wall";
@@ -1056,7 +1058,7 @@ export class Client {
       let transport: string | undefined;
       let left = true;
       try {
-        res = await this.fetchFollowing(req);
+        res = await this.fetchFollowing(req, op.rest?.host !== undefined);
       } catch (e) {
         if (e instanceof Failure || e instanceof NeverSent) throw e; // no Chrome to send from (transport "browser"), or site.never
         transport = transportName(e);
@@ -1082,13 +1084,15 @@ export class Client {
   }
 
   /** fetch with redirects followed by hand: a login-host redirect means logged out, an off-site one is reported. */
-  private async fetchFollowing(req: Request): Promise<Answer> {
+  private async fetchFollowing(req: Request, companyHost = false): Promise<Answer> {
     let { url, method, body, headers } = req;
     // A read may pass through the site's own sign-in page on its way to the page (a valid session forwarded on): only an
     // answer that ends on a login.paths page is signed out. Any other method stops at the first hop onto one.
     const read = req.method === "GET" || req.method === "HEAD";
     const signInPage = (u: string) => signedOutUrl(this.site, u, this.origin);
     for (let hop = 0; hop < 6; hop++) {
+      // job-boards: a company host's robots.txt (lib/robots.ts) covers every hop on it too.
+      if (companyHost && this.tenantDomain !== undefined && onSiteDomain(this.tenantDomain, new URL(url).hostname)) await assertRobots(this.deps.fetch, url);
       // deps.fetch is site.never's guard: every hop is checked, a redirect may lead to a forbidden path.
       const r = await this.deps.fetch(url, { method, headers, body, redirect: "manual" });
       const location = r.headers.get("location");

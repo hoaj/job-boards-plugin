@@ -2,7 +2,7 @@
 name: paylocity
 description: "Use when the user asks for a company's open jobs on Paylocity Recruiting (recruiting.paylocity.com/recruiting/jobs/All/<id>): titles, locations, country, remote, department, dates, and one job's description. Read only."
 ---
-<!-- version: 0.2.0 -->
+<!-- version: 0.3.0 -->
 
 # paylocity
 

@@ -14,7 +14,7 @@ description, in the same shape. Breezy HR's list has none.
 
 ```
 Task: "a company's open jobs on <greenhouse|lever|ashby|workable|personio|recruitee|jazzhr|pinpoint|eightfold|rippling|join|paylocity|teamtailor|breezy|zoho|dvinci>"
-  command: job list --company <slug or board link> [--details, not on eightfold|rippling|join|paylocity|breezy] [--region us|eu, Lever only]
+  command: job list --company <slug or board link> [--details, not on eightfold|rippling|join|paylocity|breezy] [--region us|eu, Lever only] [--start <n>] [--max <n>, both Eightfold only]
   output:  company: {slug: string, name: string|null, url: string}
            total: number
            jobs: [{id: string, title: string, url: string, applyUrl, location, locations: [string], country,
@@ -22,6 +22,7 @@ Task: "a company's open jobs on <greenhouse|lever|ashby|workable|personio|recrui
                    employmentType: full-time|part-time|contract|temporary|internship|null, employmentTypeText,
                    salary: {min, max, currency, period: year|month|week|day|hour|null, text}|null,
                    postedAt, updatedAt, applicationDeadline, descriptionHtml, descriptionText, language, requisitionId}]
+           next: number|null, Eightfold only (the --start to go on from when --max stopped the read)
   uses:    one public feed per board (no sign-in); Personio --details may read the English feed too; Eightfold reads
            the careers page first, then pages of 10 jobs 2 s apart; JOIN pages of 5 jobs 1 s apart;
            Teamtailor pages of 500 jobs 1 s apart
@@ -42,7 +43,9 @@ Personio `<slug>.jobs.personio.de/xml`, Recruitee `<slug>.recruitee.com/api/offe
 `recruiting.paylocity.com/recruiting/jobs/All/<id>` (the page's inline JSON; the company is named by its GUID), Teamtailor
 `<slug>.teamtailor.com/jobs.rss` (careers sites on a company's own domain are not reached), Breezy HR
 `<slug>.breezy.hr/json`, Zoho Recruit `<slug>.zohorecruit.com/jobs/Careers` (the page's inline JSON), d.vinci
-`<slug>.dvinci-hr.com/jobPublication/list.json`. A
+`<slug>.dvinci-hr.com/jobPublication/list.json`. Where a board is on a
+host of its own (Personio, Recruitee, Pinpoint, Eightfold, Teamtailor, Breezy HR, Zoho Recruit, d.vinci), the CLI reads
+that host's robots.txt first and does not request a path it disallows (exit 2, input). A
 company that has no board there exits 2 (input), not 3 (Drift). Fields an ATS does not publish are `null`: Greenhouse,
 Personio, Pinpoint and Rippling give no country, JazzHR, Pinpoint and the Eightfold list give no posting date, and only
 Lever, Ashby, Greenhouse, Recruitee, Pinpoint, Rippling (job show), JOIN (job show) and Breezy HR (as text) publish pay.

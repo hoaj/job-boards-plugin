@@ -1,12 +1,13 @@
 // Pinpoint's feed through the real Client with a fake fetch (no request reaches Pinpoint): rest.host sends to the
 // company's own <company>.pinpointhq.com with the plugin's user-agent, the posting is mapped into Job, a 404 is input.
-import { afterEach, describe, expect, test } from "bun:test";
+import { afterEach, describe, expect, test, beforeEach } from "bun:test";
 import site from "../src/site";
 import jobList from "../src/commands/job-list";
 import listPostings from "../src/operations/listPostings";
 import { withBrowserHeaders } from "../src/runtime/browser-headers";
 import { buildRequest, Client } from "../src/runtime/call";
 import type { CommandCtx } from "../src/runtime/command";
+import { clearRobots } from "../src/lib/robots";
 import type { Board } from "../src/lib/job";
 import { slugOf } from "../src/lib/pinpoint";
 import { failure, fakeFetch, makeDeps, tempHome } from "./helpers";
@@ -39,6 +40,7 @@ const POSTING = {
 };
 
 let home = tempHome();
+beforeEach(clearRobots);
 afterEach(() => {
   home.cleanup();
   home = tempHome();
@@ -61,7 +63,7 @@ describe("job list", () => {
   test("reads <company>.pinpointhq.com/postings.json with the plugin's user-agent and maps it", async () => {
     const { ctx, calls } = pinpoint(() => json({ data: [POSTING] }));
     const out = (await jobList.run({ company: "https://acme.pinpointhq.com/en", details: true }, ctx)) as Board;
-    expect(calls.map((r) => r.url)).toEqual(["https://acme.pinpointhq.com/postings.json"]);
+    expect(calls.map((r) => r.url)).toEqual(["https://acme.pinpointhq.com/robots.txt", "https://acme.pinpointhq.com/postings.json"]);
     expect(calls[0]!.headers["user-agent"]).toBe(site.headers!["user-agent"]!);
     expect(out.company).toEqual({ slug: "acme", name: null, url: "https://acme.pinpointhq.com" });
     expect(out.jobs[0]).toMatchObject({

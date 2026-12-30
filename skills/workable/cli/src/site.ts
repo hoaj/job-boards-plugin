@@ -8,7 +8,7 @@ export default defineSite({
   plugin: "job-boards",
   skill: "workable",
   repo: "hoaj/job-boards-plugin",
-  version: "0.2.0",
+  version: "0.3.0",
   generatedWith: "0.37.0",
   origin: "https://apply.workable.com",
   graphqlPath: "/graphql",

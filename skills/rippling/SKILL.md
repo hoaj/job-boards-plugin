@@ -2,7 +2,7 @@
 name: rippling
 description: "Use when the user asks for a company's open jobs on Rippling (ats.rippling.com/<company>/jobs): titles, places and department, and one job's description, employment type, date and published pay. Read only."
 ---
-<!-- version: 0.2.0 -->
+<!-- version: 0.3.0 -->
 
 # rippling
 
