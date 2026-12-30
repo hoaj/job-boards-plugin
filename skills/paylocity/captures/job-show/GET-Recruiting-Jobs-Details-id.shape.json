@@ -1,0 +1,486 @@
+{
+  "operation": "GET /Recruiting/Jobs/Details/:id",
+  "kind": "rest",
+  "effect": "read",
+  "navigation": true,
+  "resourceType": "document",
+  "host": "recruiting.paylocity.com",
+  "method": "GET",
+  "path": "/Recruiting/Jobs/Details/:id",
+  "request": {
+    "headers": {
+      "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+      "cookie": null,
+      "sec-ch-ua": null,
+      "sec-ch-ua-mobile": null,
+      "sec-ch-ua-platform": null,
+      "upgrade-insecure-requests": null,
+      "user-agent": null
+    }
+  },
+  "responses": [
+    {
+      "status": 200,
+      "contentType": "text/html",
+      "headers": {
+        "cache-control": null,
+        "connection": null,
+        "content-encoding": null,
+        "content-length": null,
+        "content-type": "text/html",
+        "date": null,
+        "referrer-policy": null,
+        "strict-transport-security": null,
+        "vary": null,
+        "x-content-type-options": null,
+        "x-xss-protection": null
+      },
+      "setCookies": [
+        "ASP.NET_SessionId",
+        "BIGipServerDC1ProdATPub_Pool",
+        "TS0134988b"
+      ],
+      "body": {
+        "kind": "html",
+        "outline": [
+          {
+            "tag": "script",
+            "jsVars": {
+              "dataLayer": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "fields": {
+                    "recruiting_module_number": {
+                      "type": "string",
+                      "format": "numeric"
+                    },
+                    "global_environment": {
+                      "type": "string"
+                    },
+                    "product_type": {
+                      "type": "string"
+                    },
+                    "product_type_detail": {
+                      "type": "string"
+                    },
+                    "platform": {
+                      "type": "string"
+                    },
+                    "version": {
+                      "type": "string"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          {
+            "tag": "body",
+            "classes": [
+              "citrus"
+            ],
+            "children": [
+              {
+                "tag": "citrus-banners"
+              },
+              {
+                "tag": "div",
+                "id": "applicant-tracking",
+                "classes": [
+                  "body-content",
+                  "container"
+                ],
+                "children": [
+                  {
+                    "tag": "div",
+                    "classes": [
+                      "ats-content-container",
+                      "branding-font"
+                    ],
+                    "children": [
+                      {
+                        "tag": "div",
+                        "id": "breadcrumb",
+                        "attrs": [
+                          "classname"
+                        ],
+                        "children": [
+                          {
+                            "tag": "div",
+                            "attrs": [
+                              "classname"
+                            ],
+                            "children": [
+                              {
+                                "tag": "span",
+                                "text": true,
+                                "children": [
+                                  {
+                                    "tag": "a",
+                                    "classes": [
+                                      "breadcrumb-link"
+                                    ],
+                                    "attrs": [
+                                      "href",
+                                      "title"
+                                    ],
+                                    "text": true
+                                  }
+                                ]
+                              },
+                              {
+                                "tag": "span",
+                                "classes": [
+                                  "breadcrumb-title"
+                                ],
+                                "text": true
+                              },
+                              {
+                                "tag": "br"
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "div",
+                        "id": "LayoutLogoSection",
+                        "classes": [
+                          "header-title"
+                        ],
+                        "children": [
+                          {
+                            "tag": "header",
+                            "children": [
+                              {
+                                "tag": "img",
+                                "id": "LayoutLogoImage",
+                                "classes": [
+                                  "branding-company-logo"
+                                ],
+                                "attrs": [
+                                  "onerror",
+                                  "src"
+                                ]
+                              },
+                              {
+                                "tag": "h2",
+                                "id": "LayoutLogoName",
+                                "text": true
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "div",
+                        "classes": [
+                          "citruslike-container",
+                          "job-preview"
+                        ],
+                        "attrs": [
+                          "role"
+                        ],
+                        "children": [
+                          {
+                            "tag": "div",
+                            "children": [
+                              {
+                                "tag": "div",
+                                "classes": [
+                                  "preview-upper-apply-btn"
+                                ],
+                                "attrs": [
+                                  "data-automation-id"
+                                ],
+                                "children": [
+                                  {
+                                    "tag": "a",
+                                    "classes": [
+                                      "apply-button",
+                                      "apply-link-marker",
+                                      "branding-button-color",
+                                      "button",
+                                      "mobile-hidden",
+                                      "model-full-width",
+                                      "preview-button-color",
+                                      "right"
+                                    ],
+                                    "attrs": [
+                                      "href",
+                                      "onclick"
+                                    ],
+                                    "text": true
+                                  }
+                                ]
+                              },
+                              {
+                                "tag": "div",
+                                "classes": [
+                                  "job-preview-header"
+                                ],
+                                "children": [
+                                  {
+                                    "tag": "span",
+                                    "classes": [
+                                      "job-preview-title",
+                                      "left"
+                                    ],
+                                    "children": [
+                                      {
+                                        "tag": "span",
+                                        "text": true
+                                      }
+                                    ]
+                                  },
+                                  {
+                                    "tag": "br"
+                                  },
+                                  {
+                                    "tag": "div",
+                                    "classes": [
+                                      "preview-location"
+                                    ],
+                                    "children": [
+                                      {
+                                        "tag": "a",
+                                        "classes": [
+                                          "branding-link-color"
+                                        ],
+                                        "attrs": [
+                                          "href",
+                                          "rel",
+                                          "target",
+                                          "title"
+                                        ],
+                                        "text": true
+                                      }
+                                    ]
+                                  }
+                                ]
+                              },
+                              {
+                                "tag": "div",
+                                "children": [
+                                  {
+                                    "tag": "div",
+                                    "id": "app"
+                                  }
+                                ]
+                              },
+                              {
+                                "tag": "a",
+                                "classes": [
+                                  "apply-button",
+                                  "apply-link-marker",
+                                  "branding-button-color",
+                                  "button"
+                                ],
+                                "attrs": [
+                                  "autofocus",
+                                  "href",
+                                  "onclick"
+                                ],
+                                "text": true
+                              }
+                            ],
+                            "many": true
+                          },
+                          {
+                            "tag": "div",
+                            "classes": [
+                              "job-preview-details"
+                            ],
+                            "children": [
+                              {
+                                "tag": "div",
+                                "classes": [
+                                  "mobile-apply-btn"
+                                ],
+                                "children": [
+                                  {
+                                    "tag": "a",
+                                    "classes": [
+                                      "apply-button",
+                                      "apply-link-marker",
+                                      "branding-button-color",
+                                      "button",
+                                      "model-full-width"
+                                    ],
+                                    "attrs": [
+                                      "href",
+                                      "onclick"
+                                    ],
+                                    "text": true
+                                  }
+                                ]
+                              },
+                              {
+                                "tag": "div",
+                                "classes": [
+                                  "job-listing-header"
+                                ],
+                                "text": true
+                              },
+                              {
+                                "tag": "div",
+                                "children": [
+                                  {
+                                    "tag": "p",
+                                    "text": true,
+                                    "children": [
+                                      {
+                                        "tag": "strong",
+                                        "text": true
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "tag": "div",
+                            "classes": [
+                              "vertical-padding"
+                            ],
+                            "children": [
+                              {
+                                "tag": "span",
+                                "classes": [
+                                  "custom-link-color",
+                                  "icon-return"
+                                ]
+                              },
+                              {
+                                "tag": "a",
+                                "attrs": [
+                                  "href",
+                                  "onclick"
+                                ],
+                                "text": true
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "footer",
+                        "children": [
+                          {
+                            "tag": "aside",
+                            "attrs": [
+                              "aria-label"
+                            ],
+                            "children": [
+                              {
+                                "tag": "div",
+                                "classes": [
+                                  "powered-by-paylo"
+                                ],
+                                "text": true,
+                                "children": [
+                                  {
+                                    "tag": "em",
+                                    "text": true
+                                  },
+                                  {
+                                    "tag": "img",
+                                    "attrs": [
+                                      "alt",
+                                      "src"
+                                    ]
+                                  },
+                                  {
+                                    "tag": "br",
+                                    "attrs": [
+                                      "classname"
+                                    ],
+                                    "many": true
+                                  },
+                                  {
+                                    "tag": "a",
+                                    "attrs": [
+                                      "href",
+                                      "rel",
+                                      "target",
+                                      "title"
+                                    ],
+                                    "text": true,
+                                    "many": true
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "tag": "script",
+                    "attrs": [
+                      "type"
+                    ],
+                    "type": "application/ld+json",
+                    "json": {
+                      "type": "record",
+                      "values": {
+                        "type": "union",
+                        "anyOf": [
+                          {
+                            "type": "string"
+                          },
+                          {
+                            "type": "record",
+                            "values": {
+                              "type": "union",
+                              "anyOf": [
+                                {
+                                  "type": "string"
+                                },
+                                {
+                                  "type": "record",
+                                  "values": {
+                                    "type": "string"
+                                  }
+                                }
+                              ]
+                            }
+                          }
+                        ]
+                      }
+                    }
+                  }
+                ]
+              },
+              {
+                "tag": "script",
+                "jsVars": {
+                  "pageData": {
+                    "type": "object",
+                    "fields": {
+                      "jobTitle": {
+                        "type": "string"
+                      },
+                      "moduleName": {
+                        "type": "string"
+                      },
+                      "showSocialWidget": {
+                        "type": "boolean"
+                      }
+                    }
+                  }
+                }
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "seen": 1,
+  "aborted": 0,
+  "html": true
+}
