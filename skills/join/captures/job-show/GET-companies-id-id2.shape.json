@@ -1,0 +1,2314 @@
+{
+  "operation": "GET /companies/:id/:id2",
+  "kind": "rest",
+  "effect": "read",
+  "navigation": true,
+  "resourceType": "document",
+  "host": "join.com",
+  "method": "GET",
+  "path": "/companies/:id/:id2",
+  "request": {
+    "headers": {
+      "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+      "accept-encoding": null,
+      "accept-language": null,
+      "cache-control": null,
+      "pragma": null,
+      "priority": null,
+      "sec-ch-ua": null,
+      "sec-ch-ua-mobile": null,
+      "sec-ch-ua-platform": null,
+      "sec-fetch-dest": null,
+      "sec-fetch-mode": null,
+      "sec-fetch-site": null,
+      "sec-fetch-user": null,
+      "upgrade-insecure-requests": null,
+      "user-agent": null
+    }
+  },
+  "responses": [
+    {
+      "status": 200,
+      "contentType": "text/html",
+      "headers": {
+        "age": null,
+        "alt-svc": null,
+        "cf-cache-status": null,
+        "cf-ray": null,
+        "content-encoding": null,
+        "content-security-policy": null,
+        "content-type": "text/html",
+        "date": null,
+        "priority": null,
+        "server": null,
+        "server-timing": null,
+        "strict-transport-security": null,
+        "vary": null,
+        "x-content-type-options": null,
+        "x-jaa-cache-status": null,
+        "x-span-id": null,
+        "x-trace-id": null
+      },
+      "body": {
+        "kind": "html",
+        "outline": [
+          {
+            "tag": "script",
+            "attrs": [
+              "nonce"
+            ],
+            "jsVars": {
+              "env": {
+                "type": "object",
+                "fields": {
+                  "APP_NAME": {
+                    "type": "string"
+                  },
+                  "APP_ENV": {
+                    "type": "string"
+                  },
+                  "TZ": {
+                    "type": "string"
+                  },
+                  "BASE_API_URL": {
+                    "type": "string"
+                  },
+                  "GRAPHQL_API_URL": {
+                    "type": "string"
+                  },
+                  "BASE_URL": {
+                    "type": "string"
+                  },
+                  "COOKIE_DOMAIN": {
+                    "type": "string"
+                  },
+                  "GTM_ID": {
+                    "type": "string"
+                  },
+                  "GJ_TID": {
+                    "type": "string"
+                  },
+                  "SENTRY_DSN": {
+                    "type": "string"
+                  },
+                  "SENTRY_TSR": {
+                    "type": "string",
+                    "format": "numeric"
+                  },
+                  "FB_APP_ID": {
+                    "type": "string",
+                    "format": "numeric"
+                  },
+                  "CDN_ASSETS_URL": {
+                    "type": "string"
+                  },
+                  "MARKETING_APP_BASE_URL": {
+                    "type": "string"
+                  },
+                  "CANDIDATE_APP_BASE_URL": {
+                    "type": "string"
+                  },
+                  "ASSET_PREFIX": {
+                    "type": "string"
+                  },
+                  "AVAILABLE_LANGUAGES": {
+                    "type": "string"
+                  },
+                  "TURNSTILE_SITE_KEY": {
+                    "type": "string"
+                  },
+                  "TRANSLATION_VERSION": {
+                    "type": "string",
+                    "format": "numeric"
+                  },
+                  "BUILD_ID": {
+                    "type": "string"
+                  },
+                  "FF_ID": {
+                    "type": "string"
+                  },
+                  "FF_IJB_SAVED_JOBS": {
+                    "type": "string"
+                  },
+                  "FF_EMPLOYER_BRANDING": {
+                    "type": "string"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "tag": "script",
+            "id": "job-posting",
+            "attrs": [
+              "nonce",
+              "type"
+            ],
+            "type": "application/ld+json",
+            "json": {
+              "type": "record",
+              "values": {
+                "type": "union",
+                "anyOf": [
+                  {
+                    "type": "string"
+                  },
+                  {
+                    "type": "record",
+                    "values": {
+                      "type": "union",
+                      "anyOf": [
+                        {
+                          "type": "string"
+                        },
+                        {
+                          "type": "record",
+                          "values": {
+                            "type": "string"
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "type": "boolean"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "tag": "div",
+            "attrs": [
+              "data-island",
+              "data-island-id"
+            ]
+          },
+          {
+            "tag": "script",
+            "attrs": [
+              "data-island-props",
+              "type"
+            ],
+            "type": "application/json",
+            "json": {
+              "type": "object",
+              "fields": {}
+            }
+          },
+          {
+            "tag": "div",
+            "classes": [
+              "mx_auto",
+              "pb_:idpx"
+            ],
+            "attrs": [
+              "data-testid"
+            ],
+            "children": [
+              {
+                "tag": "div",
+                "attrs": [
+                  "data-island",
+                  "data-island-hydrate",
+                  "data-island-id"
+                ],
+                "children": [
+                  {
+                    "tag": "div",
+                    "classes": [
+                      "mt_auto",
+                      "pb_4",
+                      "px_5",
+                      "ta_center"
+                    ]
+                  }
+                ],
+                "many": true
+              },
+              {
+                "tag": "script",
+                "attrs": [
+                  "data-island-props",
+                  "type"
+                ],
+                "type": "application/json",
+                "json": {
+                  "type": "object",
+                  "fields": {
+                    "withLinks": {
+                      "type": "boolean"
+                    }
+                  },
+                  "optional": [
+                    "withLinks"
+                  ]
+                },
+                "many": true
+              },
+              {
+                "tag": "div",
+                "classes": [
+                  "d_block",
+                  "mx_auto",
+                  "pos_relative",
+                  "z_2"
+                ],
+                "children": [
+                  {
+                    "tag": "div",
+                    "classes": [
+                      "d_block",
+                      "max-w_:idpx",
+                      "mx_auto",
+                      "tbl_fixed"
+                    ],
+                    "children": [
+                      {
+                        "tag": "div",
+                        "classes": [
+                          "d_block",
+                          "ta_left",
+                          "va_top"
+                        ],
+                        "children": [
+                          {
+                            "tag": "a",
+                            "classes": [
+                              "chakra-link",
+                              "chakra-link--size_body"
+                            ],
+                            "attrs": [
+                              "data-underline",
+                              "href",
+                              "locale",
+                              "rel",
+                              "target"
+                            ],
+                            "children": [
+                              {
+                                "tag": "div",
+                                "classes": [
+                                  "ai_center",
+                                  "d_flex",
+                                  "gap_3"
+                                ],
+                                "children": [
+                                  {
+                                    "tag": "span",
+                                    "classes": [
+                                      "join-chakra-logo__root"
+                                    ],
+                                    "children": [
+                                      {
+                                        "tag": "img",
+                                        "classes": [
+                                          "join-chakra-logo__image"
+                                        ],
+                                        "attrs": [
+                                          "alt",
+                                          "data-company-logo",
+                                          "decoding",
+                                          "fetchpriority",
+                                          "height",
+                                          "loading",
+                                          "src",
+                                          "width"
+                                        ]
+                                      }
+                                    ]
+                                  },
+                                  {
+                                    "tag": "span",
+                                    "attrs": [
+                                      "data-company-logo-fallback",
+                                      "hidden"
+                                    ],
+                                    "children": [
+                                      {
+                                        "tag": "svg",
+                                        "classes": [
+                                          "chakra-icon",
+                                          "chakra-icon--size_lg",
+                                          "fill_none"
+                                        ],
+                                        "attrs": [
+                                          "name",
+                                          "viewbox"
+                                        ]
+                                      }
+                                    ]
+                                  },
+                                  {
+                                    "tag": "p",
+                                    "classes": [
+                                      "chakra-text",
+                                      "wb_break-word"
+                                    ],
+                                    "text": true
+                                  }
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "tag": "div",
+                            "classes": [
+                              "mb_5",
+                              "pos_relative"
+                            ],
+                            "children": [
+                              {
+                                "tag": "div",
+                                "classes": [
+                                  "pos_relative",
+                                  "z_3"
+                                ],
+                                "children": [
+                                  {
+                                    "tag": "div",
+                                    "classes": [
+                                      "mb_0",
+                                      "mt_3"
+                                    ],
+                                    "children": [
+                                      {
+                                        "tag": "h1",
+                                        "classes": [
+                                          "chakra-heading",
+                                          "wb_break-word"
+                                        ],
+                                        "text": true
+                                      }
+                                    ]
+                                  },
+                                  {
+                                    "tag": "div",
+                                    "classes": [
+                                      "d_flex",
+                                      "flex-wrap_wrap"
+                                    ],
+                                    "children": [
+                                      {
+                                        "tag": "div",
+                                        "classes": [
+                                          "ai_center",
+                                          "mr_4",
+                                          "mt_3"
+                                        ],
+                                        "children": [
+                                          {
+                                            "tag": "svg",
+                                            "classes": [
+                                              "chakra-icon",
+                                              "chakra-icon--size_md",
+                                              "fill_none",
+                                              "mr_5px"
+                                            ],
+                                            "attrs": [
+                                              "name",
+                                              "viewbox"
+                                            ]
+                                          },
+                                          {
+                                            "tag": "a",
+                                            "classes": [
+                                              "chakra-link",
+                                              "chakra-link--size_body"
+                                            ],
+                                            "attrs": [
+                                              "data-underline",
+                                              "href",
+                                              "rel",
+                                              "target"
+                                            ],
+                                            "children": [
+                                              {
+                                                "tag": "p",
+                                                "classes": [
+                                                  "chakra-text"
+                                                ],
+                                                "text": true
+                                              }
+                                            ]
+                                          },
+                                          {
+                                            "tag": "p",
+                                            "classes": [
+                                              "chakra-text"
+                                            ],
+                                            "text": true
+                                          }
+                                        ],
+                                        "many": true
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "tag": "div",
+                            "id": "about-job",
+                            "children": [
+                              {
+                                "tag": "div",
+                                "classes": [
+                                  "d_flex",
+                                  "flex-d_column",
+                                  "gap_4",
+                                  "my_4"
+                                ],
+                                "children": [
+                                  {
+                                    "tag": "div",
+                                    "id": ":id",
+                                    "classes": [
+                                      "d_flex"
+                                    ],
+                                    "children": [
+                                      {
+                                        "tag": "div",
+                                        "attrs": [
+                                          "data-island",
+                                          "data-island-id"
+                                        ],
+                                        "children": [
+                                          {
+                                            "tag": "a",
+                                            "classes": [
+                                              "chakra-button",
+                                              "chakra-button--size_lg",
+                                              "flex-sh_1"
+                                            ],
+                                            "attrs": [
+                                              "data-testid",
+                                              "href"
+                                            ],
+                                            "text": true
+                                          },
+                                          {
+                                            "tag": "button",
+                                            "id": ":id",
+                                            "classes": [
+                                              "chakra-button",
+                                              "chakra-button--size_lg",
+                                              "px_0",
+                                              "py_0"
+                                            ],
+                                            "attrs": [
+                                              "aria-label",
+                                              "data-icon-button",
+                                              "data-ownedby",
+                                              "data-part",
+                                              "data-scope",
+                                              "data-state",
+                                              "dir",
+                                              "type"
+                                            ],
+                                            "children": [
+                                              {
+                                                "tag": "svg",
+                                                "classes": [
+                                                  "chakra-icon",
+                                                  "chakra-icon--size_md",
+                                                  "fill_none"
+                                                ],
+                                                "attrs": [
+                                                  "name",
+                                                  "viewbox"
+                                                ]
+                                              }
+                                            ]
+                                          }
+                                        ]
+                                      },
+                                      {
+                                        "tag": "script",
+                                        "attrs": [
+                                          "data-island-props",
+                                          "type"
+                                        ],
+                                        "type": "application/json",
+                                        "json": {
+                                          "type": "object",
+                                          "fields": {}
+                                        }
+                                      },
+                                      {
+                                        "tag": "p",
+                                        "classes": [
+                                          "chakra-text"
+                                        ],
+                                        "attrs": [
+                                          "data-testid"
+                                        ],
+                                        "text": true
+                                      },
+                                      {
+                                        "tag": "div",
+                                        "classes": [
+                                          "d_flex",
+                                          "flex-d_column"
+                                        ],
+                                        "children": [
+                                          {
+                                            "tag": "div",
+                                            "classes": [
+                                              "ai_flex-start",
+                                              "d_flex",
+                                              "gap_3",
+                                              "py_2"
+                                            ],
+                                            "children": [
+                                              {
+                                                "tag": "svg",
+                                                "classes": [
+                                                  "chakra-icon",
+                                                  "chakra-icon--size_md",
+                                                  "fill_none"
+                                                ],
+                                                "attrs": [
+                                                  "name",
+                                                  "viewbox"
+                                                ]
+                                              },
+                                              {
+                                                "tag": "div",
+                                                "classes": [
+                                                  "chakra-text"
+                                                ],
+                                                "text": true
+                                              }
+                                            ],
+                                            "many": true
+                                          }
+                                        ]
+                                      }
+                                    ],
+                                    "many": true
+                                  },
+                                  {
+                                    "tag": "span",
+                                    "classes": [
+                                      "chakra-separator"
+                                    ],
+                                    "attrs": [
+                                      "aria-orientation"
+                                    ],
+                                    "many": true
+                                  }
+                                ]
+                              },
+                              {
+                                "tag": "span",
+                                "classes": [
+                                  "chakra-separator",
+                                  "d_none"
+                                ],
+                                "attrs": [
+                                  "aria-orientation"
+                                ],
+                                "many": true
+                              },
+                              {
+                                "tag": "div",
+                                "classes": [
+                                  "fs_paragraph",
+                                  "fw_normal",
+                                  "lh_1.5",
+                                  "ov-wrap_break-word",
+                                  "ta_left"
+                                ],
+                                "children": [
+                                  {
+                                    "tag": "div",
+                                    "classes": [
+                                      "mb_7",
+                                      "textStyle_paragraph"
+                                    ],
+                                    "children": [
+                                      {
+                                        "tag": "div",
+                                        "children": [
+                                          {
+                                            "tag": "h2",
+                                            "text": true,
+                                            "many": true
+                                          },
+                                          {
+                                            "tag": "p",
+                                            "text": true,
+                                            "children": [
+                                              {
+                                                "tag": "strong",
+                                                "text": true,
+                                                "many": true
+                                              },
+                                              {
+                                                "tag": "em",
+                                                "text": true
+                                              }
+                                            ],
+                                            "many": true
+                                          },
+                                          {
+                                            "tag": "ul",
+                                            "children": [
+                                              {
+                                                "tag": "li",
+                                                "text": true,
+                                                "many": true
+                                              }
+                                            ],
+                                            "many": true
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  }
+                                ]
+                              },
+                              {
+                                "tag": "div",
+                                "classes": [
+                                  "d_flex",
+                                  "flex-d_column-reverse"
+                                ],
+                                "children": [
+                                  {
+                                    "tag": "div",
+                                    "attrs": [
+                                      "data-island",
+                                      "data-island-id"
+                                    ],
+                                    "children": [
+                                      {
+                                        "tag": "div",
+                                        "classes": [
+                                          "ai_start",
+                                          "d_flex",
+                                          "flex-d_column",
+                                          "jc_space-between"
+                                        ],
+                                        "children": [
+                                          {
+                                            "tag": "div",
+                                            "classes": [
+                                              "ai_center",
+                                              "d_flex",
+                                              "mt_5"
+                                            ],
+                                            "children": [
+                                              {
+                                                "tag": "p",
+                                                "classes": [
+                                                  "chakra-text"
+                                                ],
+                                                "text": true,
+                                                "children": [
+                                                  {
+                                                    "tag": "span",
+                                                    "attrs": [
+                                                      "data-island-client"
+                                                    ]
+                                                  }
+                                                ],
+                                                "many": true
+                                              },
+                                              {
+                                                "tag": "div",
+                                                "classes": [
+                                                  "bdr_full",
+                                                  "bg_border",
+                                                  "h_1",
+                                                  "mx_3",
+                                                  "w_1"
+                                                ]
+                                              },
+                                              {
+                                                "tag": "span",
+                                                "classes": [
+                                                  "chakra-link",
+                                                  "chakra-link--size_body"
+                                                ],
+                                                "attrs": [
+                                                  "data-underline",
+                                                  "tabindex"
+                                                ],
+                                                "text": true,
+                                                "children": [
+                                                  {
+                                                    "tag": "svg",
+                                                    "classes": [
+                                                      "c_gray.:id",
+                                                      "chakra-icon",
+                                                      "chakra-icon--size_md",
+                                                      "fill_none"
+                                                    ],
+                                                    "attrs": [
+                                                      "name",
+                                                      "viewbox"
+                                                    ]
+                                                  }
+                                                ]
+                                              }
+                                            ],
+                                            "many": true
+                                          },
+                                          {
+                                            "tag": "span",
+                                            "classes": [
+                                              "chakra-separator",
+                                              "d_block"
+                                            ],
+                                            "attrs": [
+                                              "aria-orientation"
+                                            ]
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  },
+                                  {
+                                    "tag": "script",
+                                    "attrs": [
+                                      "data-island-props",
+                                      "type"
+                                    ],
+                                    "type": "application/json",
+                                    "json": {
+                                      "type": "object",
+                                      "fields": {}
+                                    }
+                                  },
+                                  {
+                                    "tag": "div",
+                                    "classes": [
+                                      "bdr_0",
+                                      "mt_4",
+                                      "mx_-:idpx",
+                                      "pos_relative",
+                                      "px_4",
+                                      "py_6"
+                                    ],
+                                    "children": [
+                                      {
+                                        "tag": "div",
+                                        "classes": [
+                                          "mb_5"
+                                        ],
+                                        "attrs": [
+                                          "data-testid"
+                                        ],
+                                        "children": [
+                                          {
+                                            "tag": "div",
+                                            "classes": [
+                                              "ai_flex-start",
+                                              "d_flex",
+                                              "flex-d_row",
+                                              "gap_4"
+                                            ],
+                                            "children": [
+                                              {
+                                                "tag": "span",
+                                                "classes": [
+                                                  "join-chakra-logo__root",
+                                                  "mb_4"
+                                                ],
+                                                "children": [
+                                                  {
+                                                    "tag": "img",
+                                                    "classes": [
+                                                      "join-chakra-logo__image"
+                                                    ],
+                                                    "attrs": [
+                                                      "alt",
+                                                      "data-company-logo",
+                                                      "decoding",
+                                                      "height",
+                                                      "loading",
+                                                      "src",
+                                                      "width"
+                                                    ]
+                                                  }
+                                                ]
+                                              },
+                                              {
+                                                "tag": "span",
+                                                "attrs": [
+                                                  "data-company-logo-fallback",
+                                                  "hidden"
+                                                ],
+                                                "children": [
+                                                  {
+                                                    "tag": "svg",
+                                                    "classes": [
+                                                      "chakra-icon",
+                                                      "chakra-icon--size_lg",
+                                                      "fill_none"
+                                                    ],
+                                                    "attrs": [
+                                                      "name",
+                                                      "viewbox"
+                                                    ]
+                                                  }
+                                                ]
+                                              },
+                                              {
+                                                "tag": "div",
+                                                "classes": [
+                                                  "d_flex",
+                                                  "flex-d_column"
+                                                ],
+                                                "children": [
+                                                  {
+                                                    "tag": "h2",
+                                                    "classes": [
+                                                      "chakra-heading"
+                                                    ],
+                                                    "text": true
+                                                  },
+                                                  {
+                                                    "tag": "div",
+                                                    "classes": [
+                                                      "d_flex",
+                                                      "flex-d_column",
+                                                      "jc_center",
+                                                      "mb_6"
+                                                    ],
+                                                    "children": [
+                                                      {
+                                                        "tag": "div",
+                                                        "classes": [
+                                                          "d_flex",
+                                                          "flex-wrap_wrap",
+                                                          "gap_4",
+                                                          "mb_0"
+                                                        ],
+                                                        "children": [
+                                                          {
+                                                            "tag": "div",
+                                                            "classes": [
+                                                              "ai_center",
+                                                              "d_flex",
+                                                              "mb_0",
+                                                              "mr_0"
+                                                            ],
+                                                            "attrs": [
+                                                              "data-testid"
+                                                            ],
+                                                            "children": [
+                                                              {
+                                                                "tag": "svg",
+                                                                "classes": [
+                                                                  "chakra-icon",
+                                                                  "chakra-icon--size_md",
+                                                                  "fill_none"
+                                                                ],
+                                                                "attrs": [
+                                                                  "name",
+                                                                  "viewbox"
+                                                                ]
+                                                              },
+                                                              {
+                                                                "tag": "p",
+                                                                "classes": [
+                                                                  "chakra-text",
+                                                                  "ml_2"
+                                                                ],
+                                                                "text": true
+                                                              }
+                                                            ],
+                                                            "many": true
+                                                          }
+                                                        ]
+                                                      }
+                                                    ]
+                                                  }
+                                                ]
+                                              }
+                                            ]
+                                          },
+                                          {
+                                            "tag": "div",
+                                            "children": [
+                                              {
+                                                "tag": "div",
+                                                "attrs": [
+                                                  "data-company-description",
+                                                  "hidden"
+                                                ],
+                                                "children": [
+                                                  {
+                                                    "tag": "div",
+                                                    "classes": [
+                                                      "ai_flex-end",
+                                                      "d_flex"
+                                                    ],
+                                                    "children": [
+                                                      {
+                                                        "tag": "div",
+                                                        "classes": [
+                                                          "chakra-text"
+                                                        ],
+                                                        "children": [
+                                                          {
+                                                            "tag": "div",
+                                                            "attrs": [
+                                                              "data-island",
+                                                              "data-island-hydrate",
+                                                              "data-island-id"
+                                                            ],
+                                                            "many": true,
+                                                            "children": [
+                                                              {
+                                                                "tag": "div",
+                                                                "children": [
+                                                                  {
+                                                                    "tag": "p",
+                                                                    "text": true,
+                                                                    "many": true,
+                                                                    "children": [
+                                                                      {
+                                                                        "tag": "strong",
+                                                                        "text": true
+                                                                      }
+                                                                    ]
+                                                                  }
+                                                                ]
+                                                              },
+                                                              {
+                                                                "tag": "span",
+                                                                "classes": [
+                                                                  "chakra-link",
+                                                                  "white-space_nowrap"
+                                                                ],
+                                                                "attrs": [
+                                                                  "data-underline"
+                                                                ],
+                                                                "text": true
+                                                              }
+                                                            ]
+                                                          },
+                                                          {
+                                                            "tag": "script",
+                                                            "attrs": [
+                                                              "data-island-props",
+                                                              "type"
+                                                            ],
+                                                            "type": "application/json",
+                                                            "json": {
+                                                              "type": "object",
+                                                              "fields": {}
+                                                            }
+                                                          }
+                                                        ]
+                                                      }
+                                                    ]
+                                                  }
+                                                ],
+                                                "many": true
+                                              }
+                                            ]
+                                          },
+                                          {
+                                            "tag": "div",
+                                            "classes": [
+                                              "d_flex",
+                                              "flex-wrap_wrap",
+                                              "gap_3",
+                                              "mb_5",
+                                              "mt_5"
+                                            ],
+                                            "children": [
+                                              {
+                                                "tag": "span",
+                                                "classes": [
+                                                  "chakra-linkbox",
+                                                  "chakra-tag__root",
+                                                  "color-palette_gray"
+                                                ],
+                                                "attrs": [
+                                                  "data-is-clickable",
+                                                  "data-is-strikethrough",
+                                                  "data-slot"
+                                                ],
+                                                "children": [
+                                                  {
+                                                    "tag": "span",
+                                                    "attrs": [
+                                                      "data-slot"
+                                                    ],
+                                                    "children": [
+                                                      {
+                                                        "tag": "svg",
+                                                        "classes": [
+                                                          "chakra-icon",
+                                                          "chakra-icon--size_sm",
+                                                          "fill_none"
+                                                        ],
+                                                        "attrs": [
+                                                          "name",
+                                                          "viewbox"
+                                                        ]
+                                                      }
+                                                    ]
+                                                  },
+                                                  {
+                                                    "tag": "span",
+                                                    "classes": [
+                                                      "chakra-tag__label"
+                                                    ],
+                                                    "attrs": [
+                                                      "data-slot"
+                                                    ],
+                                                    "children": [
+                                                      {
+                                                        "tag": "a",
+                                                        "classes": [
+                                                          "chakra-linkbox__overlay"
+                                                        ],
+                                                        "attrs": [
+                                                          "href",
+                                                          "rel",
+                                                          "target"
+                                                        ],
+                                                        "text": true
+                                                      }
+                                                    ]
+                                                  }
+                                                ],
+                                                "many": true
+                                              }
+                                            ]
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  }
+                                ]
+                              },
+                              {
+                                "tag": "div",
+                                "classes": [
+                                  "bdr_6px",
+                                  "d_none",
+                                  "mt_6",
+                                  "pb_7",
+                                  "pos_relative",
+                                  "pt_6",
+                                  "px_4"
+                                ],
+                                "attrs": [
+                                  "data-testid"
+                                ],
+                                "children": [
+                                  {
+                                    "tag": "h6",
+                                    "classes": [
+                                      "chakra-heading",
+                                      "mb_5",
+                                      "wb_break-word"
+                                    ],
+                                    "children": [
+                                      {
+                                        "tag": "div",
+                                        "classes": [
+                                          "ai_center",
+                                          "d_flex",
+                                          "jc_space-between"
+                                        ],
+                                        "text": true
+                                      }
+                                    ]
+                                  },
+                                  {
+                                    "tag": "div",
+                                    "children": [
+                                      {
+                                        "tag": "a",
+                                        "classes": [
+                                          "chakra-link",
+                                          "chakra-link--size_body",
+                                          "d_block",
+                                          "group",
+                                          "mt_3",
+                                          "ta_left"
+                                        ],
+                                        "attrs": [
+                                          "data-underline",
+                                          "href",
+                                          "locale"
+                                        ],
+                                        "children": [
+                                          {
+                                            "tag": "div",
+                                            "classes": [
+                                              "chakra-card__root",
+                                              "p_0"
+                                            ],
+                                            "attrs": [
+                                              "data-allow-hover",
+                                              "data-slot"
+                                            ],
+                                            "children": [
+                                              {
+                                                "tag": "div",
+                                                "classes": [
+                                                  "chakra-card__body"
+                                                ],
+                                                "attrs": [
+                                                  "data-slot"
+                                                ],
+                                                "children": [
+                                                  {
+                                                    "tag": "div",
+                                                    "classes": [
+                                                      "ai_center",
+                                                      "d_flex"
+                                                    ],
+                                                    "children": [
+                                                      {
+                                                        "tag": "div",
+                                                        "classes": [
+                                                          "flex-sh_0",
+                                                          "pr_4",
+                                                          "show_md",
+                                                          "ta_center",
+                                                          "w_:idpx"
+                                                        ],
+                                                        "children": [
+                                                          {
+                                                            "tag": "span",
+                                                            "classes": [
+                                                              "join-chakra-logo__root"
+                                                            ],
+                                                            "children": [
+                                                              {
+                                                                "tag": "img",
+                                                                "classes": [
+                                                                  "join-chakra-logo__image"
+                                                                ],
+                                                                "attrs": [
+                                                                  "alt",
+                                                                  "data-company-logo",
+                                                                  "decoding",
+                                                                  "height",
+                                                                  "loading",
+                                                                  "src",
+                                                                  "width"
+                                                                ]
+                                                              }
+                                                            ]
+                                                          },
+                                                          {
+                                                            "tag": "span",
+                                                            "attrs": [
+                                                              "data-company-logo-fallback",
+                                                              "hidden"
+                                                            ],
+                                                            "children": [
+                                                              {
+                                                                "tag": "svg",
+                                                                "classes": [
+                                                                  "chakra-icon",
+                                                                  "chakra-icon--size_lg",
+                                                                  "fill_none"
+                                                                ],
+                                                                "attrs": [
+                                                                  "name",
+                                                                  "viewbox"
+                                                                ]
+                                                              }
+                                                            ]
+                                                          }
+                                                        ]
+                                                      },
+                                                      {
+                                                        "tag": "div",
+                                                        "classes": [
+                                                          "flex_1",
+                                                          "min-w_0"
+                                                        ],
+                                                        "children": [
+                                                          {
+                                                            "tag": "div",
+                                                            "children": [
+                                                              {
+                                                                "tag": "h3",
+                                                                "classes": [
+                                                                  "c_fg",
+                                                                  "chakra-text",
+                                                                  "lc_2",
+                                                                  "wb_break-word"
+                                                                ],
+                                                                "text": true
+                                                              }
+                                                            ]
+                                                          },
+                                                          {
+                                                            "tag": "div",
+                                                            "classes": [
+                                                              "chakra-text"
+                                                            ],
+                                                            "children": [
+                                                              {
+                                                                "tag": "span",
+                                                                "classes": [
+                                                                  "chakra-text",
+                                                                  "d_inline-block",
+                                                                  "mr_4",
+                                                                  "mt_2",
+                                                                  "white-space_nowrap"
+                                                                ],
+                                                                "text": true,
+                                                                "many": true,
+                                                                "children": [
+                                                                  {
+                                                                    "tag": "svg",
+                                                                    "classes": [
+                                                                      "chakra-icon",
+                                                                      "chakra-icon--size_sm",
+                                                                      "fill_none",
+                                                                      "mr_1",
+                                                                      "va_text-bottom"
+                                                                    ],
+                                                                    "attrs": [
+                                                                      "name",
+                                                                      "viewbox"
+                                                                    ]
+                                                                  }
+                                                                ]
+                                                              }
+                                                            ]
+                                                          }
+                                                        ]
+                                                      },
+                                                      {
+                                                        "tag": "div",
+                                                        "classes": [
+                                                          "flex-sh_0",
+                                                          "ta_center",
+                                                          "w_:idpx"
+                                                        ],
+                                                        "children": [
+                                                          {
+                                                            "tag": "svg",
+                                                            "classes": [
+                                                              "chakra-icon",
+                                                              "chakra-icon--size_lg",
+                                                              "fill_none"
+                                                            ],
+                                                            "attrs": [
+                                                              "name",
+                                                              "viewbox"
+                                                            ]
+                                                          }
+                                                        ]
+                                                      }
+                                                    ]
+                                                  }
+                                                ]
+                                              }
+                                            ]
+                                          }
+                                        ],
+                                        "many": true
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "div",
+                        "attrs": [
+                          "data-island",
+                          "data-island-id"
+                        ],
+                        "children": [
+                          {
+                            "tag": "div",
+                            "classes": [
+                              "d_block",
+                              "pl_0",
+                              "va_top",
+                              "w_auto"
+                            ],
+                            "children": [
+                              {
+                                "tag": "div",
+                                "children": [
+                                  {
+                                    "tag": "div",
+                                    "children": [
+                                      {
+                                        "tag": "div",
+                                        "children": [
+                                          {
+                                            "tag": "div",
+                                            "id": "apply-window",
+                                            "classes": [
+                                              "bd-w_0",
+                                              "bdr_:idpx",
+                                              "border-style_solid",
+                                              "d_none",
+                                              "ml_-:idpx",
+                                              "mr_-:idpx",
+                                              "mx_-:idpx",
+                                              "px_4",
+                                              "py_6"
+                                            ],
+                                            "children": [
+                                              {
+                                                "tag": "div",
+                                                "classes": [
+                                                  "px_2"
+                                                ],
+                                                "many": true,
+                                                "children": [
+                                                  {
+                                                    "tag": "div",
+                                                    "classes": [
+                                                      "d_flex",
+                                                      "gap_3"
+                                                    ],
+                                                    "children": [
+                                                      {
+                                                        "tag": "a",
+                                                        "classes": [
+                                                          "chakra-button",
+                                                          "chakra-button--size_lg",
+                                                          "flex-sh_1"
+                                                        ],
+                                                        "attrs": [
+                                                          "data-testid",
+                                                          "href"
+                                                        ],
+                                                        "text": true
+                                                      },
+                                                      {
+                                                        "tag": "button",
+                                                        "id": ":id",
+                                                        "classes": [
+                                                          "chakra-button",
+                                                          "chakra-button--size_lg",
+                                                          "px_0",
+                                                          "py_0"
+                                                        ],
+                                                        "attrs": [
+                                                          "aria-label",
+                                                          "data-icon-button",
+                                                          "data-ownedby",
+                                                          "data-part",
+                                                          "data-scope",
+                                                          "data-state",
+                                                          "dir",
+                                                          "type"
+                                                        ],
+                                                        "children": [
+                                                          {
+                                                            "tag": "svg",
+                                                            "classes": [
+                                                              "chakra-icon",
+                                                              "chakra-icon--size_md",
+                                                              "fill_none"
+                                                            ],
+                                                            "attrs": [
+                                                              "name",
+                                                              "viewbox"
+                                                            ]
+                                                          }
+                                                        ]
+                                                      }
+                                                    ]
+                                                  },
+                                                  {
+                                                    "tag": "div",
+                                                    "classes": [
+                                                      "d_flex",
+                                                      "flex-d_column",
+                                                      "gap_8px"
+                                                    ],
+                                                    "children": [
+                                                      {
+                                                        "tag": "p",
+                                                        "classes": [
+                                                          "chakra-text"
+                                                        ],
+                                                        "text": true
+                                                      },
+                                                      {
+                                                        "tag": "div",
+                                                        "classes": [
+                                                          "d_flex",
+                                                          "flex-d_column"
+                                                        ],
+                                                        "children": [
+                                                          {
+                                                            "tag": "div",
+                                                            "classes": [
+                                                              "ai_flex-start",
+                                                              "d_flex",
+                                                              "gap_3",
+                                                              "py_2"
+                                                            ],
+                                                            "children": [
+                                                              {
+                                                                "tag": "svg",
+                                                                "classes": [
+                                                                  "chakra-icon",
+                                                                  "chakra-icon--size_md",
+                                                                  "fill_none"
+                                                                ],
+                                                                "attrs": [
+                                                                  "name",
+                                                                  "viewbox"
+                                                                ]
+                                                              },
+                                                              {
+                                                                "tag": "div",
+                                                                "classes": [
+                                                                  "chakra-text"
+                                                                ],
+                                                                "text": true,
+                                                                "children": [
+                                                                  {
+                                                                    "tag": "a",
+                                                                    "classes": [
+                                                                      "chakra-link",
+                                                                      "chakra-link--size_body",
+                                                                      "ta_left"
+                                                                    ],
+                                                                    "attrs": [
+                                                                      "data-underline",
+                                                                      "href",
+                                                                      "rel",
+                                                                      "target"
+                                                                    ],
+                                                                    "text": true
+                                                                  }
+                                                                ]
+                                                              }
+                                                            ],
+                                                            "many": true
+                                                          }
+                                                        ]
+                                                      }
+                                                    ]
+                                                  },
+                                                  {
+                                                    "tag": "div",
+                                                    "classes": [
+                                                      "d_flex",
+                                                      "flex-d_column",
+                                                      "gap_2"
+                                                    ],
+                                                    "children": [
+                                                      {
+                                                        "tag": "p",
+                                                        "classes": [
+                                                          "chakra-text"
+                                                        ],
+                                                        "attrs": [
+                                                          "data-testid"
+                                                        ],
+                                                        "text": true
+                                                      },
+                                                      {
+                                                        "tag": "div",
+                                                        "classes": [
+                                                          "d_flex",
+                                                          "flex-d_column"
+                                                        ],
+                                                        "children": [
+                                                          {
+                                                            "tag": "div",
+                                                            "classes": [
+                                                              "ai_flex-start",
+                                                              "d_flex",
+                                                              "gap_3",
+                                                              "py_2"
+                                                            ],
+                                                            "children": [
+                                                              {
+                                                                "tag": "svg",
+                                                                "classes": [
+                                                                  "chakra-icon",
+                                                                  "chakra-icon--size_md",
+                                                                  "fill_none"
+                                                                ],
+                                                                "attrs": [
+                                                                  "name",
+                                                                  "viewbox"
+                                                                ]
+                                                              },
+                                                              {
+                                                                "tag": "div",
+                                                                "classes": [
+                                                                  "chakra-text"
+                                                                ],
+                                                                "text": true
+                                                              }
+                                                            ],
+                                                            "many": true
+                                                          }
+                                                        ]
+                                                      }
+                                                    ]
+                                                  }
+                                                ]
+                                              },
+                                              {
+                                                "tag": "span",
+                                                "classes": [
+                                                  "chakra-separator",
+                                                  "d_none",
+                                                  "mx_2",
+                                                  "my_4"
+                                                ],
+                                                "attrs": [
+                                                  "aria-orientation"
+                                                ],
+                                                "many": true
+                                              }
+                                            ]
+                                          },
+                                          {
+                                            "tag": "div",
+                                            "classes": [
+                                              "ai_center",
+                                              "d_flex",
+                                              "jc_center",
+                                              "mt_5"
+                                            ],
+                                            "children": [
+                                              {
+                                                "tag": "div",
+                                                "classes": [
+                                                  "chakra-linkbox",
+                                                  "d_inline-block"
+                                                ],
+                                                "children": [
+                                                  {
+                                                    "tag": "a",
+                                                    "classes": [
+                                                      "chakra-linkbox__overlay"
+                                                    ],
+                                                    "attrs": [
+                                                      "href",
+                                                      "rel"
+                                                    ],
+                                                    "children": [
+                                                      {
+                                                        "tag": "div",
+                                                        "classes": [
+                                                          "ai_center",
+                                                          "d_flex",
+                                                          "gap_1",
+                                                          "jc_center"
+                                                        ],
+                                                        "children": [
+                                                          {
+                                                            "tag": "p",
+                                                            "classes": [
+                                                              "chakra-text"
+                                                            ],
+                                                            "text": true
+                                                          },
+                                                          {
+                                                            "tag": "svg",
+                                                            "classes": [
+                                                              "chakra-icon",
+                                                              "fill_currentColor",
+                                                              "h_auto",
+                                                              "w_:idpx"
+                                                            ],
+                                                            "attrs": [
+                                                              "aria-hidden",
+                                                              "aria-labelledby",
+                                                              "viewbox"
+                                                            ]
+                                                          }
+                                                        ]
+                                                      }
+                                                    ]
+                                                  }
+                                                ]
+                                              }
+                                            ]
+                                          },
+                                          {
+                                            "tag": "div",
+                                            "classes": [
+                                              "bg-c_bg",
+                                              "bottom_0",
+                                              "bx-sh_float",
+                                              "d_flex",
+                                              "gap_3",
+                                              "left_0",
+                                              "p_4",
+                                              "pointer-events_auto",
+                                              "pos_fixed",
+                                              "right_0",
+                                              "ta_center",
+                                              "vis_visible"
+                                            ],
+                                            "children": [
+                                              {
+                                                "tag": "a",
+                                                "classes": [
+                                                  "chakra-button",
+                                                  "chakra-button--size_lg",
+                                                  "flex-sh_1"
+                                                ],
+                                                "attrs": [
+                                                  "data-testid",
+                                                  "href"
+                                                ],
+                                                "text": true
+                                              },
+                                              {
+                                                "tag": "button",
+                                                "id": ":id",
+                                                "classes": [
+                                                  "chakra-button",
+                                                  "chakra-button--size_lg",
+                                                  "px_0",
+                                                  "py_0"
+                                                ],
+                                                "attrs": [
+                                                  "aria-label",
+                                                  "data-icon-button",
+                                                  "data-ownedby",
+                                                  "data-part",
+                                                  "data-scope",
+                                                  "data-state",
+                                                  "dir",
+                                                  "type"
+                                                ],
+                                                "children": [
+                                                  {
+                                                    "tag": "svg",
+                                                    "classes": [
+                                                      "chakra-icon",
+                                                      "chakra-icon--size_md",
+                                                      "fill_none"
+                                                    ],
+                                                    "attrs": [
+                                                      "name",
+                                                      "viewbox"
+                                                    ]
+                                                  }
+                                                ]
+                                              }
+                                            ]
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "script",
+                        "attrs": [
+                          "data-island-props",
+                          "type"
+                        ],
+                        "type": "application/json",
+                        "json": {
+                          "type": "object",
+                          "fields": {}
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "tag": "ol",
+                "classes": [
+                  "bd-t-w_1px",
+                  "border-top-style_solid",
+                  "mx_5",
+                  "py_3"
+                ],
+                "attrs": [
+                  "data-testid",
+                  "itemscope",
+                  "itemtype"
+                ],
+                "children": [
+                  {
+                    "tag": "li",
+                    "classes": [
+                      "d_inline",
+                      "py_1"
+                    ],
+                    "attrs": [
+                      "itemprop",
+                      "itemscope",
+                      "itemtype"
+                    ],
+                    "many": true,
+                    "children": [
+                      {
+                        "tag": "a",
+                        "classes": [
+                          "chakra-link",
+                          "d_inline",
+                          "ta_left"
+                        ],
+                        "attrs": [
+                          "data-underline",
+                          "href",
+                          "itemprop"
+                        ],
+                        "children": [
+                          {
+                            "tag": "span",
+                            "attrs": [
+                              "itemprop"
+                            ],
+                            "text": true
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "svg",
+                        "classes": [
+                          "chakra-icon",
+                          "chakra-icon--size_sm",
+                          "fill_none",
+                          "mx_1"
+                        ],
+                        "attrs": [
+                          "name",
+                          "viewbox"
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "tag": "script",
+            "id": "island-page-data",
+            "attrs": [
+              "type"
+            ],
+            "type": "application/json",
+            "json": {
+              "type": "object",
+              "fields": {
+                "pageData": {
+                  "type": "object",
+                  "fields": {
+                    "job": {
+                      "type": "object",
+                      "fields": {
+                        "id": {
+                          "type": "number"
+                        },
+                        "idParam": {
+                          "type": "string"
+                        },
+                        "title": {
+                          "type": "string"
+                        },
+                        "status": {
+                          "type": "string"
+                        },
+                        "createdAt": {
+                          "type": "string",
+                          "format": "datetime"
+                        },
+                        "updatedAt": {
+                          "type": "string",
+                          "format": "datetime"
+                        },
+                        "closedAt": {
+                          "type": "null"
+                        },
+                        "lastId": {
+                          "type": "null"
+                        },
+                        "ogImageUrl": {
+                          "type": "string"
+                        },
+                        "companyId": {
+                          "type": "number"
+                        },
+                        "company": {
+                          "type": "object",
+                          "fields": {
+                            "id": {
+                              "type": "number"
+                            },
+                            "name": {
+                              "type": "string"
+                            },
+                            "domain": {
+                              "type": "string"
+                            },
+                            "url": {
+                              "type": "string"
+                            },
+                            "desc": {
+                              "type": "string"
+                            },
+                            "logoId": {
+                              "type": "string"
+                            },
+                            "isPublic": {
+                              "type": "boolean"
+                            },
+                            "inReview": {
+                              "type": "boolean"
+                            },
+                            "numberOfEmployees": {
+                              "type": "object",
+                              "fields": {
+                                "id": {
+                                  "type": "number"
+                                },
+                                "name": {
+                                  "type": "string"
+                                }
+                              }
+                            },
+                            "imageIds": {
+                              "type": "null"
+                            },
+                            "linkedinCompanyUrl": {
+                              "type": "string"
+                            },
+                            "xingCompanyUrl": {
+                              "type": "string"
+                            },
+                            "industry": {
+                              "type": "object",
+                              "fields": {
+                                "id": {
+                                  "type": "number"
+                                },
+                                "name": {
+                                  "type": "string"
+                                }
+                              }
+                            },
+                            "preference": {
+                              "type": "object",
+                              "fields": {
+                                "isSpontaneousApplicationEnabled": {
+                                  "type": "boolean"
+                                }
+                              }
+                            }
+                          }
+                        },
+                        "companyDesc": {
+                          "type": "string"
+                        },
+                        "companyUrl": {
+                          "type": "string"
+                        },
+                        "industry": {
+                          "type": "object",
+                          "fields": {
+                            "id": {
+                              "type": "number"
+                            },
+                            "name": {
+                              "type": "string"
+                            }
+                          }
+                        },
+                        "companyImageIds": {
+                          "type": "null"
+                        },
+                        "description": {
+                          "type": "string"
+                        },
+                        "contactName": {
+                          "type": "null"
+                        },
+                        "contactPictureId": {
+                          "type": "null"
+                        },
+                        "contactTitle": {
+                          "type": "null"
+                        },
+                        "languageId": {
+                          "type": "number"
+                        },
+                        "language": {
+                          "type": "record",
+                          "values": {
+                            "type": "string"
+                          }
+                        },
+                        "categoryId": {
+                          "type": "number"
+                        },
+                        "category": {
+                          "type": "object",
+                          "fields": {
+                            "name": {
+                              "type": "string"
+                            }
+                          }
+                        },
+                        "countryId": {
+                          "type": "number"
+                        },
+                        "country": {
+                          "type": "record",
+                          "values": {
+                            "type": "union",
+                            "anyOf": [
+                              {
+                                "type": "number"
+                              },
+                              {
+                                "type": "string"
+                              }
+                            ]
+                          }
+                        },
+                        "cityId": {
+                          "type": "string"
+                        },
+                        "city": {
+                          "type": "object",
+                          "fields": {
+                            "cityName": {
+                              "type": "string"
+                            },
+                            "countryCode": {
+                              "type": "string"
+                            },
+                            "countryName": {
+                              "type": "string"
+                            },
+                            "regionName": {
+                              "type": "null"
+                            }
+                          }
+                        },
+                        "contractTypeId": {
+                          "type": "number"
+                        },
+                        "contractType": {
+                          "type": "object",
+                          "fields": {
+                            "id": {
+                              "type": "number"
+                            },
+                            "name": {
+                              "type": "string"
+                            }
+                          }
+                        },
+                        "employmentType": {
+                          "type": "object",
+                          "fields": {
+                            "googleType": {
+                              "type": "string"
+                            },
+                            "name": {
+                              "type": "string"
+                            }
+                          }
+                        },
+                        "employmentTerms": {
+                          "type": "null"
+                        },
+                        "salaryFrequency": {
+                          "type": "string"
+                        },
+                        "salaryAmountFrom": {
+                          "type": "null"
+                        },
+                        "salaryAmountTo": {
+                          "type": "null"
+                        },
+                        "workplaceType": {
+                          "type": "string"
+                        },
+                        "remoteType": {
+                          "type": "null"
+                        },
+                        "office": {
+                          "type": "object",
+                          "fields": {
+                            "city": {
+                              "type": "object",
+                              "fields": {
+                                "cityName": {
+                                  "type": "string"
+                                },
+                                "countryName": {
+                                  "type": "string"
+                                }
+                              }
+                            },
+                            "postalCode": {
+                              "type": "null"
+                            },
+                            "streetName": {
+                              "type": "null"
+                            },
+                            "streetNumber": {
+                              "type": "null"
+                            }
+                          }
+                        },
+                        "hybrid": {
+                          "type": "null"
+                        },
+                        "remoteRegion": {
+                          "type": "null"
+                        },
+                        "isDescriptionSanitized": {
+                          "type": "boolean"
+                        }
+                      }
+                    },
+                    "jobs": {
+                      "type": "object",
+                      "fields": {
+                        "items": {
+                          "type": "array",
+                          "items": {
+                            "type": "object",
+                            "fields": {
+                              "idParam": {
+                                "type": "string"
+                              },
+                              "id": {
+                                "type": "number"
+                              },
+                              "remoteType": {
+                                "type": "null"
+                              },
+                              "title": {
+                                "type": "string"
+                              },
+                              "workplaceType": {
+                                "type": "string"
+                              },
+                              "city": {
+                                "type": "object",
+                                "fields": {
+                                  "cityName": {
+                                    "type": "string"
+                                  },
+                                  "countryName": {
+                                    "type": "string"
+                                  }
+                                }
+                              },
+                              "employmentType": {
+                                "type": "object",
+                                "fields": {
+                                  "name": {
+                                    "type": "string"
+                                  }
+                                }
+                              },
+                              "category": {
+                                "type": "object",
+                                "fields": {
+                                  "name": {
+                                    "type": "string"
+                                  }
+                                }
+                              },
+                              "occupationField": {
+                                "type": "object",
+                                "fields": {
+                                  "name": {
+                                    "type": "string"
+                                  }
+                                }
+                              },
+                              "country": {
+                                "type": "record",
+                                "values": {
+                                  "type": "string"
+                                }
+                              }
+                            }
+                          }
+                        },
+                        "pagination": {
+                          "type": "object",
+                          "fields": {
+                            "page": {
+                              "type": "number"
+                            },
+                            "pageCount": {
+                              "type": "number"
+                            },
+                            "pageSize": {
+                              "type": "number"
+                            },
+                            "perPage": {
+                              "type": "number"
+                            },
+                            "total": {
+                              "type": "number"
+                            }
+                          }
+                        },
+                        "filters": {
+                          "type": "object",
+                          "fields": {}
+                        },
+                        "aggregations": {
+                          "type": "array"
+                        }
+                      }
+                    },
+                    "company": {
+                      "type": "null"
+                    },
+                    "currentUser": {
+                      "type": "null"
+                    },
+                    "recruiterStatus": {
+                      "type": "null"
+                    },
+                    "mediaItems": {
+                      "type": "object",
+                      "fields": {
+                        "items": {
+                          "type": "record",
+                          "values": {
+                            "type": "object",
+                            "fields": {
+                              "id": {
+                                "type": "string"
+                              },
+                              "versions": {
+                                "type": "array",
+                                "items": {
+                                  "type": "object",
+                                  "fields": {
+                                    "type": {
+                                      "type": "string"
+                                    },
+                                    "title": {
+                                      "type": "string"
+                                    },
+                                    "url": {
+                                      "type": "string"
+                                    }
+                                  }
+                                }
+                              },
+                              "status": {
+                                "type": "string"
+                              },
+                              "fileName": {
+                                "type": "string"
+                              }
+                            }
+                          }
+                        }
+                      }
+                    },
+                    "companyImages": {
+                      "type": "object",
+                      "fields": {
+                        "items": {
+                          "type": "array"
+                        }
+                      }
+                    },
+                    "spontaneousApplication": {
+                      "type": "null"
+                    },
+                    "savedJob": {
+                      "type": "null"
+                    }
+                  }
+                },
+                "intl": {
+                  "type": "object",
+                  "fields": {
+                    "locale": {
+                      "type": "string"
+                    },
+                    "defaultLocale": {
+                      "type": "string"
+                    },
+                    "timeZone": {
+                      "type": "string"
+                    },
+                    "messages": {
+                      "type": "record",
+                      "values": {
+                        "type": "string"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          {
+            "tag": "div",
+            "id": "modal"
+          },
+          {
+            "tag": "div",
+            "id": "notifications"
+          }
+        ]
+      }
+    },
+    {
+      "status": 301,
+      "headers": {
+        "age": null,
+        "alt-svc": null,
+        "cf-cache-status": null,
+        "cf-ray": null,
+        "content-length": null,
+        "content-security-policy": null,
+        "date": null,
+        "location": null,
+        "priority": null,
+        "server": null,
+        "server-timing": null,
+        "strict-transport-security": null,
+        "vary": null,
+        "x-content-type-options": null,
+        "x-jaa-cache-status": null,
+        "x-span-id": null,
+        "x-trace-id": null
+      },
+      "body": {
+        "kind": "empty"
+      }
+    }
+  ],
+  "seen": 4,
+  "aborted": 0,
+  "html": true
+}

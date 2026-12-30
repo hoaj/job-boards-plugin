@@ -1,0 +1,23 @@
+{
+  "task": "job-show",
+  "startPath": "/companies/:id/:id2",
+  "write": false,
+  "operations": [
+    {
+      "operation": "GET /companies/:id/:id2",
+      "kind": "rest",
+      "effect": "read",
+      "navigation": true,
+      "html": true,
+      "method": "GET",
+      "host": "join.com",
+      "path": "/companies/:id/:id2",
+      "file": "GET-companies-id-id2.shape.json",
+      "pages": [
+        "/companies/:id/:id2"
+      ],
+      "seen": 4,
+      "aborted": 0
+    }
+  ]
+}
