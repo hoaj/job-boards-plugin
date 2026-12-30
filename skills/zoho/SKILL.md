@@ -16,7 +16,7 @@ description: "Use when the user asks for a company's open jobs on Zoho Recruit (
 <!-- commands:start -->
 | Command | Flags | Does |
 |---|---|---|
-| `zoho job list` | `--company <company>` the company's Zoho Recruit slug (agileengine) or its careers site link (https://agileengine.zohorecruit.com)<br>`[--details]` also print descriptions (the page holds them where the company shows them; without this flag they are left out) | A company's open jobs on Zoho Recruit: title, place, country, remote, type, date; descriptions with --details |
+| `zoho job list` | `--company <company>` the company's Zoho Recruit slug (agileengine) or its careers site link (https://agileengine.zohorecruit.com)<br>`[--details]` also print descriptions (the page holds them where the company shows them; without this flag they are left out) | A company's open jobs on Zoho Recruit: title, place, country, remote, type, date; descriptions with --details (the careers page holds at most 750 jobs) |
 <!-- commands:end -->
 
 Built-ins: `help` (commands, flags, exit codes as JSON; `<command> --help` prints one command's flags), `check [--op <name>] [--writes]`, `doctor` and `version`. Global flags: `--account <id>`, `--confirm`.

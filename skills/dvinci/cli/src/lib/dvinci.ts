@@ -11,7 +11,8 @@ const publication = z.object({
   id: z.union([z.string().min(1), z.number()]),
   language: text,
   position: z.string(),
-  jobPublicationURL: z.string().min(1),
+  // null where the company does not publish its job pages' address; the application form's stands in for it
+  jobPublicationURL: text,
   applicationFormURL: text,
   startDate: text,
   endDate: text,
@@ -29,7 +30,7 @@ const publication = z.object({
     contractPeriod: named.nullish(),
     createdDate: text,
   }),
-});
+}).refine((p) => clean(p.jobPublicationURL) ?? clean(p.applicationFormURL), { message: "neither a job page nor an application form address", path: ["jobPublicationURL"] });
 type Publication = z.infer<typeof publication>;
 
 export const feed = z.array(publication);
@@ -51,12 +52,13 @@ export function jobOf(p: Publication, details: boolean): Job {
   const places = p.jobOpening.locations ?? [];
   const names = places.map((l) => unique([l.name, l.country?.name]).join(", "));
   const html = details ? descriptionOf(p) : null;
+  const url = (clean(p.jobPublicationURL) ?? clean(p.applicationFormURL))!;
   return {
     id: String(p.id),
     title: p.position.trim(),
-    url: p.jobPublicationURL,
+    url,
     ...emptyJob(),
-    applyUrl: clean(p.applicationFormURL) ?? p.jobPublicationURL,
+    applyUrl: clean(p.applicationFormURL) ?? url,
     location: clean(names[0]),
     locations: unique(names),
     country: clean(places[0]?.country?.isoA2)?.toUpperCase() ?? null,

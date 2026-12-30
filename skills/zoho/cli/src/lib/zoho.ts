@@ -43,6 +43,9 @@ export function slugOf(company: string): string {
   return (m ? m[1]! : company.trim()).toLowerCase();
 }
 
+/** The most jobs a careers page holds: larger boards are cut there (three of 864 companies, 2026-12-30). */
+export const PAGE_CAP = 750;
+
 export const hostOf = (company: string) => `${company}.zohorecruit.com`;
 
 export function jobOf(slug: string, o: Opening, details: boolean): Job {

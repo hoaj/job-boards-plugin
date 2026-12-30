@@ -59,6 +59,12 @@ describe("job list", () => {
     expect(out.jobs[0]).toMatchObject({ id: "7", country: "DE", location: "Berlin, Germany", employmentType: "full-time", requisitionId: "R-1", descriptionText: "Hello\n\nRun it" });
     expect(JSON.stringify(out)).not.toContain("ada@example.test");
   });
+  test("a publication without a job page address takes the application form's", async () => {
+    const [p] = JSON.parse(FEED) as Record<string, unknown>[];
+    const { ctx } = client(() => respond(JSON.stringify([{ ...p, jobPublicationURL: null }]), "application/json"));
+    const out = (await jobList.run({ company: "acme", details: false }, ctx)) as Board;
+    expect(out.jobs[0]!.url).toBe("https://acme.dvinci-hr.com/de/jobs/7/apply");
+  });
   test("a company with no careers site (its host does not resolve, or 404) is input", async () => {
     const dns = client(() => {
       throw Object.assign(new TypeError("fetch failed"), { code: "ENOTFOUND" });

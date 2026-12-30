@@ -53,6 +53,13 @@ test("tenantOf", () => {
 });
 
 describe("job list", () => {
+  test("a tenant whose job numbers are numbers, not strings", async () => {
+    const { ctx } = eightfold((u) =>
+      u.pathname === "/careers" ? html(PCSX_PAGE) : json({ status: 200, data: { count: 1, positions: [{ ...position(1), atsJobId: 4711, displayJobId: 12 }] } }),
+    );
+    expect(((await jobList.run({ company: "micron" } as never, ctx)) as Board).jobs[0]!.requisitionId).toBe("4711");
+  });
+
   test("a PCSX site: the careers page's domain, then every page of 10 on the tenant's host", async () => {
     const { ctx, calls } = eightfold((u) => {
       if (u.pathname === "/careers") return html(PCSX_PAGE);

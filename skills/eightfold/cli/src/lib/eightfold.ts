@@ -5,6 +5,8 @@ import { clean, emptyJob, isoOf, textOf, unique, type Job, type Workplace } from
 
 const text = z.string().nullish();
 const id = z.union([z.number(), z.string()]).transform(String);
+/** A company's own job number: a string on most tenants, a number on some. */
+const ref = id.nullish();
 
 /** The careers page: its domain (every API call names it), whether it runs PCSX, and its title. */
 export const careers = z.object({
@@ -22,8 +24,8 @@ const pcsxPosition = z.object({
   postedTs: z.number().nullish(),
   department: text,
   workLocationOption: text,
-  atsJobId: text,
-  displayJobId: text,
+  atsJobId: ref,
+  displayJobId: ref,
   positionUrl: text,
 });
 export type PcsxPosition = z.infer<typeof pcsxPosition>;
@@ -50,8 +52,8 @@ const v2Position = z.object({
   business_unit: text,
   t_create: z.number().nullish(),
   t_update: z.number().nullish(),
-  ats_job_id: text,
-  display_job_id: text,
+  ats_job_id: ref,
+  display_job_id: ref,
   work_location_option: text,
   canonicalPositionUrl: text,
   job_description: text,
