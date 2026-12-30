@@ -1,0 +1,1987 @@
+{
+  "operation": "GET /jobPublication/list.json",
+  "kind": "rest",
+  "effect": "read",
+  "navigation": true,
+  "resourceType": "document",
+  "host": "budenheim.dvinci-hr.com",
+  "method": "GET",
+  "path": "/jobPublication/list.json",
+  "request": {
+    "headers": {
+      "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+      "sec-ch-ua": null,
+      "sec-ch-ua-mobile": null,
+      "sec-ch-ua-platform": null,
+      "upgrade-insecure-requests": null,
+      "user-agent": null
+    }
+  },
+  "responses": [
+    {
+      "status": 200,
+      "contentType": "application/json",
+      "headers": {
+        "access-control-allow-methods": null,
+        "access-control-allow-origin": null,
+        "akamai-grn": null,
+        "alt-svc": null,
+        "content-encoding": null,
+        "content-length": null,
+        "content-type": "application/json",
+        "date": null,
+        "referrer-policy": null,
+        "strict-transport-security": null,
+        "vary": null,
+        "x-content-type-options": null,
+        "x-frame-options": null
+      },
+      "setCookies": [
+        "JSESSIONID"
+      ],
+      "body": {
+        "kind": "json",
+        "shape": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "fields": {
+              "id": {
+                "type": "number"
+              },
+              "language": {
+                "type": "string"
+              },
+              "position": {
+                "type": "string"
+              },
+              "pageTitle": {
+                "type": "string"
+              },
+              "subtitle": {
+                "type": "union",
+                "anyOf": [
+                  {
+                    "type": "null"
+                  },
+                  {
+                    "type": "string"
+                  }
+                ]
+              },
+              "pageDescription": {
+                "type": "union",
+                "anyOf": [
+                  {
+                    "type": "null"
+                  },
+                  {
+                    "type": "string"
+                  }
+                ]
+              },
+              "jobPublicationURL": {
+                "type": "string"
+              },
+              "applicationFormURL": {
+                "type": "string"
+              },
+              "applicationApplyApiURL": {
+                "type": "string"
+              },
+              "applicationApplyWhatsAppURL": {
+                "type": "null"
+              },
+              "startDate": {
+                "type": "union",
+                "anyOf": [
+                  {
+                    "type": "null"
+                  },
+                  {
+                    "type": "string",
+                    "format": "datetime"
+                  }
+                ]
+              },
+              "endDate": {
+                "type": "union",
+                "anyOf": [
+                  {
+                    "type": "null"
+                  },
+                  {
+                    "type": "string",
+                    "format": "datetime"
+                  }
+                ]
+              },
+              "introduction": {
+                "type": "union",
+                "anyOf": [
+                  {
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "tasks": {
+                "type": "union",
+                "anyOf": [
+                  {
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "profile": {
+                "type": "union",
+                "anyOf": [
+                  {
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "weOffer": {
+                "type": "union",
+                "anyOf": [
+                  {
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "closingText": {
+                "type": "null"
+              },
+              "renderedContent": {
+                "type": "object",
+                "fields": {
+                  "additionalInformation": {
+                    "type": "object",
+                    "fields": {
+                      "body": {
+                        "type": "string"
+                      }
+                    }
+                  },
+                  "contact": {
+                    "type": "object",
+                    "fields": {
+                      "body": {
+                        "type": "string"
+                      },
+                      "headline": {
+                        "type": "string"
+                      }
+                    }
+                  },
+                  "introduction": {
+                    "type": "object",
+                    "fields": {
+                      "body": {
+                        "type": "string"
+                      },
+                      "headline": {
+                        "type": "string"
+                      }
+                    }
+                  },
+                  "position": {
+                    "type": "object",
+                    "fields": {
+                      "body": {
+                        "type": "string"
+                      }
+                    }
+                  },
+                  "profile": {
+                    "type": "object",
+                    "fields": {
+                      "body": {
+                        "type": "string"
+                      },
+                      "headline": {
+                        "type": "string"
+                      }
+                    }
+                  },
+                  "tasks": {
+                    "type": "object",
+                    "fields": {
+                      "body": {
+                        "type": "string"
+                      },
+                      "headline": {
+                        "type": "string"
+                      }
+                    }
+                  },
+                  "weOffer": {
+                    "type": "object",
+                    "fields": {
+                      "body": {
+                        "type": "string"
+                      },
+                      "headline": {
+                        "type": "string"
+                      }
+                    }
+                  }
+                }
+              },
+              "images": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "fields": {
+                    "type": {
+                      "type": "string"
+                    },
+                    "url": {
+                      "type": "string"
+                    },
+                    "additionalImages": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "fields": {
+                          "url": {
+                            "type": "string"
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "optional": [
+                    "additionalImages"
+                  ]
+                }
+              },
+              "benefits": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "fields": {
+                    "name": {
+                      "type": "string"
+                    },
+                    "icon": {
+                      "type": "string"
+                    },
+                    "description": {
+                      "type": "null"
+                    },
+                    "internalName": {
+                      "type": "string"
+                    }
+                  }
+                }
+              },
+              "jobOpening": {
+                "type": "object",
+                "fields": {
+                  "id": {
+                    "type": "number"
+                  },
+                  "name": {
+                    "type": "string"
+                  },
+                  "type": {
+                    "type": "string"
+                  },
+                  "categories": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "fields": {
+                        "id": {
+                          "type": "number"
+                        },
+                        "internalName": {
+                          "type": "string"
+                        },
+                        "name": {
+                          "type": "string"
+                        }
+                      }
+                    }
+                  },
+                  "reference": {
+                    "type": "string"
+                  },
+                  "location": {
+                    "type": "string"
+                  },
+                  "department": {
+                    "type": "string"
+                  },
+                  "costUnit": {
+                    "type": "string"
+                  },
+                  "targetGroups": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "fields": {
+                        "id": {
+                          "type": "number"
+                        },
+                        "internalName": {
+                          "type": "string"
+                        },
+                        "name": {
+                          "type": "string"
+                        }
+                      }
+                    }
+                  },
+                  "workingTimes": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "fields": {
+                        "id": {
+                          "type": "number"
+                        },
+                        "internalName": {
+                          "type": "string"
+                        },
+                        "name": {
+                          "type": "string"
+                        }
+                      }
+                    }
+                  },
+                  "salaryRange": {
+                    "type": "union",
+                    "anyOf": [
+                      {
+                        "type": "null"
+                      },
+                      {
+                        "type": "string"
+                      }
+                    ]
+                  },
+                  "locations": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "fields": {
+                        "id": {
+                          "type": "string"
+                        },
+                        "name": {
+                          "type": "string"
+                        },
+                        "country": {
+                          "type": "object",
+                          "fields": {
+                            "name": {
+                              "type": "string"
+                            },
+                            "isoA2": {
+                              "type": "string"
+                            }
+                          }
+                        },
+                        "latitude": {
+                          "type": "null"
+                        },
+                        "longitude": {
+                          "type": "null"
+                        },
+                        "additionalInformation": {
+                          "type": "null"
+                        },
+                        "address": {
+                          "type": "object",
+                          "fields": {
+                            "address1": {
+                              "type": "union",
+                              "anyOf": [
+                                {
+                                  "type": "null"
+                                },
+                                {
+                                  "type": "string"
+                                }
+                              ]
+                            },
+                            "address2": {
+                              "type": "union",
+                              "anyOf": [
+                                {
+                                  "type": "null"
+                                },
+                                {
+                                  "type": "string"
+                                }
+                              ]
+                            },
+                            "address3": {
+                              "type": "null"
+                            },
+                            "address4": {
+                              "type": "null"
+                            },
+                            "address5": {
+                              "type": "null"
+                            },
+                            "usState": {
+                              "type": "null"
+                            },
+                            "zipCode": {
+                              "type": "union",
+                              "anyOf": [
+                                {
+                                  "type": "null"
+                                },
+                                {
+                                  "type": "string"
+                                }
+                              ]
+                            },
+                            "city": {
+                              "type": "union",
+                              "anyOf": [
+                                {
+                                  "type": "null"
+                                },
+                                {
+                                  "type": "string"
+                                }
+                              ]
+                            },
+                            "country": {
+                              "type": "object",
+                              "fields": {
+                                "name": {
+                                  "type": "string"
+                                },
+                                "isoA2": {
+                                  "type": "string"
+                                }
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "contractPeriod": {
+                    "type": "object",
+                    "fields": {
+                      "id": {
+                        "type": "number"
+                      },
+                      "internalName": {
+                        "type": "string"
+                      },
+                      "name": {
+                        "type": "string"
+                      }
+                    }
+                  },
+                  "earliestEntryDate": {
+                    "type": "union",
+                    "anyOf": [
+                      {
+                        "type": "string"
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "orgUnit": {
+                    "type": "object",
+                    "fields": {
+                      "id": {
+                        "type": "number"
+                      },
+                      "name": {
+                        "type": "string"
+                      }
+                    }
+                  },
+                  "createdDate": {
+                    "type": "string",
+                    "format": "datetime"
+                  },
+                  "responsibleUser": {
+                    "type": "object",
+                    "fields": {
+                      "salutation": {
+                        "type": "object",
+                        "fields": {
+                          "internalName": {
+                            "type": "string"
+                          },
+                          "name": {
+                            "type": "string"
+                          }
+                        }
+                      },
+                      "title": {
+                        "type": "null"
+                      },
+                      "firstName": {
+                        "type": "string"
+                      },
+                      "lastName": {
+                        "type": "string"
+                      },
+                      "email": {
+                        "type": "string"
+                      },
+                      "division": {
+                        "type": "string"
+                      },
+                      "telephone": {
+                        "type": "union",
+                        "anyOf": [
+                          {
+                            "type": "null"
+                          },
+                          {
+                            "type": "string"
+                          }
+                        ]
+                      },
+                      "mobile": {
+                        "type": "union",
+                        "anyOf": [
+                          {
+                            "type": "null"
+                          },
+                          {
+                            "type": "string"
+                          }
+                        ]
+                      },
+                      "street": {
+                        "type": "null"
+                      },
+                      "number": {
+                        "type": "null"
+                      },
+                      "additionalAddress": {
+                        "type": "null"
+                      },
+                      "zipCode": {
+                        "type": "null"
+                      },
+                      "city": {
+                        "type": "null"
+                      },
+                      "country": {
+                        "type": "null"
+                      },
+                      "company": {
+                        "type": "null"
+                      },
+                      "position": {
+                        "type": "string"
+                      },
+                      "photoURL": {
+                        "type": "null"
+                      }
+                    }
+                  },
+                  "reward": {
+                    "type": "null"
+                  },
+                  "formFieldAnswers": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "fields": {
+                        "id": {
+                          "type": "number"
+                        },
+                        "internalName": {
+                          "type": "string"
+                        },
+                        "displayName": {
+                          "type": "string"
+                        },
+                        "type": {
+                          "type": "string"
+                        },
+                        "answers": {
+                          "type": "array",
+                          "items": {
+                            "type": "object",
+                            "fields": {
+                              "id": {
+                                "type": "number"
+                              },
+                              "internalName": {
+                                "type": "string"
+                              },
+                              "answer": {
+                                "type": "string"
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "company": {
+                    "type": "null"
+                  },
+                  "salary": {
+                    "type": "union",
+                    "anyOf": [
+                      {
+                        "type": "null"
+                      },
+                      {
+                        "type": "object",
+                        "fields": {
+                          "currency": {
+                            "type": "string"
+                          },
+                          "value": {
+                            "type": "object",
+                            "fields": {
+                              "maxValue": {
+                                "type": "union",
+                                "anyOf": [
+                                  {
+                                    "type": "null"
+                                  },
+                                  {
+                                    "type": "number"
+                                  }
+                                ]
+                              },
+                              "minValue": {
+                                "type": "number"
+                              },
+                              "unitText": {
+                                "type": "string"
+                              }
+                            }
+                          }
+                        }
+                      }
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "htmlInJson": [
+        {
+          "path": "[].introduction",
+          "outline": [
+            {
+              "tag": "p",
+              "attrs": [
+                "data-end",
+                "data-start",
+                "paraeid",
+                "paraid"
+              ],
+              "text": true,
+              "many": true,
+              "children": [
+                {
+                  "tag": "strong",
+                  "attrs": [
+                    "data-end",
+                    "data-start"
+                  ],
+                  "text": true,
+                  "many": true
+                },
+                {
+                  "tag": "em",
+                  "text": true
+                },
+                {
+                  "tag": "span",
+                  "attrs": [
+                    "data-teams"
+                  ],
+                  "text": true,
+                  "many": true
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "text": true,
+              "many": true,
+              "children": [
+                {
+                  "tag": "strong",
+                  "text": true,
+                  "many": true
+                },
+                {
+                  "tag": "br",
+                  "many": true
+                },
+                {
+                  "tag": "div",
+                  "text": true
+                },
+                {
+                  "tag": "p",
+                  "text": true,
+                  "many": true,
+                  "children": [
+                    {
+                      "tag": "strong",
+                      "text": true,
+                      "children": [
+                        {
+                          "tag": "br"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "h2",
+                  "text": true
+                }
+              ]
+            },
+            {
+              "tag": "ul",
+              "children": [
+                {
+                  "tag": "li",
+                  "text": true,
+                  "children": [
+                    {
+                      "tag": "strong",
+                      "text": true
+                    }
+                  ]
+                }
+              ],
+              "many": true
+            }
+          ]
+        },
+        {
+          "path": "[].tasks",
+          "outline": [
+            {
+              "tag": "p",
+              "text": true,
+              "many": true,
+              "children": [
+                {
+                  "tag": "strong",
+                  "text": true,
+                  "children": [
+                    {
+                      "tag": "span",
+                      "attrs": [
+                        "lang"
+                      ],
+                      "text": true
+                    }
+                  ]
+                },
+                {
+                  "tag": "u",
+                  "text": true
+                },
+                {
+                  "tag": "br"
+                },
+                {
+                  "tag": "span",
+                  "attrs": [
+                    "data-teams"
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "ul",
+              "attrs": [
+                "data-list-style-type",
+                "type"
+              ],
+              "many": true,
+              "children": [
+                {
+                  "tag": "li",
+                  "text": true,
+                  "many": true,
+                  "children": [
+                    {
+                      "tag": "strong",
+                      "text": true,
+                      "many": true
+                    },
+                    {
+                      "tag": "br"
+                    },
+                    {
+                      "tag": "span",
+                      "attrs": [
+                        "data-teams",
+                        "lang"
+                      ],
+                      "text": true
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "children": [
+                {
+                  "tag": "li",
+                  "text": true,
+                  "many": true
+                },
+                {
+                  "tag": "h2",
+                  "text": true
+                },
+                {
+                  "tag": "ul",
+                  "children": [
+                    {
+                      "tag": "li",
+                      "text": true,
+                      "many": true
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "path": "[].profile",
+          "outline": [
+            {
+              "tag": "p",
+              "text": true,
+              "many": true,
+              "children": [
+                {
+                  "tag": "u",
+                  "text": true
+                },
+                {
+                  "tag": "br"
+                },
+                {
+                  "tag": "strong",
+                  "attrs": [
+                    "data-end",
+                    "data-start"
+                  ],
+                  "text": true,
+                  "many": true,
+                  "children": [
+                    {
+                      "tag": "br"
+                    },
+                    {
+                      "tag": "span",
+                      "attrs": [
+                        "lang"
+                      ],
+                      "text": true
+                    }
+                  ]
+                },
+                {
+                  "tag": "span",
+                  "attrs": [
+                    "data-teams"
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "text": true,
+              "children": [
+                {
+                  "tag": "li",
+                  "text": true,
+                  "many": true
+                },
+                {
+                  "tag": "br"
+                },
+                {
+                  "tag": "h2",
+                  "text": true
+                },
+                {
+                  "tag": "ul",
+                  "children": [
+                    {
+                      "tag": "li",
+                      "text": true,
+                      "many": true
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "ul",
+              "attrs": [
+                "data-list-style-type",
+                "type"
+              ],
+              "many": true,
+              "children": [
+                {
+                  "tag": "li",
+                  "text": true,
+                  "many": true,
+                  "children": [
+                    {
+                      "tag": "strong",
+                      "text": true
+                    },
+                    {
+                      "tag": "span",
+                      "attrs": [
+                        "lang"
+                      ],
+                      "text": true
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "path": "[].weOffer",
+          "outline": [
+            {
+              "tag": "p",
+              "text": true,
+              "many": true,
+              "children": [
+                {
+                  "tag": "strong",
+                  "text": true
+                },
+                {
+                  "tag": "br"
+                }
+              ]
+            },
+            {
+              "tag": "ul",
+              "attrs": [
+                "data-list-style-type"
+              ],
+              "children": [
+                {
+                  "tag": "li",
+                  "text": true,
+                  "many": true,
+                  "children": [
+                    {
+                      "tag": "strong",
+                      "text": true,
+                      "many": true
+                    },
+                    {
+                      "tag": "br",
+                      "many": true
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "text": true,
+                  "many": true
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "children": [
+                {
+                  "tag": "li",
+                  "text": true,
+                  "many": true
+                },
+                {
+                  "tag": "p",
+                  "text": true,
+                  "many": true,
+                  "children": [
+                    {
+                      "tag": "strong",
+                      "text": true,
+                      "many": true,
+                      "children": [
+                        {
+                          "tag": "em",
+                          "text": true
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "br"
+                    },
+                    {
+                      "tag": "em",
+                      "text": true
+                    }
+                  ]
+                },
+                {
+                  "tag": "h2",
+                  "text": true
+                },
+                {
+                  "tag": "ul",
+                  "children": [
+                    {
+                      "tag": "li",
+                      "text": true,
+                      "many": true
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "children": [
+                    {
+                      "tag": "h3",
+                      "text": true
+                    },
+                    {
+                      "tag": "p",
+                      "text": true,
+                      "many": true,
+                      "children": [
+                        {
+                          "tag": "br"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "text": true,
+                      "children": [
+                        {
+                          "tag": "strong",
+                          "text": true,
+                          "many": true
+                        }
+                      ],
+                      "many": true
+                    },
+                    {
+                      "tag": "ul",
+                      "children": [
+                        {
+                          "tag": "li",
+                          "text": true,
+                          "many": true
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "path": "[].renderedContent.contact.body",
+          "outline": [
+            {
+              "tag": "p",
+              "text": true,
+              "many": true,
+              "children": [
+                {
+                  "tag": "span",
+                  "id": "cke_bm_:idS"
+                },
+                {
+                  "tag": "br"
+                }
+              ]
+            },
+            {
+              "tag": "div"
+            }
+          ]
+        },
+        {
+          "path": "[].renderedContent.introduction.body",
+          "outline": [
+            {
+              "tag": "div",
+              "children": [
+                {
+                  "tag": "p",
+                  "attrs": [
+                    "data-end",
+                    "data-start",
+                    "paraeid",
+                    "paraid"
+                  ],
+                  "text": true,
+                  "many": true,
+                  "children": [
+                    {
+                      "tag": "strong",
+                      "attrs": [
+                        "data-end",
+                        "data-start"
+                      ],
+                      "text": true,
+                      "many": true
+                    },
+                    {
+                      "tag": "em",
+                      "text": true
+                    },
+                    {
+                      "tag": "span",
+                      "attrs": [
+                        "data-teams"
+                      ],
+                      "text": true,
+                      "many": true
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "text": true,
+                  "many": true,
+                  "children": [
+                    {
+                      "tag": "strong",
+                      "text": true,
+                      "many": true
+                    },
+                    {
+                      "tag": "br",
+                      "many": true
+                    },
+                    {
+                      "tag": "div",
+                      "text": true
+                    },
+                    {
+                      "tag": "p",
+                      "text": true,
+                      "many": true,
+                      "children": [
+                        {
+                          "tag": "strong",
+                          "text": true,
+                          "children": [
+                            {
+                              "tag": "br"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "h2",
+                      "text": true
+                    }
+                  ]
+                },
+                {
+                  "tag": "ul",
+                  "children": [
+                    {
+                      "tag": "li",
+                      "text": true,
+                      "children": [
+                        {
+                          "tag": "strong",
+                          "text": true
+                        }
+                      ]
+                    }
+                  ],
+                  "many": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "path": "[].renderedContent.position.body",
+          "outline": [
+            {
+              "tag": "h1",
+              "text": true,
+              "children": [
+                {
+                  "tag": "small",
+                  "text": true,
+                  "children": [
+                    {
+                      "tag": "br"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "ul",
+              "classes": [
+                "list-inline"
+              ],
+              "children": [
+                {
+                  "tag": "li",
+                  "classes": [
+                    "padding-right-lg"
+                  ],
+                  "text": true,
+                  "many": true,
+                  "children": [
+                    {
+                      "tag": "i",
+                      "classes": [
+                        "fa-fw",
+                        "fa-map-marker-alt",
+                        "fas",
+                        "mr-2"
+                      ],
+                      "attrs": [
+                        "aria-hidden"
+                      ],
+                      "text": true
+                    },
+                    {
+                      "tag": "i",
+                      "classes": [
+                        "fa-fw",
+                        "fa-suitcase",
+                        "fas",
+                        "mr-2"
+                      ],
+                      "attrs": [
+                        "aria-hidden"
+                      ],
+                      "text": true
+                    },
+                    {
+                      "tag": "i",
+                      "classes": [
+                        "fa-clock",
+                        "fa-fw",
+                        "far",
+                        "mr-2"
+                      ],
+                      "attrs": [
+                        "aria-hidden"
+                      ],
+                      "text": true
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "path": "[].renderedContent.profile.body",
+          "outline": [
+            {
+              "tag": "div",
+              "children": [
+                {
+                  "tag": "p",
+                  "text": true,
+                  "many": true,
+                  "children": [
+                    {
+                      "tag": "u",
+                      "text": true
+                    },
+                    {
+                      "tag": "br"
+                    },
+                    {
+                      "tag": "strong",
+                      "attrs": [
+                        "data-end",
+                        "data-start"
+                      ],
+                      "text": true,
+                      "many": true,
+                      "children": [
+                        {
+                          "tag": "br"
+                        },
+                        {
+                          "tag": "span",
+                          "attrs": [
+                            "lang"
+                          ],
+                          "text": true
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "span",
+                      "attrs": [
+                        "data-teams"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "text": true,
+                  "children": [
+                    {
+                      "tag": "li",
+                      "text": true,
+                      "many": true
+                    },
+                    {
+                      "tag": "br"
+                    },
+                    {
+                      "tag": "h2",
+                      "text": true
+                    },
+                    {
+                      "tag": "ul",
+                      "children": [
+                        {
+                          "tag": "li",
+                          "text": true,
+                          "many": true
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "ul",
+                  "attrs": [
+                    "data-list-style-type",
+                    "type"
+                  ],
+                  "many": true,
+                  "children": [
+                    {
+                      "tag": "li",
+                      "text": true,
+                      "many": true,
+                      "children": [
+                        {
+                          "tag": "strong",
+                          "text": true
+                        },
+                        {
+                          "tag": "span",
+                          "attrs": [
+                            "lang"
+                          ],
+                          "text": true
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "path": "[].renderedContent.tasks.body",
+          "outline": [
+            {
+              "tag": "div",
+              "children": [
+                {
+                  "tag": "p",
+                  "text": true,
+                  "many": true,
+                  "children": [
+                    {
+                      "tag": "strong",
+                      "text": true,
+                      "children": [
+                        {
+                          "tag": "span",
+                          "attrs": [
+                            "lang"
+                          ],
+                          "text": true
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "u",
+                      "text": true
+                    },
+                    {
+                      "tag": "br"
+                    },
+                    {
+                      "tag": "span",
+                      "attrs": [
+                        "data-teams"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "ul",
+                  "attrs": [
+                    "data-list-style-type",
+                    "type"
+                  ],
+                  "many": true,
+                  "children": [
+                    {
+                      "tag": "li",
+                      "text": true,
+                      "many": true,
+                      "children": [
+                        {
+                          "tag": "strong",
+                          "text": true,
+                          "many": true
+                        },
+                        {
+                          "tag": "br"
+                        },
+                        {
+                          "tag": "span",
+                          "attrs": [
+                            "data-teams",
+                            "lang"
+                          ],
+                          "text": true
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "children": [
+                    {
+                      "tag": "li",
+                      "text": true,
+                      "many": true
+                    },
+                    {
+                      "tag": "h2",
+                      "text": true
+                    },
+                    {
+                      "tag": "ul",
+                      "children": [
+                        {
+                          "tag": "li",
+                          "text": true,
+                          "many": true
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "path": "[].renderedContent.weOffer.body",
+          "outline": [
+            {
+              "tag": "div",
+              "many": true,
+              "children": [
+                {
+                  "tag": "div",
+                  "classes": [
+                    "benefits",
+                    "row"
+                  ],
+                  "children": [
+                    {
+                      "tag": "div",
+                      "classes": [
+                        "benefit",
+                        "col-sm-6",
+                        "col-xs-:id"
+                      ],
+                      "many": true,
+                      "children": [
+                        {
+                          "tag": "h4",
+                          "classes": [
+                            "benefit-headline"
+                          ],
+                          "children": [
+                            {
+                              "tag": "i",
+                              "classes": [
+                                "benefit-icon",
+                                "fa-fw",
+                                "fa-user-md",
+                                "fas"
+                              ],
+                              "attrs": [
+                                "aria-hidden"
+                              ]
+                            },
+                            {
+                              "tag": "span",
+                              "classes": [
+                                "benefit-name"
+                              ],
+                              "text": true
+                            },
+                            {
+                              "tag": "i",
+                              "classes": [
+                                "benefit-icon",
+                                "fa-fw",
+                                "fa-percent",
+                                "fas"
+                              ],
+                              "attrs": [
+                                "aria-hidden"
+                              ]
+                            },
+                            {
+                              "tag": "i",
+                              "classes": [
+                                "benefit-icon",
+                                "fa-futbol",
+                                "fa-fw",
+                                "fas"
+                              ],
+                              "attrs": [
+                                "aria-hidden"
+                              ]
+                            },
+                            {
+                              "tag": "i",
+                              "classes": [
+                                "benefit-icon",
+                                "fa-fw",
+                                "fa-utensils",
+                                "fas"
+                              ],
+                              "attrs": [
+                                "aria-hidden"
+                              ]
+                            },
+                            {
+                              "tag": "i",
+                              "classes": [
+                                "benefit-icon",
+                                "fa-fw",
+                                "fa-wheelchair",
+                                "fas"
+                              ],
+                              "attrs": [
+                                "aria-hidden"
+                              ]
+                            },
+                            {
+                              "tag": "i",
+                              "classes": [
+                                "benefit-icon",
+                                "fa-fw",
+                                "fa-umbrella-beach",
+                                "fas"
+                              ],
+                              "attrs": [
+                                "aria-hidden"
+                              ]
+                            },
+                            {
+                              "tag": "i",
+                              "classes": [
+                                "benefit-icon",
+                                "fa-fw",
+                                "fa-user-circle",
+                                "far"
+                              ],
+                              "attrs": [
+                                "aria-hidden"
+                              ]
+                            },
+                            {
+                              "tag": "i",
+                              "classes": [
+                                "benefit-icon",
+                                "fa-clock",
+                                "fa-fw",
+                                "fas"
+                              ],
+                              "attrs": [
+                                "aria-hidden"
+                              ]
+                            },
+                            {
+                              "tag": "i",
+                              "classes": [
+                                "benefit-icon",
+                                "fa-fw",
+                                "fa-tooth",
+                                "fas"
+                              ],
+                              "attrs": [
+                                "aria-hidden"
+                              ]
+                            },
+                            {
+                              "tag": "i",
+                              "classes": [
+                                "benefit-icon",
+                                "fa-fw",
+                                "fa-stethoscope",
+                                "fas"
+                              ],
+                              "attrs": [
+                                "aria-hidden"
+                              ]
+                            },
+                            {
+                              "tag": "i",
+                              "classes": [
+                                "benefit-icon",
+                                "fa-eye",
+                                "fa-fw",
+                                "fas"
+                              ],
+                              "attrs": [
+                                "aria-hidden"
+                              ]
+                            },
+                            {
+                              "tag": "i",
+                              "classes": [
+                                "benefit-icon",
+                                "fa-fw",
+                                "fa-heart",
+                                "fas"
+                              ],
+                              "attrs": [
+                                "aria-hidden"
+                              ]
+                            },
+                            {
+                              "tag": "i",
+                              "classes": [
+                                "benefit-icon",
+                                "fa-baby",
+                                "fa-fw",
+                                "fas"
+                              ],
+                              "attrs": [
+                                "aria-hidden"
+                              ]
+                            },
+                            {
+                              "tag": "i",
+                              "classes": [
+                                "benefit-icon",
+                                "fa-fw",
+                                "fa-hospital",
+                                "far"
+                              ],
+                              "attrs": [
+                                "aria-hidden"
+                              ]
+                            },
+                            {
+                              "tag": "i",
+                              "classes": [
+                                "benefit-icon",
+                                "fa-fw",
+                                "fa-walking",
+                                "fas"
+                              ],
+                              "attrs": [
+                                "aria-hidden"
+                              ]
+                            },
+                            {
+                              "tag": "i",
+                              "classes": [
+                                "benefit-icon",
+                                "fa-fw",
+                                "fa-home",
+                                "fas"
+                              ],
+                              "attrs": [
+                                "aria-hidden"
+                              ]
+                            },
+                            {
+                              "tag": "i",
+                              "classes": [
+                                "benefit-icon",
+                                "fa-fw",
+                                "fa-sun",
+                                "fas"
+                              ],
+                              "attrs": [
+                                "aria-hidden"
+                              ]
+                            },
+                            {
+                              "tag": "i",
+                              "classes": [
+                                "benefit-icon",
+                                "fa-blind",
+                                "fa-fw",
+                                "fas"
+                              ],
+                              "attrs": [
+                                "aria-hidden"
+                              ]
+                            },
+                            {
+                              "tag": "i",
+                              "classes": [
+                                "benefit-icon",
+                                "fa-fw",
+                                "fa-graduation-cap",
+                                "fas"
+                              ],
+                              "attrs": [
+                                "aria-hidden"
+                              ]
+                            },
+                            {
+                              "tag": "i",
+                              "classes": [
+                                "benefit-icon",
+                                "fa-fw",
+                                "fa-medkit",
+                                "fas"
+                              ],
+                              "attrs": [
+                                "aria-hidden"
+                              ]
+                            },
+                            {
+                              "tag": "i",
+                              "classes": [
+                                "benefit-icon",
+                                "fa-fw",
+                                "fa-heartbeat",
+                                "fas"
+                              ],
+                              "attrs": [
+                                "aria-hidden"
+                              ]
+                            },
+                            {
+                              "tag": "i",
+                              "classes": [
+                                "benefit-icon",
+                                "fa-fw",
+                                "fa-parking",
+                                "fas"
+                              ],
+                              "attrs": [
+                                "aria-hidden"
+                              ]
+                            },
+                            {
+                              "tag": "i",
+                              "classes": [
+                                "benefit-icon",
+                                "fa-fw",
+                                "fa-subway",
+                                "fas"
+                              ],
+                              "attrs": [
+                                "aria-hidden"
+                              ]
+                            },
+                            {
+                              "tag": "i",
+                              "classes": [
+                                "benefit-icon",
+                                "fa-fw",
+                                "fa-users",
+                                "fas"
+                              ],
+                              "attrs": [
+                                "aria-hidden"
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "classes": [
+                        "clearfix"
+                      ],
+                      "many": true
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "text": true,
+                  "many": true,
+                  "children": [
+                    {
+                      "tag": "strong",
+                      "text": true
+                    },
+                    {
+                      "tag": "br"
+                    }
+                  ]
+                },
+                {
+                  "tag": "ul",
+                  "attrs": [
+                    "data-list-style-type"
+                  ],
+                  "children": [
+                    {
+                      "tag": "li",
+                      "text": true,
+                      "many": true,
+                      "children": [
+                        {
+                          "tag": "strong",
+                          "text": true,
+                          "many": true
+                        },
+                        {
+                          "tag": "br",
+                          "many": true
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "p",
+                      "text": true,
+                      "many": true
+                    }
+                  ]
+                },
+                {
+                  "tag": "h3",
+                  "children": [
+                    {
+                      "tag": "strong",
+                      "text": true
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "children": [
+                    {
+                      "tag": "li",
+                      "text": true,
+                      "many": true
+                    },
+                    {
+                      "tag": "p",
+                      "text": true,
+                      "many": true,
+                      "children": [
+                        {
+                          "tag": "strong",
+                          "text": true,
+                          "many": true,
+                          "children": [
+                            {
+                              "tag": "em",
+                              "text": true
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "br"
+                        },
+                        {
+                          "tag": "em",
+                          "text": true
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "h2",
+                      "text": true
+                    },
+                    {
+                      "tag": "ul",
+                      "children": [
+                        {
+                          "tag": "li",
+                          "text": true,
+                          "many": true
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "children": [
+                        {
+                          "tag": "h3",
+                          "text": true
+                        },
+                        {
+                          "tag": "p",
+                          "text": true
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "seen": 1,
+  "aborted": 0,
+  "html": true
+}
