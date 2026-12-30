@@ -1,6 +1,6 @@
 {
   "name": "job-boards",
-  "description": "Read public company job boards on Greenhouse, Lever, Ashby, Workable, Personio and Recruitee: open jobs with locations, pay and descriptions.",
+  "description": "Read public company job boards on Greenhouse, Lever, Ashby, Workable, Personio, Recruitee, JazzHR, Pinpoint, Eightfold, Rippling and JOIN: open jobs with locations, pay and descriptions.",
   "version": "0.1.1",
   "author": {
     "name": "hoaj"

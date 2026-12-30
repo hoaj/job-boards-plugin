@@ -4,13 +4,13 @@
     "name": "hoaj"
   },
   "metadata": {
-    "description": "Read public company job boards on Greenhouse, Lever, Ashby, Workable, Personio and Recruitee: open jobs with locations, pay and descriptions."
+    "description": "Read public company job boards on Greenhouse, Lever, Ashby, Workable, Personio, Recruitee, JazzHR, Pinpoint, Eightfold, Rippling and JOIN: open jobs with locations, pay and descriptions."
   },
   "plugins": [
     {
       "name": "job-boards",
       "source": "./",
-      "description": "Read public company job boards on Greenhouse, Lever, Ashby, Workable, Personio and Recruitee: open jobs with locations, pay and descriptions."
+      "description": "Read public company job boards on Greenhouse, Lever, Ashby, Workable, Personio, Recruitee, JazzHR, Pinpoint, Eightfold, Rippling and JOIN: open jobs with locations, pay and descriptions."
     }
   ]
 }
