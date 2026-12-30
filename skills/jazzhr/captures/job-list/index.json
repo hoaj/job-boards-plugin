@@ -1,0 +1,22 @@
+{
+  "task": "job-list",
+  "startPath": "/feeds/export/jobs/:id",
+  "write": false,
+  "operations": [
+    {
+      "operation": "GET /feeds/export/jobs/:id",
+      "kind": "rest",
+      "effect": "read",
+      "navigation": true,
+      "method": "GET",
+      "host": "app.jazz.co",
+      "path": "/feeds/export/jobs/:id",
+      "file": "GET-feeds-export-jobs-id.shape.json",
+      "pages": [
+        "/feeds/export/jobs/:id"
+      ],
+      "seen": 1,
+      "aborted": 0
+    }
+  ]
+}

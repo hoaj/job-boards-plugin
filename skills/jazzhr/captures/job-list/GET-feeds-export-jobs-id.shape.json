@@ -1,0 +1,54 @@
+{
+  "operation": "GET /feeds/export/jobs/:id",
+  "kind": "rest",
+  "effect": "read",
+  "navigation": true,
+  "resourceType": "document",
+  "host": "app.jazz.co",
+  "method": "GET",
+  "path": "/feeds/export/jobs/:id",
+  "request": {
+    "headers": {
+      "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+      "sec-ch-ua": null,
+      "sec-ch-ua-mobile": null,
+      "sec-ch-ua-platform": null,
+      "upgrade-insecure-requests": null,
+      "user-agent": null
+    }
+  },
+  "responses": [
+    {
+      "status": 200,
+      "contentType": "text/xml",
+      "headers": {
+        "cache-control": null,
+        "cf-cache-status": null,
+        "cf-ray": null,
+        "content-encoding": null,
+        "content-security-policy": null,
+        "content-type": "text/xml",
+        "date": null,
+        "permissions-policy": null,
+        "referrer-policy": null,
+        "server": null,
+        "strict-transport-security": null,
+        "x-content-type-options": null,
+        "x-frame-options": null,
+        "x-jazzhr-transaction-id": null
+      },
+      "setCookies": [
+        "AWSALB",
+        "AWSALBCORS",
+        "SF_PHPSESSID",
+        "__cf_bm",
+        "internal_navigation_count"
+      ],
+      "body": {
+        "kind": "text"
+      }
+    }
+  ],
+  "seen": 1,
+  "aborted": 0
+}
