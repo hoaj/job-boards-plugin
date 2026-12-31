@@ -56,7 +56,7 @@ export type Company = { tenant: string; section: string | null; slug: string };
 /** A tenant, `tenant:section`, or a careers link (https://<tenant>.taleo.net/careersection/<section>/jobsearch.ftl). */
 export function companyOf(company: string): Company {
   const value = company.trim();
-  const link = /^(?:https?:\/\/)?([a-z0-9-]+)\.taleo\.net(?::443)?(?:\/careersection(?:\/([A-Za-z0-9_.+-]+)(?=\/))?)?(?:[/?#]|$)/i.exec(value);
+  const link = /^(?:https?:\/\/)?([a-z0-9-]+)\.taleo\.net(?::443)?(?:\/careersection(?:\/(?![^/?#]*\.(?:ftl|jsf))([A-Za-z0-9_.+-]+))?)?(?:[/?#]|$)/i.exec(value);
   const [tenant, section] = link ? [link[1]!, link[2] === "rest" ? undefined : link[2]] : (value.split(/:(.*)/s) as [string, string | undefined]);
   const t = tenant.toLowerCase();
   if (!/^[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?$/.test(t)) inputFailure(`"${value}" is no Taleo company: give a tenant (who), tenant:section (who:ex) or a careers link.`);

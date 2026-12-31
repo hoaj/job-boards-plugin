@@ -56,6 +56,7 @@ test("companyOf takes a tenant, tenant:section or a careers link", () => {
   expect(companyOf("who:ex")).toMatchObject({ tenant: "who", section: "ex", slug: "who:ex" });
   expect(companyOf("https://pruitthealth.taleo.net/careersection/2/jobsearch.ftl?lang=en")).toMatchObject({ slug: "pruitthealth:2" });
   expect(companyOf("https://who.taleo.net/careersection/jobsearch.ftl")).toMatchObject({ slug: "who" });
+  expect(companyOf("who.taleo.net/careersection/ex")).toMatchObject({ slug: "who:ex" });
   expect(() => companyOf("who:..")).toThrow();
   expect(() => companyOf("https://example.com")).toThrow();
 });
@@ -130,6 +131,16 @@ describe("job show", () => {
     const out = (await jobShow.run({ company: "acme:ex", id: "7" }, ctx)) as { job: Job };
     expect(calls.at(-1)!.url).toBe("https://acme.taleo.net/careersection/ex/jobdetail.ftl?job=7&lang=en");
     expect(out.job).toMatchObject({ title: "Nurse", descriptionText: "Do the work" });
+  });
+  test("a bare tenant's section that moved away does not hide the job in another", async () => {
+    SECTIONS.acme = ["faculty"];
+    const { ctx } = client((url) => {
+      if (url.includes("/faculty/")) return new Response(null, { status: 302, headers: { location: "https://acme.example.com/jobs" } });
+      if (url.includes("jobdetail")) return new Response(`<html><head><meta property="og:title" content="Nurse"></head><body><input id="initialHistory" value="a!|!${rich}"></body></html>`, { headers: { "content-type": "text/html" } });
+      return searchPage("staff");
+    });
+    const out = (await jobShow.run({ company: "acme", id: "7" }, ctx)) as { job: Job };
+    expect(out.job.url).toBe("https://acme.taleo.net/careersection/staff/jobdetail.ftl?job=7&lang=en");
   });
   test("a job that is gone is the user's input; a bad id never reaches fetch", async () => {
     const { ctx, calls } = client(() => html('<div id="requisitionUnavailableInterface"></div>'));

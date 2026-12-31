@@ -17,7 +17,7 @@ export default defineCommand({
   }),
   uses: [getDefaultSearchPage, getSearchPage, getJobPage],
   output: z.object({ company: boardOut.shape.company, job: jobOut }),
-  run: async ({ company, id }, { call }) => {
+  run: async ({ company, id }, { call, note }) => {
     const { tenant, section, slug } = companyOf(company);
     if (!/^\d+$/.test(id)) inputFailure(`"${id}" is no Taleo job id: job list prints them (digits only).`);
     const gone = `Taleo has no open job ${id} on "${slug}".`;
@@ -25,15 +25,21 @@ export default defineCommand({
     const named = section === null ? [...knownSections(tenant), null] : [section];
     for (const [at, name] of named.entries()) {
       if (at > 0) await Bun.sleep(timing.pauseMs);
-      let code = name;
-      if (code === null) {
-        code = (await sectionOf(call, tenant, null)).code;
-        await Bun.sleep(timing.pauseMs);
+      try {
+        let code = name;
+        if (code === null) {
+          code = (await sectionOf(call, tenant, null)).code;
+          await Bun.sleep(timing.pauseMs);
+        }
+        const page = await noSection(call(getJobPage, { company: tenant, section: code, job: id }), gone);
+        const title = clean(page.title);
+        if (page.gone !== null || page.history === null || title === null) continue;
+        return { company: { slug, name: null, url: searchUrl(tenant, code) }, job: shownJobOf(tenant, code, id, title, page.history) };
+      } catch (e) {
+        // as in job list: one section of several that is gone or unreadable does not lose the others
+        if (named.length === 1 || (e as { kind?: string }).kind !== "input") throw e;
+        note((e as Error).message);
       }
-      const page = await noSection(call(getJobPage, { company: tenant, section: code, job: id }), gone);
-      const title = clean(page.title);
-      if (page.gone !== null || page.history === null || title === null) continue;
-      return { company: { slug, name: null, url: searchUrl(tenant, code) }, job: shownJobOf(tenant, code, id, title, page.history) };
     }
     inputFailure(gone);
   },
