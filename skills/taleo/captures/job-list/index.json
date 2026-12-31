@@ -1,0 +1,41 @@
+{
+  "task": "job-list",
+  "startPath": "/careersection/:section/jobsearch.ftl",
+  "write": false,
+  "allowRead": [
+    "careersection/rest/jobboard/searchjobs"
+  ],
+  "operations": [
+    {
+      "operation": "GET /careersection/:section/jobsearch.ftl",
+      "kind": "rest",
+      "effect": "read",
+      "navigation": true,
+      "html": true,
+      "method": "GET",
+      "host": "who.taleo.net",
+      "path": "/careersection/:section/jobsearch.ftl",
+      "file": "GET-careersection-section-jobsearch.ftl.shape.json",
+      "pages": [
+        "/careersection/:section/jobsearch.ftl"
+      ],
+      "seen": 1,
+      "aborted": 0
+    },
+    {
+      "operation": "POST /careersection/rest/jobboard/searchjobs",
+      "kind": "rest",
+      "effect": "read",
+      "allowedRead": true,
+      "method": "POST",
+      "host": "who.taleo.net",
+      "path": "/careersection/rest/jobboard/searchjobs",
+      "file": "POST-careersection-rest-jobboard-searchjobs.shape.json",
+      "pages": [
+        "/careersection/:section/jobsearch.ftl"
+      ],
+      "seen": 1,
+      "aborted": 0
+    }
+  ]
+}

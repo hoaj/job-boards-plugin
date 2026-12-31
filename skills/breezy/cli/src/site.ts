@@ -8,7 +8,7 @@ export default defineSite({
   plugin: "job-boards",
   skill: "breezy",
   repo: "hoaj/job-boards-plugin",
-  version: "0.3.0",
+  version: "0.4.0",
   generatedWith: "0.39.0",
   origin: "https://breezy.hr",
   graphqlPath: "/graphql",

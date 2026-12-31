@@ -2,7 +2,7 @@
 name: recruitee
 description: "Use when the user asks for a company's open jobs on Recruitee (<company>.recruitee.com): titles, locations, country, workplace, department, employment type, published pay, dates, deadline and descriptions. Read only."
 ---
-<!-- version: 0.3.0 -->
+<!-- version: 0.4.0 -->
 
 # recruitee
 

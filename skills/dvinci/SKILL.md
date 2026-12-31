@@ -2,7 +2,7 @@
 name: dvinci
 description: "Use when the user asks for a company's open jobs on d.vinci (<company>.dvinci-hr.com): titles, locations, country, department, working time, dates and descriptions. Read only."
 ---
-<!-- version: 0.3.0 -->
+<!-- version: 0.4.0 -->
 
 # dvinci
 

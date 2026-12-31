@@ -1,0 +1,23 @@
+{
+  "task": "job-show",
+  "startPath": "/careersection/:section/jobdetail.ftl",
+  "write": false,
+  "operations": [
+    {
+      "operation": "GET /careersection/:section/jobdetail.ftl",
+      "kind": "rest",
+      "effect": "read",
+      "navigation": true,
+      "html": true,
+      "method": "GET",
+      "host": "who.taleo.net",
+      "path": "/careersection/:section/jobdetail.ftl",
+      "file": "GET-careersection-section-jobdetail.ftl.shape.json",
+      "pages": [
+        "/careersection/:section/jobdetail.ftl"
+      ],
+      "seen": 1,
+      "aborted": 0
+    }
+  ]
+}

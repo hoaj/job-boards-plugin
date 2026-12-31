@@ -1,0 +1,1557 @@
+{
+  "operation": "GET /careersection/:section/jobdetail.ftl",
+  "kind": "rest",
+  "effect": "read",
+  "navigation": true,
+  "resourceType": "document",
+  "host": "who.taleo.net",
+  "method": "GET",
+  "path": "/careersection/:section/jobdetail.ftl",
+  "request": {
+    "headers": {
+      "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+      "sec-ch-ua": null,
+      "sec-ch-ua-mobile": null,
+      "sec-ch-ua-platform": null,
+      "upgrade-insecure-requests": null,
+      "user-agent": null
+    },
+    "query": {
+      "type": "object",
+      "fields": {
+        "job": {
+          "type": "string"
+        },
+        "lang": {
+          "type": "string"
+        }
+      }
+    }
+  },
+  "responses": [
+    {
+      "status": 200,
+      "contentType": "text/html",
+      "headers": {
+        "cache-control": null,
+        "connection": null,
+        "content-encoding": null,
+        "content-security-policy": null,
+        "content-type": "text/html",
+        "date": null,
+        "p3p": null,
+        "referrer-policy": null,
+        "strict-transport-security": null,
+        "transfer-encoding": null,
+        "vary": null,
+        "x-content-type-options": null,
+        "x-ua-compatible": null,
+        "x-xss-protection": null
+      },
+      "setCookies": [
+        "locale"
+      ],
+      "body": {
+        "kind": "html",
+        "outline": [
+          {
+            "tag": "div",
+            "id": "container",
+            "children": [
+              {
+                "tag": "div",
+                "id": "content",
+                "classes": [
+                  "taleo_details"
+                ],
+                "children": [
+                  {
+                    "tag": "div",
+                    "id": "taleo_holder",
+                    "classes": [
+                      "content_body"
+                    ],
+                    "children": [
+                      {
+                        "tag": "iframe",
+                        "id": "ftlhiddenframe",
+                        "attrs": [
+                          "name",
+                          "src",
+                          "title"
+                        ]
+                      },
+                      {
+                        "tag": "form",
+                        "id": "ftlform",
+                        "attrs": [
+                          "action",
+                          "method",
+                          "name"
+                        ],
+                        "children": [
+                          {
+                            "tag": "input",
+                            "id": "lang",
+                            "attrs": [
+                              "name",
+                              "type",
+                              "value"
+                            ],
+                            "type": "hidden"
+                          },
+                          {
+                            "tag": "input",
+                            "id": "ftlpageid",
+                            "attrs": [
+                              "name",
+                              "type",
+                              "value"
+                            ],
+                            "type": "hidden"
+                          },
+                          {
+                            "tag": "input",
+                            "id": "ftlcompid",
+                            "attrs": [
+                              "name",
+                              "type",
+                              "value"
+                            ],
+                            "type": "hidden"
+                          },
+                          {
+                            "tag": "input",
+                            "id": "ftlinterfaceid",
+                            "attrs": [
+                              "name",
+                              "type",
+                              "value"
+                            ],
+                            "type": "hidden"
+                          },
+                          {
+                            "tag": "input",
+                            "id": "ftlcompclass",
+                            "attrs": [
+                              "name",
+                              "type",
+                              "value"
+                            ],
+                            "type": "hidden"
+                          },
+                          {
+                            "tag": "input",
+                            "id": "ftlhistory",
+                            "attrs": [
+                              "name",
+                              "type",
+                              "value"
+                            ],
+                            "type": "hidden"
+                          },
+                          {
+                            "tag": "input",
+                            "id": "ftlPageHistory",
+                            "attrs": [
+                              "name",
+                              "type",
+                              "value"
+                            ],
+                            "type": "hidden"
+                          },
+                          {
+                            "tag": "input",
+                            "id": "ftlstate",
+                            "attrs": [
+                              "name",
+                              "type",
+                              "value"
+                            ],
+                            "type": "hidden"
+                          },
+                          {
+                            "tag": "input",
+                            "id": "ftlwinscr",
+                            "attrs": [
+                              "name",
+                              "type",
+                              "value"
+                            ],
+                            "type": "hidden"
+                          },
+                          {
+                            "tag": "input",
+                            "id": "jsfCmdId",
+                            "attrs": [
+                              "name",
+                              "type",
+                              "value"
+                            ],
+                            "type": "hidden"
+                          },
+                          {
+                            "tag": "input",
+                            "id": "ftlerrors",
+                            "attrs": [
+                              "name",
+                              "type",
+                              "value"
+                            ],
+                            "type": "hidden"
+                          },
+                          {
+                            "tag": "input",
+                            "id": "portal",
+                            "attrs": [
+                              "name",
+                              "type",
+                              "value"
+                            ],
+                            "type": "hidden"
+                          },
+                          {
+                            "tag": "input",
+                            "id": "tz",
+                            "attrs": [
+                              "name",
+                              "type",
+                              "value"
+                            ],
+                            "type": "hidden"
+                          },
+                          {
+                            "tag": "input",
+                            "id": "skipAlternate",
+                            "attrs": [
+                              "name",
+                              "type",
+                              "value"
+                            ],
+                            "type": "hidden"
+                          },
+                          {
+                            "tag": "input",
+                            "id": ":id",
+                            "attrs": [
+                              "name",
+                              "type",
+                              "value"
+                            ],
+                            "type": "hidden",
+                            "many": true
+                          },
+                          {
+                            "tag": "input",
+                            "id": "listLabels",
+                            "attrs": [
+                              "name",
+                              "type",
+                              "value"
+                            ],
+                            "type": "hidden"
+                          },
+                          {
+                            "tag": "input",
+                            "id": "ftlISWLD",
+                            "attrs": [
+                              "name",
+                              "type",
+                              "value"
+                            ],
+                            "type": "hidden"
+                          },
+                          {
+                            "tag": "input",
+                            "id": "isListEmpty",
+                            "attrs": [
+                              "name",
+                              "type",
+                              "value"
+                            ],
+                            "type": "hidden"
+                          },
+                          {
+                            "tag": "input",
+                            "id": "serializedCriteria",
+                            "attrs": [
+                              "name",
+                              "type",
+                              "value"
+                            ],
+                            "type": "hidden"
+                          },
+                          {
+                            "tag": "input",
+                            "id": "calloutPageDisplayed",
+                            "attrs": [
+                              "name",
+                              "type",
+                              "value"
+                            ],
+                            "type": "hidden"
+                          },
+                          {
+                            "tag": "input",
+                            "id": "displayAsMainHeader",
+                            "attrs": [
+                              "name",
+                              "type",
+                              "value"
+                            ],
+                            "type": "hidden"
+                          },
+                          {
+                            "tag": "input",
+                            "id": "jobsPerPageCaption",
+                            "attrs": [
+                              "name",
+                              "type",
+                              "value"
+                            ],
+                            "type": "hidden"
+                          },
+                          {
+                            "tag": "input",
+                            "id": "emptyListToken",
+                            "attrs": [
+                              "name",
+                              "type",
+                              "value"
+                            ],
+                            "type": "hidden"
+                          },
+                          {
+                            "tag": "input",
+                            "id": "csrftoken",
+                            "attrs": [
+                              "name",
+                              "type",
+                              "value"
+                            ],
+                            "type": "hidden"
+                          },
+                          {
+                            "tag": "input",
+                            "id": "listLocales",
+                            "attrs": [
+                              "name",
+                              "type",
+                              "value"
+                            ],
+                            "type": "hidden"
+                          },
+                          {
+                            "tag": "input",
+                            "id": "interfaceIdForTimeZone",
+                            "attrs": [
+                              "name",
+                              "type",
+                              "value"
+                            ],
+                            "type": "hidden"
+                          },
+                          {
+                            "tag": "input",
+                            "id": "displayUrgentNeed",
+                            "attrs": [
+                              "name",
+                              "type",
+                              "value"
+                            ],
+                            "type": "hidden"
+                          },
+                          {
+                            "tag": "input",
+                            "id": "openDescFrom",
+                            "attrs": [
+                              "name",
+                              "type",
+                              "value"
+                            ],
+                            "type": "hidden"
+                          },
+                          {
+                            "tag": "input",
+                            "id": "isApplicantUser",
+                            "attrs": [
+                              "name",
+                              "type",
+                              "value"
+                            ],
+                            "type": "hidden"
+                          },
+                          {
+                            "tag": "input",
+                            "id": "initialHistoryOld",
+                            "attrs": [
+                              "name",
+                              "type",
+                              "value"
+                            ],
+                            "type": "hidden"
+                          },
+                          {
+                            "tag": "input",
+                            "id": "cshtstate",
+                            "attrs": [
+                              "name",
+                              "type",
+                              "value"
+                            ],
+                            "type": "hidden"
+                          },
+                          {
+                            "tag": "input",
+                            "id": "displayDraft",
+                            "attrs": [
+                              "name",
+                              "type",
+                              "value"
+                            ],
+                            "type": "hidden"
+                          },
+                          {
+                            "tag": "input",
+                            "id": "ftlISWLDMessage",
+                            "attrs": [
+                              "name",
+                              "type",
+                              "value"
+                            ],
+                            "type": "hidden"
+                          },
+                          {
+                            "tag": "input",
+                            "id": "pBeaconBeat",
+                            "attrs": [
+                              "name",
+                              "type",
+                              "value"
+                            ],
+                            "type": "hidden"
+                          },
+                          {
+                            "tag": "input",
+                            "id": "displayCalloutInLegend",
+                            "attrs": [
+                              "name",
+                              "type",
+                              "value"
+                            ],
+                            "type": "hidden"
+                          },
+                          {
+                            "tag": "input",
+                            "id": "initialHistoryPage",
+                            "attrs": [
+                              "name",
+                              "type",
+                              "value"
+                            ],
+                            "type": "hidden"
+                          },
+                          {
+                            "tag": "input",
+                            "id": "requisitionno",
+                            "attrs": [
+                              "name",
+                              "type",
+                              "value"
+                            ],
+                            "type": "hidden"
+                          },
+                          {
+                            "tag": "input",
+                            "id": "pSessionWarning",
+                            "attrs": [
+                              "name",
+                              "type",
+                              "value"
+                            ],
+                            "type": "hidden"
+                          },
+                          {
+                            "tag": "input",
+                            "id": "jobboardListPageTitle",
+                            "attrs": [
+                              "name",
+                              "type",
+                              "value"
+                            ],
+                            "type": "hidden"
+                          },
+                          {
+                            "tag": "input",
+                            "id": "jobCartIcon",
+                            "attrs": [
+                              "name",
+                              "type",
+                              "value"
+                            ],
+                            "type": "hidden"
+                          },
+                          {
+                            "tag": "input",
+                            "id": "listCount",
+                            "attrs": [
+                              "name",
+                              "type",
+                              "value"
+                            ],
+                            "type": "hidden"
+                          },
+                          {
+                            "tag": "input",
+                            "id": "pSessionTimeout",
+                            "attrs": [
+                              "name",
+                              "type",
+                              "value"
+                            ],
+                            "type": "hidden"
+                          },
+                          {
+                            "tag": "input",
+                            "id": "addThisRequired",
+                            "attrs": [
+                              "name",
+                              "type",
+                              "value"
+                            ],
+                            "type": "hidden"
+                          },
+                          {
+                            "tag": "input",
+                            "id": "focusOnField",
+                            "attrs": [
+                              "name",
+                              "type",
+                              "value"
+                            ],
+                            "type": "hidden"
+                          },
+                          {
+                            "tag": "input",
+                            "id": "applicationCandidateNo",
+                            "attrs": [
+                              "name",
+                              "type",
+                              "value"
+                            ],
+                            "type": "hidden"
+                          },
+                          {
+                            "tag": "input",
+                            "id": "signedIn",
+                            "attrs": [
+                              "name",
+                              "type",
+                              "value"
+                            ],
+                            "type": "hidden"
+                          },
+                          {
+                            "tag": "input",
+                            "id": "initialHistory",
+                            "attrs": [
+                              "name",
+                              "type",
+                              "value"
+                            ],
+                            "type": "hidden"
+                          },
+                          {
+                            "tag": "input",
+                            "id": "displayListingsPerPage",
+                            "attrs": [
+                              "name",
+                              "type",
+                              "value"
+                            ],
+                            "type": "hidden"
+                          },
+                          {
+                            "tag": "input",
+                            "id": "sortby",
+                            "attrs": [
+                              "name",
+                              "type",
+                              "value"
+                            ],
+                            "type": "hidden"
+                          },
+                          {
+                            "tag": "input",
+                            "id": "displaymessage",
+                            "attrs": [
+                              "name",
+                              "type",
+                              "value"
+                            ],
+                            "type": "hidden"
+                          },
+                          {
+                            "tag": "div",
+                            "classes": [
+                              "masterbody"
+                            ],
+                            "children": [
+                              {
+                                "tag": "div",
+                                "children": [
+                                  {
+                                    "tag": "div",
+                                    "id": "topNavInterface",
+                                    "classes": [
+                                      "headersection"
+                                    ],
+                                    "children": [
+                                      {
+                                        "tag": "a",
+                                        "id": "gotoContent",
+                                        "classes": [
+                                          "hidden-audible"
+                                        ],
+                                        "attrs": [
+                                          "href",
+                                          "onblur",
+                                          "onfocus"
+                                        ],
+                                        "children": [
+                                          {
+                                            "tag": "span",
+                                            "text": true
+                                          }
+                                        ]
+                                      },
+                                      {
+                                        "tag": "div",
+                                        "id": ":id",
+                                        "children": [
+                                          {
+                                            "tag": "div",
+                                            "classes": [
+                                              "box"
+                                            ],
+                                            "children": [
+                                              {
+                                                "tag": "div",
+                                                "classes": [
+                                                  "boxtop"
+                                                ],
+                                                "children": [
+                                                  {
+                                                    "tag": "div",
+                                                    "classes": [
+                                                      "boxb1-top"
+                                                    ],
+                                                    "children": [
+                                                      {
+                                                        "tag": "p"
+                                                      }
+                                                    ]
+                                                  },
+                                                  {
+                                                    "tag": "div",
+                                                    "classes": [
+                                                      "boxb2-top"
+                                                    ],
+                                                    "children": [
+                                                      {
+                                                        "tag": "p"
+                                                      }
+                                                    ]
+                                                  },
+                                                  {
+                                                    "tag": "div",
+                                                    "classes": [
+                                                      "boxb3-top"
+                                                    ],
+                                                    "children": [
+                                                      {
+                                                        "tag": "p"
+                                                      }
+                                                    ]
+                                                  },
+                                                  {
+                                                    "tag": "div",
+                                                    "classes": [
+                                                      "boxb4-top"
+                                                    ],
+                                                    "children": [
+                                                      {
+                                                        "tag": "p"
+                                                      }
+                                                    ]
+                                                  }
+                                                ]
+                                              }
+                                            ]
+                                          },
+                                          {
+                                            "tag": "div",
+                                            "id": ":id",
+                                            "classes": [
+                                              "headerpanel"
+                                            ],
+                                            "children": [
+                                              {
+                                                "tag": "div",
+                                                "classes": [
+                                                  "leftpanel",
+                                                  "userpanel"
+                                                ],
+                                                "children": [
+                                                  {
+                                                    "tag": "span",
+                                                    "id": ":id",
+                                                    "classes": [
+                                                      "username"
+                                                    ]
+                                                  },
+                                                  {
+                                                    "tag": "div",
+                                                    "id": ":id",
+                                                    "children": [
+                                                      {
+                                                        "tag": "span",
+                                                        "classes": [
+                                                          "separator"
+                                                        ],
+                                                        "attrs": [
+                                                          "aria-hidden"
+                                                        ],
+                                                        "text": true
+                                                      },
+                                                      {
+                                                        "tag": "span",
+                                                        "classes": [
+                                                          "metalink",
+                                                          "nowrap"
+                                                        ],
+                                                        "children": [
+                                                          {
+                                                            "tag": "a",
+                                                            "id": ":id",
+                                                            "attrs": [
+                                                              "href",
+                                                              "onclick",
+                                                              "title"
+                                                            ],
+                                                            "text": true
+                                                          }
+                                                        ]
+                                                      }
+                                                    ]
+                                                  }
+                                                ]
+                                              },
+                                              {
+                                                "tag": "div",
+                                                "classes": [
+                                                  "rightpanel"
+                                                ],
+                                                "children": [
+                                                  {
+                                                    "tag": "div",
+                                                    "classes": [
+                                                      "metapanel"
+                                                    ],
+                                                    "children": [
+                                                      {
+                                                        "tag": "div",
+                                                        "id": ":id",
+                                                        "classes": [
+                                                          "metagrouppanel"
+                                                        ],
+                                                        "children": [
+                                                          {
+                                                            "tag": "div",
+                                                            "id": ":id",
+                                                            "classes": [
+                                                              "metalink",
+                                                              "metalinkinline"
+                                                            ],
+                                                            "attrs": [
+                                                              "signinhiddentext",
+                                                              "signintthiddentext",
+                                                              "signouthiddentext",
+                                                              "signouttthiddentext"
+                                                            ],
+                                                            "children": [
+                                                              {
+                                                                "tag": "div",
+                                                                "id": ":id",
+                                                                "classes": [
+                                                                  "metalink",
+                                                                  "metalinkinline"
+                                                                ],
+                                                                "children": [
+                                                                  {
+                                                                    "tag": "a",
+                                                                    "id": ":id",
+                                                                    "attrs": [
+                                                                      "href",
+                                                                      "onclick",
+                                                                      "title"
+                                                                    ],
+                                                                    "text": true
+                                                                  }
+                                                                ]
+                                                              }
+                                                            ]
+                                                          }
+                                                        ]
+                                                      }
+                                                    ]
+                                                  }
+                                                ]
+                                              },
+                                              {
+                                                "tag": "div",
+                                                "classes": [
+                                                  "clearpanel"
+                                                ],
+                                                "children": [
+                                                  {
+                                                    "tag": "p"
+                                                  }
+                                                ]
+                                              },
+                                              {
+                                                "tag": "div",
+                                                "id": ":id",
+                                                "children": [
+                                                  {
+                                                    "tag": "div",
+                                                    "id": ":id",
+                                                    "classes": [
+                                                      "ftlconfirm",
+                                                      "messagecontentpanel"
+                                                    ],
+                                                    "attrs": [
+                                                      "aria-hidden",
+                                                      "role"
+                                                    ],
+                                                    "children": [
+                                                      {
+                                                        "tag": "div",
+                                                        "classes": [
+                                                          "messagewarningpanel"
+                                                        ],
+                                                        "children": [
+                                                          {
+                                                            "tag": "span",
+                                                            "id": ":id",
+                                                            "classes": [
+                                                              "messagetitle"
+                                                            ],
+                                                            "text": true
+                                                          },
+                                                          {
+                                                            "tag": "div",
+                                                            "classes": [
+                                                              "separatorpanel"
+                                                            ]
+                                                          },
+                                                          {
+                                                            "tag": "span",
+                                                            "id": ":id",
+                                                            "classes": [
+                                                              "messagetext"
+                                                            ],
+                                                            "text": true
+                                                          },
+                                                          {
+                                                            "tag": "input",
+                                                            "id": ":id",
+                                                            "classes": [
+                                                              "inputbutton"
+                                                            ],
+                                                            "attrs": [
+                                                              "onclick",
+                                                              "title",
+                                                              "type",
+                                                              "value"
+                                                            ],
+                                                            "type": "button"
+                                                          }
+                                                        ]
+                                                      }
+                                                    ],
+                                                    "many": true
+                                                  }
+                                                ]
+                                              },
+                                              {
+                                                "tag": "ul",
+                                                "id": ":id",
+                                                "classes": [
+                                                  "linkpanel"
+                                                ],
+                                                "children": [
+                                                  {
+                                                    "tag": "li",
+                                                    "id": ":id",
+                                                    "classes": [
+                                                      "link"
+                                                    ],
+                                                    "attrs": [
+                                                      "interfaceid"
+                                                    ],
+                                                    "children": [
+                                                      {
+                                                        "tag": "div",
+                                                        "classes": [
+                                                          "magnifierimg"
+                                                        ],
+                                                        "children": [
+                                                          {
+                                                            "tag": "p"
+                                                          }
+                                                        ]
+                                                      },
+                                                      {
+                                                        "tag": "div",
+                                                        "classes": [
+                                                          "grouplink"
+                                                        ],
+                                                        "children": [
+                                                          {
+                                                            "tag": "a",
+                                                            "id": ":id",
+                                                            "attrs": [
+                                                              "href",
+                                                              "onclick"
+                                                            ],
+                                                            "text": true
+                                                          }
+                                                        ]
+                                                      },
+                                                      {
+                                                        "tag": "a",
+                                                        "id": ":id",
+                                                        "attrs": [
+                                                          "href",
+                                                          "onclick"
+                                                        ],
+                                                        "text": true
+                                                      }
+                                                    ],
+                                                    "many": true
+                                                  }
+                                                ]
+                                              }
+                                            ]
+                                          },
+                                          {
+                                            "tag": "ul",
+                                            "id": ":id",
+                                            "classes": [
+                                              "link2panel"
+                                            ],
+                                            "children": [
+                                              {
+                                                "tag": "li",
+                                                "id": ":id",
+                                                "classes": [
+                                                  "link2"
+                                                ],
+                                                "attrs": [
+                                                  "interfaceid"
+                                                ],
+                                                "many": true,
+                                                "children": [
+                                                  {
+                                                    "tag": "a",
+                                                    "id": ":id",
+                                                    "attrs": [
+                                                      "href",
+                                                      "onclick"
+                                                    ],
+                                                    "text": true
+                                                  }
+                                                ]
+                                              },
+                                              {
+                                                "tag": "li",
+                                                "classes": [
+                                                  "separatorlink2"
+                                                ],
+                                                "attrs": [
+                                                  "aria-hidden"
+                                                ],
+                                                "text": true,
+                                                "many": true
+                                              }
+                                            ],
+                                            "many": true
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  },
+                                  {
+                                    "tag": "div",
+                                    "classes": [
+                                      "mainsection"
+                                    ],
+                                    "children": [
+                                      {
+                                        "tag": "div",
+                                        "classes": [
+                                          "requisitionDescription"
+                                        ],
+                                        "children": [
+                                          {
+                                            "tag": "div",
+                                            "id": ":id",
+                                            "children": [
+                                              {
+                                                "tag": "a",
+                                                "classes": [
+                                                  "hidden-audible"
+                                                ],
+                                                "attrs": [
+                                                  "href",
+                                                  "name",
+                                                  "tabindex"
+                                                ],
+                                                "children": [
+                                                  {
+                                                    "tag": "span",
+                                                    "text": true
+                                                  }
+                                                ]
+                                              },
+                                              {
+                                                "tag": "div",
+                                                "classes": [
+                                                  "metagrouppanel"
+                                                ],
+                                                "children": [
+                                                  {
+                                                    "tag": "div",
+                                                    "classes": [
+                                                      "metapanel2"
+                                                    ],
+                                                    "children": [
+                                                      {
+                                                        "tag": "span",
+                                                        "classes": [
+                                                          "metalink2"
+                                                        ],
+                                                        "children": [
+                                                          {
+                                                            "tag": "a",
+                                                            "id": ":id",
+                                                            "attrs": [
+                                                              "href",
+                                                              "onclick",
+                                                              "title"
+                                                            ],
+                                                            "text": true
+                                                          }
+                                                        ]
+                                                      }
+                                                    ]
+                                                  },
+                                                  {
+                                                    "tag": "div",
+                                                    "classes": [
+                                                      "metapanel"
+                                                    ],
+                                                    "children": [
+                                                      {
+                                                        "tag": "span",
+                                                        "classes": [
+                                                          "metalink2"
+                                                        ],
+                                                        "children": [
+                                                          {
+                                                            "tag": "a",
+                                                            "id": ":id",
+                                                            "attrs": [
+                                                              "href",
+                                                              "onclick",
+                                                              "title"
+                                                            ],
+                                                            "text": true
+                                                          }
+                                                        ]
+                                                      }
+                                                    ]
+                                                  }
+                                                ]
+                                              },
+                                              {
+                                                "tag": "div",
+                                                "id": "_ftlmessages_hide",
+                                                "classes": [
+                                                  "ftldn",
+                                                  "messageerrorpanel"
+                                                ],
+                                                "attrs": [
+                                                  "role"
+                                                ],
+                                                "children": [
+                                                  {
+                                                    "tag": "div",
+                                                    "id": "ftlmessages_panel"
+                                                  },
+                                                  {
+                                                    "tag": "div",
+                                                    "classes": [
+                                                      "metalink2"
+                                                    ],
+                                                    "children": [
+                                                      {
+                                                        "tag": "a",
+                                                        "id": "ftlMessagesRestoreFocus",
+                                                        "attrs": [
+                                                          "href",
+                                                          "onclick"
+                                                        ],
+                                                        "text": true
+                                                      }
+                                                    ]
+                                                  }
+                                                ]
+                                              },
+                                              {
+                                                "tag": "div",
+                                                "children": [
+                                                  {
+                                                    "tag": "span"
+                                                  }
+                                                ],
+                                                "many": true
+                                              },
+                                              {
+                                                "tag": "div",
+                                                "id": ":id",
+                                                "classes": [
+                                                  "ftllist"
+                                                ],
+                                                "children": [
+                                                  {
+                                                    "tag": "table",
+                                                    "id": ":id",
+                                                    "classes": [
+                                                      "tablelist"
+                                                    ],
+                                                    "attrs": [
+                                                      "cellpadding",
+                                                      "cellspacing",
+                                                      "role"
+                                                    ],
+                                                    "children": [
+                                                      {
+                                                        "tag": "tbody",
+                                                        "children": [
+                                                          {
+                                                            "tag": "tr",
+                                                            "id": ":id",
+                                                            "classes": [
+                                                              "ftlrow"
+                                                            ],
+                                                            "children": [
+                                                              {
+                                                                "tag": "td",
+                                                                "classes": [
+                                                                  "columnfull"
+                                                                ],
+                                                                "children": [
+                                                                  {
+                                                                    "tag": "div",
+                                                                    "classes": [
+                                                                      "columnfull"
+                                                                    ],
+                                                                    "children": [
+                                                                      {
+                                                                        "tag": "div",
+                                                                        "id": ":id",
+                                                                        "children": [
+                                                                          {
+                                                                            "tag": "div",
+                                                                            "id": ":id",
+                                                                            "many": true,
+                                                                            "children": [
+                                                                              {
+                                                                                "tag": "input",
+                                                                                "id": ":id",
+                                                                                "classes": [
+                                                                                  "inputbutton"
+                                                                                ],
+                                                                                "attrs": [
+                                                                                  "onclick",
+                                                                                  "title",
+                                                                                  "type",
+                                                                                  "value"
+                                                                                ],
+                                                                                "type": "button"
+                                                                              }
+                                                                            ]
+                                                                          },
+                                                                          {
+                                                                            "tag": "span",
+                                                                            "id": ":id",
+                                                                            "classes": [
+                                                                              "hidden-audible"
+                                                                            ]
+                                                                          },
+                                                                          {
+                                                                            "tag": "table",
+                                                                            "classes": [
+                                                                              "tablelist"
+                                                                            ],
+                                                                            "attrs": [
+                                                                              "cellpadding",
+                                                                              "cellspacing",
+                                                                              "role"
+                                                                            ],
+                                                                            "children": [
+                                                                              {
+                                                                                "tag": "tbody",
+                                                                                "children": [
+                                                                                  {
+                                                                                    "tag": "tr",
+                                                                                    "id": ":id",
+                                                                                    "classes": [
+                                                                                      "ftlrow"
+                                                                                    ],
+                                                                                    "children": [
+                                                                                      {
+                                                                                        "tag": "td",
+                                                                                        "classes": [
+                                                                                          "columnfull"
+                                                                                        ],
+                                                                                        "children": [
+                                                                                          {
+                                                                                            "tag": "div",
+                                                                                            "classes": [
+                                                                                              "editablesection"
+                                                                                            ],
+                                                                                            "children": [
+                                                                                              {
+                                                                                                "tag": "div",
+                                                                                                "id": ":id",
+                                                                                                "classes": [
+                                                                                                  "contentlinepanel"
+                                                                                                ],
+                                                                                                "children": [
+                                                                                                  {
+                                                                                                    "tag": "span",
+                                                                                                    "id": ":id",
+                                                                                                    "classes": [
+                                                                                                      "titlepage"
+                                                                                                    ],
+                                                                                                    "many": true
+                                                                                                  },
+                                                                                                  {
+                                                                                                    "tag": "span",
+                                                                                                    "classes": [
+                                                                                                      "inline"
+                                                                                                    ],
+                                                                                                    "many": true
+                                                                                                  },
+                                                                                                  {
+                                                                                                    "tag": "span",
+                                                                                                    "id": ":id",
+                                                                                                    "classes": [
+                                                                                                      "separator"
+                                                                                                    ],
+                                                                                                    "text": true,
+                                                                                                    "many": true
+                                                                                                  },
+                                                                                                  {
+                                                                                                    "tag": "span",
+                                                                                                    "classes": [
+                                                                                                      "blockpanel"
+                                                                                                    ],
+                                                                                                    "many": true,
+                                                                                                    "children": [
+                                                                                                      {
+                                                                                                        "tag": "span"
+                                                                                                      }
+                                                                                                    ]
+                                                                                                  },
+                                                                                                  {
+                                                                                                    "tag": "span",
+                                                                                                    "id": ":id",
+                                                                                                    "classes": [
+                                                                                                      "subtitle"
+                                                                                                    ]
+                                                                                                  },
+                                                                                                  {
+                                                                                                    "tag": "span",
+                                                                                                    "id": ":id",
+                                                                                                    "classes": [
+                                                                                                      "text"
+                                                                                                    ]
+                                                                                                  },
+                                                                                                  {
+                                                                                                    "tag": "h2",
+                                                                                                    "classes": [
+                                                                                                      "no-change-header-inline"
+                                                                                                    ],
+                                                                                                    "attrs": [
+                                                                                                      "xmlns:ftl",
+                                                                                                      "xmlns:htm",
+                                                                                                      "xmlns:xsi"
+                                                                                                    ],
+                                                                                                    "children": [
+                                                                                                      {
+                                                                                                        "tag": "span",
+                                                                                                        "id": ":id",
+                                                                                                        "classes": [
+                                                                                                          "subtitle"
+                                                                                                        ],
+                                                                                                        "text": true
+                                                                                                      }
+                                                                                                    ]
+                                                                                                  }
+                                                                                                ],
+                                                                                                "many": true
+                                                                                              },
+                                                                                              {
+                                                                                                "tag": "div",
+                                                                                                "classes": [
+                                                                                                  "staticcontentlinepanel"
+                                                                                                ],
+                                                                                                "children": [
+                                                                                                  {
+                                                                                                    "tag": "p"
+                                                                                                  }
+                                                                                                ]
+                                                                                              }
+                                                                                            ]
+                                                                                          }
+                                                                                        ]
+                                                                                      },
+                                                                                      {
+                                                                                        "tag": "td",
+                                                                                        "classes": [
+                                                                                          "column:id"
+                                                                                        ],
+                                                                                        "children": [
+                                                                                          {
+                                                                                            "tag": "div",
+                                                                                            "children": [
+                                                                                              {
+                                                                                                "tag": "div",
+                                                                                                "classes": [
+                                                                                                  "helppanel"
+                                                                                                ],
+                                                                                                "children": [
+                                                                                                  {
+                                                                                                    "tag": "div",
+                                                                                                    "classes": [
+                                                                                                      "blockhelppanel"
+                                                                                                    ],
+                                                                                                    "children": [
+                                                                                                      {
+                                                                                                        "tag": "div",
+                                                                                                        "id": ":id",
+                                                                                                        "children": [
+                                                                                                          {
+                                                                                                            "tag": "h3",
+                                                                                                            "classes": [
+                                                                                                              "no-change-header"
+                                                                                                            ],
+                                                                                                            "attrs": [
+                                                                                                              "xmlns:ftl",
+                                                                                                              "xmlns:htm",
+                                                                                                              "xmlns:xsi"
+                                                                                                            ],
+                                                                                                            "children": [
+                                                                                                              {
+                                                                                                                "tag": "span",
+                                                                                                                "classes": [
+                                                                                                                  "helpsubtitle"
+                                                                                                                ],
+                                                                                                                "text": true
+                                                                                                              }
+                                                                                                            ]
+                                                                                                          },
+                                                                                                          {
+                                                                                                            "tag": "span",
+                                                                                                            "id": ":id",
+                                                                                                            "classes": [
+                                                                                                              "helplabel"
+                                                                                                            ]
+                                                                                                          },
+                                                                                                          {
+                                                                                                            "tag": "span",
+                                                                                                            "classes": [
+                                                                                                              "helplink"
+                                                                                                            ],
+                                                                                                            "children": [
+                                                                                                              {
+                                                                                                                "tag": "a",
+                                                                                                                "id": ":id",
+                                                                                                                "attrs": [
+                                                                                                                  "href",
+                                                                                                                  "onclick",
+                                                                                                                  "title"
+                                                                                                                ],
+                                                                                                                "text": true
+                                                                                                              }
+                                                                                                            ]
+                                                                                                          }
+                                                                                                        ],
+                                                                                                        "many": true
+                                                                                                      }
+                                                                                                    ]
+                                                                                                  }
+                                                                                                ]
+                                                                                              }
+                                                                                            ]
+                                                                                          }
+                                                                                        ]
+                                                                                      }
+                                                                                    ]
+                                                                                  }
+                                                                                ]
+                                                                              }
+                                                                            ]
+                                                                          }
+                                                                        ],
+                                                                        "many": true
+                                                                      },
+                                                                      {
+                                                                        "tag": "span",
+                                                                        "many": true
+                                                                      },
+                                                                      {
+                                                                        "tag": "h1",
+                                                                        "classes": [
+                                                                          "no-change-header"
+                                                                        ],
+                                                                        "attrs": [
+                                                                          "xmlns:ftl",
+                                                                          "xmlns:htm",
+                                                                          "xmlns:xsi"
+                                                                        ],
+                                                                        "children": [
+                                                                          {
+                                                                            "tag": "div",
+                                                                            "children": [
+                                                                              {
+                                                                                "tag": "span",
+                                                                                "id": ":id",
+                                                                                "classes": [
+                                                                                  "subtitle"
+                                                                                ]
+                                                                              },
+                                                                              {
+                                                                                "tag": "span",
+                                                                                "classes": [
+                                                                                  "inline"
+                                                                                ]
+                                                                              }
+                                                                            ]
+                                                                          }
+                                                                        ]
+                                                                      }
+                                                                    ]
+                                                                  }
+                                                                ]
+                                                              }
+                                                            ]
+                                                          },
+                                                          {
+                                                            "tag": "tr",
+                                                            "id": ":id",
+                                                            "classes": [
+                                                              "ftlblankrow"
+                                                            ],
+                                                            "children": [
+                                                              {
+                                                                "tag": "td",
+                                                                "attrs": [
+                                                                  "colspan"
+                                                                ]
+                                                              }
+                                                            ]
+                                                          }
+                                                        ]
+                                                      }
+                                                    ]
+                                                  }
+                                                ]
+                                              }
+                                            ]
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  },
+                                  {
+                                    "tag": "div",
+                                    "id": "bottomBarInterface",
+                                    "children": [
+                                      {
+                                        "tag": "div",
+                                        "classes": [
+                                          "footeraction"
+                                        ],
+                                        "children": [
+                                          {
+                                            "tag": "div",
+                                            "classes": [
+                                              "footeractionpanel"
+                                            ],
+                                            "children": [
+                                              {
+                                                "tag": "div",
+                                                "classes": [
+                                                  "footergroupactionpanel"
+                                                ],
+                                                "children": [
+                                                  {
+                                                    "tag": "div",
+                                                    "classes": [
+                                                      "rightpanel"
+                                                    ]
+                                                  },
+                                                  {
+                                                    "tag": "div",
+                                                    "classes": [
+                                                      "clearpanel"
+                                                    ],
+                                                    "children": [
+                                                      {
+                                                        "tag": "p"
+                                                      }
+                                                    ]
+                                                  }
+                                                ]
+                                              }
+                                            ]
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "seen": 1,
+  "aborted": 0,
+  "html": true
+}

@@ -2,7 +2,7 @@
 name: pinpoint
 description: "Use when the user asks for a company's open jobs on Pinpoint (<company>.pinpointhq.com): titles, places, workplace, department, employment type, published pay, deadlines and descriptions. Read only."
 ---
-<!-- version: 0.3.0 -->
+<!-- version: 0.4.0 -->
 
 # pinpoint
 

@@ -1,0 +1,21 @@
+{
+  "task": "job-list",
+  "startPath": "/careers",
+  "write": false,
+  "operations": [
+    {
+      "operation": "GET /careers/list",
+      "kind": "rest",
+      "effect": "read",
+      "method": "GET",
+      "host": "eco.bamboohr.com",
+      "path": "/careers/list",
+      "file": "GET-careers-list.shape.json",
+      "pages": [
+        "/careers"
+      ],
+      "seen": 1,
+      "aborted": 0
+    }
+  ]
+}
