@@ -1,6 +1,6 @@
 # job-boards
 
-Read public company job boards on Greenhouse, Lever, Ashby, Workable, Personio, Recruitee, JazzHR, Pinpoint, Eightfold, Rippling, JOIN, Paylocity, Teamtailor, Breezy HR, Zoho Recruit and d.vinci: open jobs with locations, pay and descriptions.
+Read public company job boards on Greenhouse, Lever, Ashby, Workable, Personio, Recruitee, JazzHR, Pinpoint, Eightfold, Rippling, JOIN, Paylocity, Teamtailor, Breezy HR, Zoho Recruit, d.vinci, BambooHR and Taleo: open jobs with locations, pay and descriptions.
 
 A plugin for coding agents (Claude Code, Cursor, Codex, GitHub Copilot CLI). Each CLI skill in `skills/` wraps one site with a small compiled CLI that your agent runs for you. It notices when the site changes (Drift) and, once you agree, reports it here so it gets fixed.
 
@@ -8,13 +8,13 @@ A plugin for coding agents (Claude Code, Cursor, Codex, GitHub Copilot CLI). Eac
 
 ## Tasks
 
-Every CLI skill has the Task `job list`: a company's open jobs, every one in the same shape across the sixteen job boards.
-Where a board's list lacks descriptions (Eightfold, Rippling, JOIN, Paylocity), the skill also has `job show`: one job with its
-description, in the same shape. Breezy HR's list has none.
+Every CLI skill has the Task `job list`: a company's open jobs, every one in the same shape across the eighteen job boards.
+Where a board's list lacks descriptions (Eightfold, Rippling, JOIN, Paylocity, BambooHR, Taleo), the skill also has
+`job show`: one job with its description, in the same shape. Breezy HR's list has none.
 
 ```
-Task: "a company's open jobs on <greenhouse|lever|ashby|workable|personio|recruitee|jazzhr|pinpoint|eightfold|rippling|join|paylocity|teamtailor|breezy|zoho|dvinci>"
-  command: job list --company <slug or board link> [--details, not on eightfold|rippling|join|paylocity|breezy] [--region us|eu, Lever only] [--start <n>] [--max <n>, both Eightfold only]
+Task: "a company's open jobs on <greenhouse|lever|ashby|workable|personio|recruitee|jazzhr|pinpoint|eightfold|rippling|join|paylocity|teamtailor|breezy|zoho|dvinci|bamboohr|taleo>"
+  command: job list --company <slug or board link> [--details, not on eightfold|rippling|join|paylocity|breezy|bamboohr|taleo] [--region us|eu, Lever only] [--start <n>] [--max <n>, both Eightfold and Taleo only]
   output:  company: {slug: string, name: string|null, url: string}
            total: number
            jobs: [{id: string, title: string, url: string, applyUrl, location, locations: [string], country,
@@ -22,13 +22,13 @@ Task: "a company's open jobs on <greenhouse|lever|ashby|workable|personio|recrui
                    employmentType: full-time|part-time|contract|temporary|internship|null, employmentTypeText,
                    salary: {min, max, currency, period: year|month|week|day|hour|null, text}|null,
                    postedAt, updatedAt, applicationDeadline, descriptionHtml, descriptionText, language, requisitionId}]
-           next: number|null, Eightfold only (the --start to go on from when --max stopped the read)
+           next: number|null, Eightfold and Taleo only (the --start to go on from when --max stopped the read)
   uses:    one public feed per board (no sign-in); Personio --details may read the English feed too; Eightfold reads
            the careers page first, then pages of 10 jobs 2 s apart; JOIN pages of 5 jobs 1 s apart;
-           Teamtailor pages of 500 jobs 1 s apart
+           Teamtailor pages of 500 jobs 1 s apart; Taleo reads a career section's search page, then pages of 25 jobs 1 s apart
   effect:  read
 
-Task: "one job's description on <eightfold|rippling|join|paylocity>"
+Task: "one job's description on <eightfold|rippling|join|paylocity|bamboohr|taleo>"
   command: job show --company <slug or board link> --id <id from job list>
   output:  company: {slug, name, url}, job: {the same fields as above}
   effect:  read
@@ -43,12 +43,16 @@ Personio `<slug>.jobs.personio.de/xml`, Recruitee `<slug>.recruitee.com/api/offe
 `recruiting.paylocity.com/recruiting/jobs/All/<id>` (the page's inline JSON; the company is named by its GUID), Teamtailor
 `<slug>.teamtailor.com/jobs.rss` (careers sites on a company's own domain are not reached), Breezy HR
 `<slug>.breezy.hr/json`, Zoho Recruit `<slug>.zohorecruit.com/jobs/Careers` (the page's inline JSON), d.vinci
-`<slug>.dvinci-hr.com/jobPublication/list.json`. Where a board is on a
-host of its own (Personio, Recruitee, Pinpoint, Eightfold, Teamtailor, Breezy HR, Zoho Recruit, d.vinci), the CLI reads
+`<slug>.dvinci-hr.com/jobPublication/list.json`, BambooHR
+`<slug>.bamboohr.com/careers/list` (a job's description at `/careers/<id>/detail`), Taleo `<tenant>.taleo.net/careersection/<section>/`
+(the search page, then its `searchjobs` POST; the company is a tenant, `tenant:section` or a careers link). Where a board is on a
+host of its own (Personio, Recruitee, Pinpoint, Eightfold, Teamtailor, Breezy HR, Zoho Recruit, d.vinci, BambooHR, Taleo), the CLI reads
 that host's robots.txt first and does not request a path it disallows (exit 2, input). A
 company that has no board there exits 2 (input), not 3 (Drift). Fields an ATS does not publish are `null`: Greenhouse,
 Personio, Pinpoint and Rippling give no country, JazzHR, Pinpoint and the Eightfold list give no posting date, and only
-Lever, Ashby, Greenhouse, Recruitee, Pinpoint, Rippling (job show), JOIN (job show) and Breezy HR (as text) publish pay.
+Lever, Ashby, Greenhouse, Recruitee, Pinpoint, Rippling (job show), JOIN (job show), BambooHR (job show, as text) and Breezy HR (as text) publish pay.
+
+BambooHR's and Oracle's terms forbid automated access; the maintainer chose to include them.
 
 ## Requirements
 

@@ -1,0 +1,276 @@
+{
+  "operation": "POST /careersection/rest/jobboard/searchjobs",
+  "kind": "rest",
+  "effect": "read",
+  "allowedRead": true,
+  "resourceType": "xhr",
+  "host": "who.taleo.net",
+  "method": "POST",
+  "path": "/careersection/rest/jobboard/searchjobs",
+  "request": {
+    "headers": {
+      "accept": "application/json, text/javascript, */*; q=0.01",
+      "content-type": "application/json",
+      "cookie": null,
+      "origin": null,
+      "referer": null,
+      "sec-ch-ua": null,
+      "sec-ch-ua-mobile": null,
+      "sec-ch-ua-platform": null,
+      "tz": null,
+      "tzname": null,
+      "user-agent": null,
+      "x-requested-with": "XMLHttpRequest"
+    },
+    "query": {
+      "type": "object",
+      "fields": {
+        "lang": {
+          "type": "string"
+        },
+        "portal": {
+          "type": "string"
+        }
+      }
+    },
+    "body": {
+      "kind": "json",
+      "shape": {
+        "type": "object",
+        "fields": {
+          "multilineEnabled": {
+            "type": "boolean"
+          },
+          "sortingSelection": {
+            "type": "object",
+            "fields": {
+              "sortBySelectionParam": {
+                "type": "string",
+                "format": "numeric"
+              },
+              "ascendingSortingOrder": {
+                "type": "string"
+              }
+            }
+          },
+          "fieldData": {
+            "type": "object",
+            "fields": {
+              "fields": {
+                "type": "object",
+                "fields": {
+                  "KEYWORD": {
+                    "type": "string"
+                  },
+                  "LOCATION": {
+                    "type": "string"
+                  }
+                }
+              },
+              "valid": {
+                "type": "boolean"
+              }
+            }
+          },
+          "filterSelectionParam": {
+            "type": "object",
+            "fields": {
+              "searchFilterSelections": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "fields": {
+                    "id": {
+                      "type": "string"
+                    },
+                    "selectedValues": {
+                      "type": "array"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "advancedSearchFiltersSelectionParam": {
+            "type": "object",
+            "fields": {
+              "searchFilterSelections": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "fields": {
+                    "id": {
+                      "type": "string"
+                    },
+                    "selectedValues": {
+                      "type": "array"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "pageNo": {
+            "type": "number"
+          }
+        }
+      }
+    }
+  },
+  "responses": [
+    {
+      "status": 200,
+      "contentType": "application/json",
+      "headers": {
+        "cache-control": null,
+        "connection": null,
+        "content-encoding": null,
+        "content-type": "application/json",
+        "date": null,
+        "expires": null,
+        "p3p": null,
+        "pragma": null,
+        "referrer-policy": null,
+        "strict-transport-security": null,
+        "transfer-encoding": null,
+        "vary": null,
+        "x-content-type-options": null,
+        "x-ua-compatible": null,
+        "x-xss-protection": null
+      },
+      "setCookies": [
+        "locale"
+      ],
+      "body": {
+        "kind": "json",
+        "shape": {
+          "type": "object",
+          "fields": {
+            "requisitionList": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "fields": {
+                  "hotJob": {
+                    "type": "boolean"
+                  },
+                  "addedToJobCart": {
+                    "type": "boolean"
+                  },
+                  "draft": {
+                    "type": "boolean"
+                  },
+                  "alreadyAppliedOn": {
+                    "type": "boolean"
+                  },
+                  "toReApply": {
+                    "type": "boolean"
+                  },
+                  "jobId": {
+                    "type": "string",
+                    "format": "numeric"
+                  },
+                  "contestNo": {
+                    "type": "string",
+                    "format": "numeric"
+                  },
+                  "column": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "linkedColumn": {
+                    "type": "number"
+                  },
+                  "locationsColumns": {
+                    "type": "array",
+                    "items": {
+                      "type": "number"
+                    }
+                  }
+                }
+              }
+            },
+            "facetResults": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "fields": {
+                  "id": {
+                    "type": "string"
+                  },
+                  "facetValueResults": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "fields": {
+                        "id": {
+                          "type": "string"
+                        },
+                        "text": {
+                          "type": "string"
+                        },
+                        "quantity": {
+                          "type": "string"
+                        },
+                        "level": {
+                          "type": "number"
+                        }
+                      },
+                      "optional": [
+                        "level"
+                      ]
+                    }
+                  },
+                  "levelList": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "fields": {
+                        "level": {
+                          "type": "number"
+                        },
+                        "name": {
+                          "type": "string"
+                        }
+                      }
+                    }
+                  }
+                },
+                "optional": [
+                  "levelList"
+                ]
+              }
+            },
+            "pagingData": {
+              "type": "object",
+              "fields": {
+                "currentPageNo": {
+                  "type": "number"
+                },
+                "pageSize": {
+                  "type": "number"
+                },
+                "totalCount": {
+                  "type": "number"
+                }
+              }
+            },
+            "queryString": {
+              "type": "string"
+            },
+            "careerSectionUnAvailable": {
+              "type": "boolean"
+            },
+            "supportedLanguages": {
+              "type": "array"
+            }
+          }
+        }
+      }
+    }
+  ],
+  "seen": 1,
+  "aborted": 0
+}

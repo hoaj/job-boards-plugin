@@ -2,7 +2,7 @@
 name: zoho
 description: "Use when the user asks for a company's open jobs on Zoho Recruit (<company>.zohorecruit.com): titles, city, country, remote, employment type, dates and descriptions. Read only."
 ---
-<!-- version: 0.3.0 -->
+<!-- version: 0.4.0 -->
 
 # zoho
 

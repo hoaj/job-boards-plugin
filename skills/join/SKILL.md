@@ -2,7 +2,7 @@
 name: join
 description: "Use when the user asks for a company's open jobs on JOIN (join.com/companies/<company>): titles, city, country, workplace, category and type, and one job's description, dates, language and published pay. Read only."
 ---
-<!-- version: 0.3.0 -->
+<!-- version: 0.4.0 -->
 
 # join
 

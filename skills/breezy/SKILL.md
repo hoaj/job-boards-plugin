@@ -2,7 +2,7 @@
 name: breezy
 description: "Use when the user asks for a company's open jobs on Breezy HR (<company>.breezy.hr): titles, locations, country, remote, department, employment type and salary text. Read only."
 ---
-<!-- version: 0.3.0 -->
+<!-- version: 0.4.0 -->
 
 # breezy
 

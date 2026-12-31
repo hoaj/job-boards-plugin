@@ -2,7 +2,7 @@
 name: teamtailor
 description: "Use when the user asks for a company's open jobs on Teamtailor (<company>.teamtailor.com): titles, locations, country, workplace, department, dates and descriptions. Read only."
 ---
-<!-- version: 0.3.0 -->
+<!-- version: 0.4.0 -->
 
 # teamtailor
 
