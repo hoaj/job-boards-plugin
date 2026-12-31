@@ -59,10 +59,8 @@ export default defineCommand({
           if (!seen.has(job.id)) seen.add(job.id), jobs.push(job);
         }
         const end = no * r.pagingData.pageSize;
-        if (r.requisitionList.length === 0 || end >= total) {
-          if (r.requisitionList.length === 0 && total > 0) note(`Taleo counts ${total} jobs on ${found.code} but returned none on page ${no}`);
-          break;
-        }
+        // Taleo counts jobs it does not return, so a page may hold few rows or none with more on later pages
+        if (end >= total) break;
         if (max !== undefined && jobs.length >= max) {
           next = offset + end;
           break;

@@ -79,6 +79,11 @@ describe("job list", () => {
     expect(calls.at(-1)!.headers.tz).toBe("GMT+00:00");
     expect(bodies.at(-1)!.pageNo).toBe(2);
   });
+  test("an empty page does not end the list while the count says there are more", async () => {
+    const { ctx } = client((url, body) => (url.includes("searchjobs") ? search(body.pageNo === 2 ? [] : [String(body.pageNo)], 60) : searchPage("ex")));
+    const out = (await jobList.run({ company: "acme:ex", start: 0 }, ctx)) as Listed;
+    expect(out.jobs.map((j) => j.id)).toEqual(["1", "3"]);
+  });
   test("max stops at a whole page, next goes on from there", async () => {
     const answer = (url: string, body: any) => (url.includes("searchjobs") ? search(ids((body.pageNo - 1) * 25 + 1, 25), 100) : searchPage("ex"));
     const first = (await jobList.run({ company: "acme:ex", start: 0, max: 25 }, client(answer).ctx)) as Listed;

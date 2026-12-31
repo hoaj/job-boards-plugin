@@ -13,6 +13,7 @@ description: "Use when the user asks for a company's open jobs on an Oracle Tale
 - BambooHR's and Oracle's terms forbid automated access; the maintainer chose to include them.
 - `--company` is a tenant (`who`), `tenant:section` (`who:ex`) or a careers link. A tenant alone is read over its default career section and the other sections the plugin knows of, merged by job id; a section it does not know is read by naming it.
 - A long list can be read in parts: `job list --max 1000` stops after that many jobs (whole pages of 25) and prints `next`; `--start <next>` goes on from there. `next` is null when the list is read to its end; `total` counts the jobs printed by that call.
+- Taleo's own count can be higher than the jobs it returns; `total` counts the jobs returned.
 - A career section on Taleo's older layout (no faceted search) ends as input (exit 2).
 - Fields the section's list does not show are null; which columns it shows is each company's own choice.
 - Session, network and input failures are handled here. Only Drift, bugs (a bot block that keeps happening is one), and missing Tasks go to the `job-boards-feedback` skill.
