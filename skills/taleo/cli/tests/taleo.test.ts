@@ -106,6 +106,10 @@ describe("job list", () => {
       expect((await failure(jobList.run({ company: "acme:ex", start: 0 }, client(answer).ctx))).kind).toBe("input");
     }
   });
+  test("a search that answers the unavailable page is the user's input", async () => {
+    const { ctx } = client((url) => (url.includes("searchjobs") ? new Response("<html><head><title>Career Section Unavailable</title></head></html>", { headers: { "content-type": "text/html" } }) : searchPage("ex")));
+    expect((await failure(jobList.run({ company: "acme:ex", start: 0 }, ctx))).kind).toBe("input");
+  });
   test("a faceted search page without its portal number is Drift", async () => {
     const { ctx } = client(() => html("<script>require = { config: { 'fs/FacetedSearchSettings': {} } };</script>"));
     expect((await failure(jobList.run({ company: "acme:ex", start: 0 }, ctx))).kind).toBe("drift");

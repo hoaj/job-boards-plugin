@@ -21,6 +21,6 @@ export default defineOperation({
   needs: {
     company: { value: "who" },
     section: { value: "ex" },
-    job: { from: "POST /careersection/rest/jobboard/searchjobs", pick: (r) => r.requisitionList[0]?.jobId },
+    job: { from: "POST /careersection/rest/jobboard/searchjobs", pick: (r) => (typeof r === "string" ? undefined : r.requisitionList[0]?.jobId) },
   },
 });

@@ -42,6 +42,8 @@ export const searchResult = z.object({
     }),
   ),
 });
+/** Some sections answer the search with their "Career Section Unavailable" page instead. */
+export const unavailable = z.string().regex(/<title>Career Section Unavailable/);
 export type Requisition = z.infer<typeof searchResult>["requisitionList"][number];
 
 /** A job's page: its title, the values its script holds (in a hidden field), or the note that the job is gone. */

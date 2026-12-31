@@ -3,7 +3,7 @@
 import { z } from "zod";
 import { defineOperation } from "../runtime/operation";
 import { hostLabel } from "../lib/job";
-import { hostOf, portalOf, searchResult } from "../lib/taleo";
+import { hostOf, portalOf, searchResult, unavailable } from "../lib/taleo";
 
 export default defineOperation({
   name: "POST /careersection/rest/jobboard/searchjobs",
@@ -23,7 +23,7 @@ export default defineOperation({
     }),
   },
   variables: z.object({ company: hostLabel, portal: z.string().regex(/^\d+$/), pageNo: z.number().int().positive() }),
-  response: searchResult,
+  response: z.union([searchResult, unavailable]),
   needs: {
     company: { value: "who" },
     portal: { from: "GET /careersection/:section/jobsearch.ftl", pick: (r) => portalOf(r) ?? undefined },

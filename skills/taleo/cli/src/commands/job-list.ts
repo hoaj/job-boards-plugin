@@ -51,7 +51,7 @@ export default defineCommand({
         await Bun.sleep(timing.pauseMs);
         const no: number = pageNo ?? Math.floor(skip / timing.pageSize) + 1;
         const r = await call(searchJobs, { company: tenant, portal: found.portal, pageNo: no });
-        if (r.careerSectionUnAvailable) inputFailure(`Taleo says the career section at ${searchUrl(tenant, found.code)} is unavailable.`);
+        if (typeof r === "string" || r.careerSectionUnAvailable) inputFailure(`Taleo says the career section at ${searchUrl(tenant, found.code)} is unavailable.`);
         total = r.pagingData.totalCount;
         if (skip >= total) break;
         for (const row of r.requisitionList) {

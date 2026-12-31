@@ -29,6 +29,9 @@ export const detail = z.object({
 });
 export type Detail = z.infer<typeof detail>["result"]["jobOpening"];
 
+/** A closed account redirects to /settings/account/expired.php, a page, on the company's own host. */
+export const expired = z.string().regex(/id="trialExpiredRoot"/);
+
 /** BambooHR's own hosts, which are no company's careers site. */
 const RESERVED = ["www", "api", "help", "marketing", "app", "status", "documentation"];
 

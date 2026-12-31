@@ -72,6 +72,10 @@ describe("job list", () => {
       expect((await failure(jobList.run({ company: "gone" }, ctx))).kind).toBe("input");
     }
   });
+  test("a closed account (its expired page) is the user's input", async () => {
+    const { ctx } = client(() => new Response('<html><body><div id="trialExpiredRoot"></div></body></html>', { headers: { "content-type": "text/html" } }));
+    expect((await failure(jobList.run({ company: "old" }, ctx))).kind).toBe("input");
+  });
   test("a disallowed path is the user's input and is not requested", async () => {
     const { ctx, calls } = client(() => json({ result: [] }), "User-agent: *\nDisallow: /careers");
     expect((await failure(jobList.run({ company: "eco" }, ctx))).kind).toBe("input");

@@ -2,14 +2,14 @@
 import { z } from "zod";
 import { defineOperation } from "../runtime/operation";
 import { hostLabel } from "../lib/job";
-import { hostOf, openings } from "../lib/bamboohr";
+import { expired, hostOf, openings } from "../lib/bamboohr";
 
 export default defineOperation({
   name: "GET /careers/list",
   effect: "read",
   rest: { method: "GET", path: "/careers/list", host: (v) => hostOf(v.company) },
   variables: z.object({ company: hostLabel }),
-  response: openings,
+  response: z.union([openings, expired]),
   // A public careers page with jobs open all year.
   needs: { company: { value: "eco" } },
 });

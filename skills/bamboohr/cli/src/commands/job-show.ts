@@ -17,6 +17,7 @@ export default defineCommand({
     const slug = slugOf(company);
     if (!/^\d+$/.test(id)) inputFailure(`"${id}" is no BambooHR job id: job list prints them (digits only).`);
     const r = await noBoard(call(getOpening, { company: slug, id }), `BambooHR has no open job ${id} on "${slug}".`);
+    if (typeof r === "string") inputFailure(`BambooHR says the account of "${slug}" has expired.`);
     return { company: { slug, name: null, url: boardUrl(slug) }, job: shownJobOf(slug, id, r.result.jobOpening) };
   },
 });
