@@ -148,8 +148,17 @@ export function descriptionOf(history: string): string | null {
   return clean(unique(history.split("!|!").filter((v) => v.startsWith("!*!")).map(richText)).join("\n"));
 }
 
+/** The job page's og:title as text: Taleo percent-encodes it ("PEIMS %26 Enrollment" for "PEIMS & Enrollment"). */
+export function titleOf(raw: string): string {
+  try {
+    return decodeURIComponent(raw).trim();
+  } catch {
+    return raw.trim(); // a lone "%" that is no escape: the title as written
+  }
+}
+
 export function shownJobOf(tenant: string, section: string, id: string, title: string, history: string): Job {
   const html = descriptionOf(history);
   const url = jobUrl(tenant, section, id);
-  return { id, title: title.trim(), url, ...emptyJob(), applyUrl: url, descriptionHtml: html, descriptionText: textOf(html) };
+  return { id, title: titleOf(title), url, ...emptyJob(), applyUrl: url, descriptionHtml: html, descriptionText: textOf(html) };
 }

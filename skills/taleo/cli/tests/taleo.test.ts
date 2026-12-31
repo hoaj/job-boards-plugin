@@ -3,7 +3,7 @@ import { afterEach, beforeEach, describe, expect, test } from "bun:test";
 import site from "../src/site";
 import jobList from "../src/commands/job-list";
 import jobShow from "../src/commands/job-show";
-import { companyOf, dateOf, descriptionOf } from "../src/lib/taleo";
+import { companyOf, dateOf, descriptionOf, titleOf } from "../src/lib/taleo";
 import { SECTIONS } from "../src/lib/sections";
 import { timing } from "../src/lib/timing";
 import { clearRobots } from "../src/lib/robots";
@@ -148,5 +148,15 @@ describe("job show", () => {
     const before = calls.length;
     expect((await failure(jobShow.run({ company: "acme:ex", id: "x" }, ctx))).kind).toBe("input");
     expect(calls).toHaveLength(before);
+  });
+});
+
+describe("titleOf", () => {
+  test("decodes the percent-encoded og:title of a job page", () => {
+    expect(titleOf("PEIMS %26 Enrollment Clerk")).toBe("PEIMS & Enrollment Clerk");
+    expect(titleOf(" Nurse %E2%80%93 Nights ")).toBe("Nurse \u2013 Nights");
+  });
+  test("keeps a title with a lone percent sign as written", () => {
+    expect(titleOf("100% Remote Analyst")).toBe("100% Remote Analyst");
   });
 });
